@@ -1,0 +1,855 @@
+[
+  {
+    "file": "site-assets/logo/New-Logo-2025-CD.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2025/09/New-Logo-2025-CD.png",
+    "bytes": 111754,
+    "alt": "Scantop IT Solutions",
+    "usedOn": [
+      "home",
+      "services",
+      "sales",
+      "about",
+      "contact",
+      "networking",
+      "spares",
+      "toner",
+      "faults",
+      "homepage duplicate"
+    ],
+    "width": 3305,
+    "height": 844,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/image_2020_12_04T13_44_48_784Z.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/06/image_2020_12_04T13_44_48_784Z.png",
+    "bytes": 652028,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1024,
+    "height": 683,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/Microsoft.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/Microsoft.png",
+    "bytes": 156689,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 666,
+    "height": 375,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/Modern-Network-Switch-with-Blue-Ethernet-Cable.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/11/Modern-Network-Switch-with-Blue-Ethernet-Cable.png",
+    "bytes": 1137112,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1774,
+    "height": 887,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/ESET-Endpoint-Security-Shield-and-Box.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/11/ESET-Endpoint-Security-Shield-and-Box.png",
+    "bytes": 1724971,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1536,
+    "height": 1024,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/idrive-express_bg.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/idrive-express_bg.png",
+    "bytes": 86341,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 430,
+    "height": 230,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/heading.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/heading.png",
+    "bytes": 246797,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1030,
+    "height": 210,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/Enterprise-Server-Storage-Drives.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/11/Enterprise-Server-Storage-Drives.png",
+    "bytes": 2101956,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1774,
+    "height": 887,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/Dahua-surveillance.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2025/09/Dahua-surveillance.png",
+    "bytes": 152550,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 709,
+    "height": 309,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/20221012_155127.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/03/20221012_155127.jpg",
+    "bytes": 630448,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1908,
+    "height": 2930,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/c20_black_non-touch.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/c20_black_non-touch.jpg",
+    "bytes": 436279,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 970,
+    "height": 1000,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/partners/eset-2.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/eset-2.jpg",
+    "bytes": 11949,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 240,
+    "height": 105,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/partners/microsofts-logo-gets-a-makeover.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/06/microsofts-logo-gets-a-makeover.jpg",
+    "bytes": 25570,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1200,
+    "height": 900,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/cyber-security-13-3.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-13-3.png",
+    "bytes": 220139,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1000,
+    "height": 1089,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-08-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-08-1.png",
+    "bytes": 109390,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-14.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-14.png",
+    "bytes": 127506,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/products/laptop.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/laptop.jpg",
+    "bytes": 443575,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "spares",
+      "homepage duplicate"
+    ],
+    "width": 2440,
+    "height": 2731,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/network-cables.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2017/03/network-cables.png",
+    "bytes": 215364,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 500,
+    "height": 500,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/idrive-72890_25-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/idrive-72890_25-1.png",
+    "bytes": 53747,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 728,
+    "height": 90,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/eset-transparent.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/eset-transparent.png",
+    "bytes": 159638,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 518,
+    "height": 552,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/2.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/05/2.png",
+    "bytes": 113002,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1104,
+    "height": 736,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/sophos-global-partner-program-authorized.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/05/sophos-global-partner-program-authorized.png",
+    "bytes": 5651,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 215,
+    "height": 100,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/coding-dots.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/coding-dots.png",
+    "bytes": 15119,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 607,
+    "height": 806,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-illustrated-icons-06.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-illustrated-icons-06.png",
+    "bytes": 5082,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 100,
+    "height": 101,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-10.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-10.png",
+    "bytes": 71108,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/reseller-badge-print-Copy-2.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/reseller-badge-print-Copy-2.png",
+    "bytes": 13517,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 168,
+    "height": 168,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/download-5-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/03/download-5-1.png",
+    "bytes": 14432,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 225,
+    "height": 83,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/partners/ESET-Authorized-Partner-logo-JPG-1.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/ESET-Authorized-Partner-logo-JPG-1.jpg",
+    "bytes": 139625,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 2400,
+    "height": 544,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/partners/abb.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2020/10/abb.png",
+    "bytes": 17068,
+    "alt": "",
+    "usedOn": [
+      "home",
+      "homepage duplicate"
+    ],
+    "width": 1280,
+    "height": 175,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/rk.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/rk.jpg",
+    "bytes": 2118261,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 3096,
+    "height": 4128,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/cyber-security-09-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-09-1.png",
+    "bytes": 81716,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-icon-36.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-icon-36.png",
+    "bytes": 4383,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 100,
+    "height": 100,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-11-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-11-1.png",
+    "bytes": 76023,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-icon-12.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-icon-12.png",
+    "bytes": 2580,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 100,
+    "height": 100,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-icon-28.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-icon-28.png",
+    "bytes": 1671,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 100,
+    "height": 100,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/cyber-security-icon-18.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/cyber-security-icon-18.png",
+    "bytes": 5388,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 100,
+    "height": 100,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/coding-isometric-03.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/coding-isometric-03.png",
+    "bytes": 17847,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 800,
+    "height": 542,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/site/coding-isometric-12.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/coding-isometric-12.png",
+    "bytes": 19002,
+    "alt": "",
+    "usedOn": [
+      "services"
+    ],
+    "width": 800,
+    "height": 700,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/products/csm_protection-plans-essp.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/03/csm_protection-plans-essp.png",
+    "bytes": 123718,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 600,
+    "height": 412,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/products/LD0006028466_0006028636.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/LD0006028466_0006028636.jpg",
+    "bytes": 207230,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 1600,
+    "height": 1600,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/71G4oiAPpxL.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/71G4oiAPpxL.jpg",
+    "bytes": 169308,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 2500,
+    "height": 2500,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/LN16617380.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/LN16617380.jpg",
+    "bytes": 20919,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 250,
+    "height": 250,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/uap-ac-pro-.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/uap-ac-pro-.jpg",
+    "bytes": 8539,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 700,
+    "height": 700,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/CD-WR3000_b-600x600-1.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/CD-WR3000_b-600x600-1.png",
+    "bytes": 128858,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 600,
+    "height": 600,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/products/CDY.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/CDY.jpg",
+    "bytes": 59040,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 1000,
+    "height": 1000,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/M1200-3PACK_wr_01a.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/M1200-3PACK_wr_01a.jpg",
+    "bytes": 21209,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 800,
+    "height": 800,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/laptop-1tb.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/02/laptop-1tb.jpg",
+    "bytes": 23210,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 355,
+    "height": 355,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/Desktop-2TB.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/02/Desktop-2TB.jpg",
+    "bytes": 248742,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 1500,
+    "height": 1500,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/EXS.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/EXS.jpg",
+    "bytes": 5595,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 250,
+    "height": 250,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/IRON.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/IRON.jpg",
+    "bytes": 112376,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 825,
+    "height": 825,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/365.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/365.jpg",
+    "bytes": 52766,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 572,
+    "height": 572,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/eset.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/eset.jpg",
+    "bytes": 521172,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 2000,
+    "height": 2000,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/absolute-hm.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/absolute-hm.jpg",
+    "bytes": 33084,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 550,
+    "height": 550,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/win-server.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/win-server.jpg",
+    "bytes": 31022,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 600,
+    "height": 600,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/apc.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/apc.jpg",
+    "bytes": 70931,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 500,
+    "height": 500,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "bytes": 25200,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 458,
+    "height": 458,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/a-data_DRAM_DDR3_4GB.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/a-data_DRAM_DDR3_4GB.jpg",
+    "bytes": 406666,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 1276,
+    "height": 1181,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/AFRI.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/AFRI.jpg",
+    "bytes": 51289,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 730,
+    "height": 730,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/IMG_20250224_123307.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2025/09/IMG_20250224_123307.jpg",
+    "bytes": 4340891,
+    "alt": "",
+    "usedOn": [
+      "about"
+    ],
+    "width": 3120,
+    "height": 4208,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/cloud-edt.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2017/03/cloud-edt.jpg",
+    "bytes": 357663,
+    "alt": "",
+    "usedOn": [
+      "about"
+    ],
+    "width": 2365,
+    "height": 1774,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/Network.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/Network.jpg",
+    "bytes": 561281,
+    "alt": "",
+    "usedOn": [
+      "contact"
+    ],
+    "width": 1536,
+    "height": 2048,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/20200309_102655.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2020/06/20200309_102655.jpg",
+    "bytes": 3255177,
+    "alt": "",
+    "usedOn": [
+      "contact"
+    ],
+    "width": 4128,
+    "height": 3096,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/map.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/02/map.jpg",
+    "bytes": 61212,
+    "alt": "",
+    "usedOn": [
+      "contact"
+    ],
+    "width": 716,
+    "height": 474,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/300Mbps-Router.jpeg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/01/300Mbps-Router.jpeg",
+    "bytes": 75580,
+    "alt": "",
+    "usedOn": [
+      "networking"
+    ],
+    "width": 832,
+    "height": 691,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/products/TH-CE285A-5.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/01/TH-CE285A-5.jpg",
+    "bytes": 76554,
+    "alt": "",
+    "usedOn": [
+      "toner"
+    ],
+    "width": 500,
+    "height": 500,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/site/SCAN-WEB.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/01/SCAN-WEB.jpg",
+    "bytes": 31902,
+    "alt": "",
+    "usedOn": [
+      "faults"
+    ],
+    "width": 766,
+    "height": 285,
+    "format": "jpg"
+  },
+  {
+    "file": "site-assets/logo/favicon-512.png",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2025/08/android-chrome-512x512-1.png",
+    "bytes": 9330,
+    "alt": "favicon",
+    "usedOn": [
+      "home"
+    ],
+    "width": 512,
+    "height": 512,
+    "format": "png"
+  },
+  {
+    "file": "site-assets/products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "source": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/Lenovo-ThinkSystem-ST50-v2-Front-Left-300x300-1.jpg",
+    "bytes": 7724,
+    "alt": "",
+    "usedOn": [
+      "sales"
+    ],
+    "width": 300,
+    "height": 300
+  }
+]
