@@ -1,106 +1,54 @@
-// FILE LOCATION IN THE SITE: src/routes/_site/products.$categorySlug.jsx
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowRight, ChevronRight } from "lucide-react";
-import { Image } from "@/components/ui/image";
+import { ArrowRight, ArrowUpRight, ChevronRight } from "lucide-react";
 import ProductTypeCard from "@/components/products/ProductTypeCard";
 import { CategoryStrip } from "@/components/products/CategoryCard";
-import { getCategory } from "@/lib/site-data";
+import { getCategory, getService } from "@/lib/site-data";
 
 export const Route = createFileRoute("/_site/products/$categorySlug")({
-  loader: ({ params }) => {
-    const category = getCategory(params.categorySlug);
-    if (!category) throw notFound();
-    return category;
-  },
-  head: ({ loaderData }) => ({
-    meta: [
-      { title: `${loaderData?.name ?? "Products"} — Scantop IT Solutions, Harare` },
-      { name: "description", content: loaderData?.summary ?? "IT equipment supplied by Scantop in Harare." },
-    ],
-  }),
+  loader: ({ params }) => { const category = getCategory(params.categorySlug); if (!category) throw notFound(); return category; },
+  head: ({ loaderData }) => ({ meta: [
+    { title: (loaderData?.name ?? "Products") + " — Scantop IT Solutions, Harare" },
+    { name: "description", content: loaderData?.summary ?? "IT equipment supplied by Scantop in Harare." },
+  ] }),
   component: CategoryPage,
 });
 
+const RELATED_SERVICES = {
+  "computers-laptops": ["support", "repair"], "servers-storage": ["backup", "network"],
+  networking: ["network", "cybersecurity"], "printing-scanning": ["support"], "cctv-surveillance": ["surveillance"],
+  "power-protection": ["support"], "software-licensing": ["licensing", "cybersecurity"],
+  "accessories-peripherals": ["support"], "components-upgrades": ["repair"],
+};
+
 function CategoryPage() {
   const category = Route.useLoaderData();
-
   return (
-    <div>
-      <nav aria-label="Breadcrumb" className="shell flex flex-wrap items-center gap-1.5 pt-6 text-[13px] text-ink-soft">
-        <Link to="/" className="hover:text-ink">
-          Home
-        </Link>
-        <ChevronRight className="h-3.5 w-3.5" strokeWidth={2} />
-        <Link to="/products" className="hover:text-ink">
-          Products
-        </Link>
-        <ChevronRight className="h-3.5 w-3.5" strokeWidth={2} />
-        <span className="text-ink">{category.name}</span>
-      </nav>
-
-      <section className="shell grid gap-8 pb-10 pt-5 lg:grid-cols-[1fr_0.85fr] lg:items-center lg:gap-14">
-        <div>
-          <p className="eyebrow">Product category</p>
-          <h1 className="h-page mt-3">{category.name}</h1>
-          <p className="body-lg mt-4 max-w-[54ch]">{category.summary}</p>
-          <p className="mt-4 max-w-[54ch] text-[13.5px] leading-relaxed text-ink-soft">
-            Representative product types, not a stock list. Add what you need to the quote list and we will
-            confirm the exact specification, availability and price.
-          </p>
-          <Link to="/enquiry" search={{ intent: "quotation" }} className="btn-primary mt-6">
-            Request a quote <ArrowRight className="h-4 w-4" strokeWidth={2} />
-          </Link>
+    <div className="category-page">
+      <nav aria-label="Breadcrumb" className="shell page-breadcrumb"><Link to="/">Home</Link><ChevronRight size={14} aria-hidden="true" /><Link to="/products">Products</Link><ChevronRight size={14} aria-hidden="true" /><span>{category.name}</span></nav>
+      <section className="shell category-intro">
+        <div className="category-intro-copy">
+          <h1 className="h-page">{category.name}</h1>
+          <p className="category-summary">{category.summary}</p>
+          <a href="#product-types" className="campaign-button">Explore product types <ArrowRight size={18} aria-hidden="true" /></a>
+          <p className="category-image-note">Representative category imagery. Exact specification, availability and price are confirmed on quotation.</p>
         </div>
-        <div className="overflow-hidden rounded-2xl border border-line bg-soft">
-          <Image
-            src={category.image}
-            alt={category.imageAlt}
-            className="aspect-[4/3] w-full object-cover"
-            fittingType="fill"
-            loading="eager"
-          />
+        <div className="category-intro-image"><img src={category.image} alt={"Representative " + category.name.toLowerCase() + " equipment"} width="1024" height="1024" fetchPriority="high" /></div>
+      </section>
+
+      <section id="product-types" aria-labelledby="product-types-title" className="category-types-section">
+        <div className="shell category-types-layout">
+          <div><h2 id="product-types-title" tabIndex={-1} className="h-section">What do you need?</h2><p>Choose the product types for your quote list. Quantities, preferred brands and specifications can be added before you enquire.</p></div>
+          <ul className="product-type-list">{category.types.map(type => <li key={type.id}><ProductTypeCard type={type} category={category} layout="row" /></li>)}</ul>
         </div>
       </section>
 
-      <section className="shell border-t border-line py-10 lg:py-12">
-        <h2 className="h-section">Product types in {category.name.toLowerCase()}</h2>
-        <p className="body-copy mt-2 max-w-[58ch]">
-          Add any of these to your quote list, adjust quantities, and send one request.
-        </p>
-        <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {category.types.map((type) => (
-            <li key={type.id}>
-              <ProductTypeCard type={type} category={category} />
-            </li>
-          ))}
-        </ul>
+      <section className="shell quote-preparation">
+        <div><h2 className="h-section">A more useful quotation<br className="hidden sm:block" /> starts with your requirements.</h2><Link to="/enquiry" search={{ intent: "quotation" }} className="text-action accent-action">Discuss a specification <ArrowUpRight size={17} aria-hidden="true" /></Link></div>
+        <ul><li><h3>Quantity and purpose</h3><p>How many items you need, who will use them and the work they need to support.</p></li><li><h3>Preferences and compatibility</h3><p>Any preferred make, model, specification or existing equipment it needs to work with.</p></li><li><h3>Timing and technical help</h3><p>When you need the equipment, and whether you also need installation or configuration.</p></li></ul>
       </section>
 
-      <section className="border-t border-line bg-soft">
-        <div className="shell py-10">
-          <h2 className="font-heading text-[17px] font-semibold text-ink">Other categories</h2>
-          <CategoryStrip excludeSlug={category.slug} />
-        </div>
-      </section>
-
-      <section className="border-t border-line">
-        <div className="shell flex flex-col gap-5 py-12 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <h2 className="h-section max-w-[26ch]">Need help choosing?</h2>
-            <p className="body-copy mt-2 max-w-[52ch]">
-              Tell us what the equipment has to do and we will suggest what suits the work and the budget.
-            </p>
-          </div>
-          <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row">
-            <Link to="/enquiry" search={{ intent: "quotation" }} className="btn-primary">
-              Request a quote
-            </Link>
-            <Link to="/support" className="btn-secondary">
-              Report a fault
-            </Link>
-          </div>
-        </div>
-      </section>
+      <section className="related-expertise"><div className="shell"><div><h2>Need the expertise as well?</h2><p>Technical services can be discussed alongside your equipment requirements. Scope is agreed separately.</p></div><nav aria-label="Related technical services">{(RELATED_SERVICES[category.slug] ?? ["support"]).map(id => { const service = getService(id); return <Link key={id} to="/services" hash={id} className="text-action">{service.name}<ArrowUpRight size={17} aria-hidden="true" /></Link>; })}</nav></div></section>
+      <section className="shell category-other"><h2 className="h-section">More equipment to explore.</h2><CategoryStrip excludeSlug={category.slug} /></section>
     </div>
   );
 }

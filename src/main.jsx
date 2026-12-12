@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { RouterProvider } from "@tanstack/react-router";
 import { getRouter } from "./router";
 import "./index.css";
+import "./styles/phase-two.css";
 
 const { router, queryClient } = getRouter();
 

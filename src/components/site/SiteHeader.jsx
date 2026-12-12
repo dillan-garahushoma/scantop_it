@@ -1,7 +1,8 @@
 // FILE LOCATION IN THE SITE: src/components/site/SiteHeader.jsx
-import { useEffect, useState } from "react";
-import { Link } from "@tanstack/react-router";
-import { ChevronDown, Menu, X, ArrowRight, Phone, MessageCircle } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Link, useLocation } from "@tanstack/react-router";
+import * as Dialog from "@radix-ui/react-dialog";
+import { ChevronDown, Menu, X, ArrowRight, Phone, MessageCircle, ClipboardList } from "lucide-react";
 import Wordmark from "@/components/site/Wordmark";
 import { Image } from "@/components/ui/image";
 import { useQuote } from "@/lib/QuoteContext";
@@ -16,31 +17,42 @@ export default function SiteHeader() {
   const [menu, setMenu] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const { count, setOpen } = useQuote();
+  const headerRef = useRef(null);
+  const pathname = useLocation({ select: (location) => location.pathname });
+
+  useEffect(() => { setMenu(null); setMobileOpen(false); }, [pathname]);
 
   useEffect(() => {
     const onKey = (e) => {
       if (e.key === "Escape") {
+        headerRef.current?.querySelector('[aria-expanded="true"][data-nav-trigger]')?.focus();
         setMenu(null);
         setMobileOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    const onOutside = (e) => { if (!headerRef.current?.contains(e.target)) setMenu(null); };
+    document.addEventListener("pointerdown", onOutside);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onOutside);
+    };
   }, []);
 
   useEffect(() => {
-    document.body.style.overflow = mobileOpen ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [mobileOpen]);
+    const desktop = window.matchMedia("(min-width: 1024px)");
+    const onResize = () => { if (desktop.matches) setMobileOpen(false); else setMenu(null); };
+    desktop.addEventListener("change", onResize);
+    return () => desktop.removeEventListener("change", onResize);
+  }, []);
 
   return (
-    <div
-      className="sticky top-0 z-50 border-b border-line bg-surface/95 backdrop-blur"
-      onMouseLeave={() => setMenu(null)}
+    <Dialog.Root open={mobileOpen} onOpenChange={setMobileOpen}>
+    <div ref={headerRef}
+      className="site-header sticky top-0 z-50 bg-surface"
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setMenu(null); }}
     >
-      <header className="shell flex h-[72px] items-center justify-between gap-6">
+      <header className="shell header-inner flex items-center justify-between gap-6">
         <Link to="/" aria-label="Scantop IT Solutions — home" onClick={() => setMenu(null)}>
           <Wordmark />
         </Link>
@@ -48,22 +60,22 @@ export default function SiteHeader() {
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           <MenuTrigger
             label="Products"
+            id="products"
             active={menu === "products"}
             onClick={() => setMenu(menu === "products" ? null : "products")}
-            onHover={() => setMenu("products")}
           />
           <MenuTrigger
             label="Services"
+            id="services"
             active={menu === "services"}
             onClick={() => setMenu(menu === "services" ? null : "services")}
-            onHover={() => setMenu("services")}
           />
           {SIMPLE_NAV.map((item) => (
             <Link
               key={item.to}
               to={item.to}
               onMouseEnter={() => setMenu(null)}
-              className="rounded-lg px-3 py-2 text-[15px] font-medium text-ink-soft transition-colors hover:bg-soft hover:text-ink"
+              className="nav-link px-3 py-3 text-[14px] font-semibold text-ink-soft transition-colors hover:text-ink"
               activeProps={{ className: "text-ink" }}
             >
               {item.label}
@@ -75,50 +87,56 @@ export default function SiteHeader() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="relative hidden items-center gap-2 rounded-lg border border-line px-3.5 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-ink/25 sm:inline-flex"
+            className="header-quote-list inline-flex items-center gap-2 text-[13px] font-semibold text-ink"
+            aria-label={`Quote list${count > 0 ? `, ${count} item${count === 1 ? "" : "s"}` : ""}`}
           >
-            Quote list
+            <ClipboardList aria-hidden="true" size={18} strokeWidth={1.5} />
+            <span className="hidden sm:inline">Quote list</span>
             {count > 0 && (
-              <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-ink px-1.5 text-[11px] font-semibold text-white">
-                {count}
+              <span className="quote-count">
+                ({count})
               </span>
             )}
           </button>
-          <Link to="/enquiry" search={{ intent: "quotation" }} className="btn-primary hidden px-4 py-2.5 sm:inline-flex">
-            Request a quote
+          <Link to="/enquiry" search={{ intent: "quotation" }} className="header-enquiry hidden sm:inline-flex">
+            Request a quote <ArrowRight aria-hidden="true" size={15} strokeWidth={1.5} />
           </Link>
+          <Dialog.Trigger asChild>
           <button
             type="button"
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
             aria-expanded={mobileOpen}
-            className="flex h-10 w-10 items-center justify-center rounded-lg border border-line text-ink transition-colors hover:border-ink/30 lg:hidden"
+            className="menu-toggle flex h-11 w-11 items-center justify-center text-ink lg:hidden"
           >
             <Menu className="h-5 w-5" strokeWidth={1.75} />
           </button>
+          </Dialog.Trigger>
         </div>
       </header>
 
       {menu && (
-        <div className="absolute inset-x-0 top-full hidden border-b border-line bg-surface shadow-[0_20px_40px_-24px_rgba(24,34,48,0.35)] lg:block">
+        <div id={`${menu}-menu`} aria-label={`${menu === "products" ? "Products" : "Services"} navigation`} className="header-dropdown absolute inset-x-0 top-full hidden border-b border-line bg-surface shadow-[0_20px_40px_-24px_rgba(24,34,48,0.25)] lg:block">
           <div className="shell py-8">{menu === "products" ? <ProductsMenu onNavigate={() => setMenu(null)} /> : <ServicesMenu onNavigate={() => setMenu(null)} />}</div>
         </div>
       )}
 
-      {mobileOpen && <MobileMenu onClose={() => setMobileOpen(false)} />}
+      {mobileOpen && <MobileMenu onClose={() => setMobileOpen(false)} onQuote={() => { setMobileOpen(false); setOpen(true); }} count={count} />}
     </div>
+    </Dialog.Root>
   );
 }
 
-function MenuTrigger({ label, active, onClick, onHover }) {
+function MenuTrigger({ label, id, active, onClick }) {
   return (
     <button
       type="button"
       onClick={onClick}
-      onMouseEnter={onHover}
       aria-expanded={active}
-      className={`flex items-center gap-1.5 rounded-lg px-3 py-2 text-[15px] font-medium transition-colors ${
-        active ? "bg-soft text-ink" : "text-ink-soft hover:bg-soft hover:text-ink"
+      aria-controls={active ? `${id}-menu` : undefined}
+      data-nav-trigger
+      className={`nav-link flex items-center gap-1.5 px-3 py-3 text-[14px] font-semibold transition-colors ${
+        active ? "text-ink" : "text-ink-soft hover:text-ink"
       }`}
     >
       {label}
@@ -183,24 +201,25 @@ function ServicesMenu({ onNavigate }) {
   );
 }
 
-function MobileMenu({ onClose }) {
+function MobileMenu({ onClose, onQuote, count }) {
   return (
-    <div className="fixed inset-0 z-[60] lg:hidden">
-      <div className="absolute inset-0 bg-surface" />
-      <div className="relative flex h-full flex-col">
+    <Dialog.Portal>
+      <Dialog.Overlay className="fixed inset-0 z-[60] bg-surface" />
+      <Dialog.Content aria-describedby={undefined} className="mobile-navigation fixed inset-0 z-[61] flex flex-col bg-surface">
+        <Dialog.Title className="sr-only">Scantop navigation</Dialog.Title>
         <div className="flex h-[72px] shrink-0 items-center justify-between border-b border-line px-5">
           <Wordmark />
           <button
             type="button"
             onClick={onClose}
             aria-label="Close menu"
-            className="flex h-10 w-10 items-center justify-center rounded-lg border border-line text-ink"
+            className="flex h-11 w-11 items-center justify-center text-ink"
           >
             <X className="h-5 w-5" strokeWidth={1.75} />
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto px-5 py-6">
+        <nav aria-label="Mobile" className="min-h-0 flex-1 overflow-y-auto px-5 py-6">
           <Link to="/products" onClick={onClose} className="h-section block">
             Products
           </Link>
@@ -242,6 +261,7 @@ function MobileMenu({ onClose }) {
           </div>
 
           <div className="mt-6 grid gap-2.5">
+            <button type="button" onClick={onQuote} className="btn-secondary w-full">Quote list ({count})</button>
             <Link to="/enquiry" search={{ intent: "quotation" }} onClick={onClose} className="btn-primary w-full">
               Request a quote
             </Link>
@@ -252,8 +272,8 @@ function MobileMenu({ onClose }) {
               <Phone className="h-4 w-4" strokeWidth={1.75} /> {CONTACT.landline}
             </a>
           </div>
-        </div>
-      </div>
-    </div>
+        </nav>
+      </Dialog.Content>
+    </Dialog.Portal>
   );
 }

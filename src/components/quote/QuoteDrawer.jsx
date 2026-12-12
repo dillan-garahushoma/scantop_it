@@ -1,5 +1,7 @@
 // FILE LOCATION IN THE SITE: src/components/quote/QuoteDrawer.jsx
-import { useEffect } from "react";
+import * as Dialog from "@radix-ui/react-dialog";
+import { useRef } from "react";
+import { toast } from "sonner";
 import { useNavigate } from "@tanstack/react-router";
 import { Minus, Plus, X, Trash2, ArrowRight } from "lucide-react";
 import { useQuote } from "@/lib/QuoteContext";
@@ -7,19 +9,7 @@ import { useQuote } from "@/lib/QuoteContext";
 export default function QuoteDrawer() {
   const { items, notes, setNotes, remove, setQuantity, clear, open, setOpen, count, totalUnits } = useQuote();
   const navigate = useNavigate();
-
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e) => e.key === "Escape" && setOpen(false);
-    window.addEventListener("keydown", onKey);
-    document.body.style.overflow = "hidden";
-    return () => {
-      window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
-    };
-  }, [open, setOpen]);
-
-  if (!open) return null;
+  const returnFocus = useRef(null);
 
   const requestQuote = () => {
     setOpen(false);
@@ -27,24 +17,25 @@ export default function QuoteDrawer() {
   };
 
   return (
-    <div className="fixed inset-0 z-[80]">
-      <button
-        type="button"
-        aria-label="Close quote list"
-        onClick={() => setOpen(false)}
-        className="absolute inset-0 bg-ink/35 backdrop-blur-[1px]"
-      />
-      <div
-        role="dialog"
-        aria-modal="true"
+    <Dialog.Root open={open} onOpenChange={setOpen}>
+    <Dialog.Portal>
+      <Dialog.Overlay className="fixed inset-0 z-[80] bg-ink/35" />
+      <Dialog.Content
+        onOpenAutoFocus={() => { returnFocus.current = document.activeElement; toast.dismiss("quote-added"); }}
+        onCloseAutoFocus={(event) => {
+          event.preventDefault();
+          const target = returnFocus.current?.isConnected ? returnFocus.current : document.querySelector('.header-quote-list');
+          target?.focus();
+        }}
+        aria-describedby={undefined}
         aria-labelledby="quote-title"
-        className="absolute inset-y-0 right-0 flex w-full max-w-md flex-col border-l border-line bg-surface shadow-2xl"
+        className="fixed inset-y-0 right-0 z-[81] flex w-full max-w-md flex-col border-l border-line bg-surface shadow-2xl"
       >
         <div className="flex items-start justify-between gap-4 border-b border-line px-5 py-5 sm:px-6">
           <div>
-            <h2 id="quote-title" className="h-card">
+            <Dialog.Title id="quote-title" className="h-card">
               Quote list
-            </h2>
+            </Dialog.Title>
             <p className="mt-1 text-[13.5px] text-ink-soft">
               {count === 0 ? "Nothing added yet" : `${count} item${count === 1 ? "" : "s"} · ${totalUnits} unit${totalUnits === 1 ? "" : "s"}`}
             </p>
@@ -53,7 +44,7 @@ export default function QuoteDrawer() {
             type="button"
             onClick={() => setOpen(false)}
             aria-label="Close"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-ink-soft hover:text-ink"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-line text-ink-soft hover:text-ink"
           >
             <X className="h-4 w-4" strokeWidth={1.75} />
           </button>
@@ -91,7 +82,7 @@ export default function QuoteDrawer() {
                         type="button"
                         onClick={() => remove(item.key)}
                         aria-label={`Remove ${item.name}`}
-                        className="shrink-0 rounded-md p-1 text-ink-soft transition-colors hover:bg-soft hover:text-ink"
+                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-ink-soft transition-colors hover:bg-soft hover:text-ink"
                       >
                         <Trash2 className="h-4 w-4" strokeWidth={1.75} />
                       </button>
@@ -103,7 +94,7 @@ export default function QuoteDrawer() {
                           type="button"
                           onClick={() => setQuantity(item.key, item.quantity - 1)}
                           aria-label={`Decrease quantity of ${item.name}`}
-                          className="flex h-8 w-8 items-center justify-center text-ink-soft hover:text-ink"
+                          className="flex h-11 w-11 items-center justify-center text-ink-soft hover:text-ink"
                         >
                           <Minus className="h-3.5 w-3.5" strokeWidth={2} />
                         </button>
@@ -114,13 +105,13 @@ export default function QuoteDrawer() {
                           value={item.quantity}
                           onChange={(e) => setQuantity(item.key, Number(e.target.value) || 1)}
                           aria-label={`Quantity of ${item.name}`}
-                          className="h-8 w-11 border-x border-line bg-transparent text-center text-[13.5px] font-medium text-ink focus:outline-none"
+                          className="h-11 w-12 border-x border-line bg-transparent text-center text-[16px] font-medium text-ink focus:outline-none"
                         />
                         <button
                           type="button"
                           onClick={() => setQuantity(item.key, item.quantity + 1)}
                           aria-label={`Increase quantity of ${item.name}`}
-                          className="flex h-8 w-8 items-center justify-center text-ink-soft hover:text-ink"
+                          className="flex h-11 w-11 items-center justify-center text-ink-soft hover:text-ink"
                         >
                           <Plus className="h-3.5 w-3.5" strokeWidth={2} />
                         </button>
@@ -160,7 +151,8 @@ export default function QuoteDrawer() {
             Request quotation <ArrowRight className="h-4 w-4" strokeWidth={2} />
           </button>
         </div>
-      </div>
-    </div>
+      </Dialog.Content>
+    </Dialog.Portal>
+    </Dialog.Root>
   );
 }

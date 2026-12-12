@@ -1,0 +1,126 @@
+{
+  "result": "PASS",
+  "decoded": [
+    {
+      "path": "/assets/brand/scantop-logo.png",
+      "width": 3305,
+      "height": 844
+    },
+    {
+      "path": "/assets/hero/hero-main.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/hero/hero-hardware.webp",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "/assets/hero/hero-hardware-alt.webp",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "/assets/experiences/office-cutaway.png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "/assets/experiences/office-cutaway-960.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "/assets/experiences/office-cutaway-1672.webp",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "/assets/categories/computers-laptops.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/servers-storage.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/networking.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/printing-scanning.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/cctv-surveillance.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/power-protection.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/software-licensing.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/accessories-peripherals.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/categories/components-upgrades.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/support.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/managed.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/network.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/surveillance.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/backup.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/repair.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/cybersecurity.png",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "/assets/services/licensing.png",
+      "width": 1024,
+      "height": 1024
+    }
+  ],
+  "highDensity": "office-cutaway-1672.webp"
+}

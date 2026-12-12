@@ -1,0 +1,167 @@
+{
+  "result": "PASS",
+  "layouts": [
+    {
+      "width": 320,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 44
+    },
+    {
+      "width": 375,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 44
+    },
+    {
+      "width": 640,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 102.40625
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 110.40625
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 110.40625
+    },
+    {
+      "width": 1280,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 110.40625
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 110.40625
+    },
+    {
+      "width": 1920,
+      "overflow": 0,
+      "titleLines": 2,
+      "actionsVisible": true,
+      "fontLoaded": true,
+      "quoteTarget": 110.40625
+    }
+  ],
+  "images": [
+    {
+      "src": "/assets/brand/scantop-logo.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/hero/hero-hardware-alt.webp",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/computers-laptops.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/servers-storage.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/networking.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/printing-scanning.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/cctv-surveillance.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/power-protection.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/software-licensing.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/accessories-peripherals.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/categories/components-upgrades.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/support.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/managed.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/network.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/surveillance.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/backup.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/repair.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/cybersecurity.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/services/licensing.png",
+      "loaded": true
+    },
+    {
+      "src": "/assets/brand/scantop-logo.png",
+      "loaded": true
+    }
+  ],
+  "unusedAssets": [
+    {
+      "path": "/assets/hero/hero-main.png",
+      "status": 200
+    },
+    {
+      "path": "/assets/hero/hero-hardware.webp",
+      "status": 200
+    },
+    {
+      "path": "/assets/experiences/office-cutaway.png",
+      "status": 200
+    }
+  ],
+  "reducedMotion": true,
+  "runtimeErrors": []
+}

@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "checked": [
+    "Skip link is first keyboard target: <a href=\"#main\" class=\"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-ink focus:px-4 focus:py-2 focus:text-[13px] focus:font-semibold focus:text-white\">Skip to cont",
+    "Skip link focuses main content",
+    "Products disclosure opens with Enter",
+    "Escape closes menu and returns focus",
+    "Products route remains available",
+    "Adding equipment retains quotation item",
+    "Quotation drawer returns focus to its opener",
+    "Quotation quantity survives reload",
+    "Quotation notes survive reload",
+    "Quotation drawer traps keyboard focus",
+    "Quotation routes to enquiry with intent preserved",
+    "Hero services action reaches services",
+    "Support remains accessible",
+    "Contact remains accessible",
+    "Mobile navigation traps keyboard focus",
+    "Mobile menu returns focus to trigger",
+    "Mobile menu hands off to quotation drawer",
+    "Quotation handoff retains modal focus",
+    "Mobile navigation closes after route change",
+    "Discovery handoff focuses product heading",
+    "Empty quotation is accessible on mobile and cannot submit"
+  ],
+  "submittedForms": 0
+}

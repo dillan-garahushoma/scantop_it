@@ -1,0 +1,291 @@
+{
+  "result": "PASS",
+  "layouts": [
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 375,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 640,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": 2,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products",
+      "width": 320,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 375,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 640,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 768,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 1024,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 1440,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products",
+      "width": 1920,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": true
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 320,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 375,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 640,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 768,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 1024,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 1440,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/products/components-upgrades",
+      "width": 1920,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 320,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 375,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 640,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 768,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 1024,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 1440,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    },
+    {
+      "route": "/services",
+      "width": 1920,
+      "overflow": 0,
+      "overflowText": [],
+      "heroLines": null,
+      "fontLoaded": true,
+      "procurementVisible": null
+    }
+  ],
+  "uniqueLoadedImages": [
+    "/assets/brand/scantop-logo.png",
+    "/assets/hero/hero-hardware-alt.webp",
+    "/assets/categories/computers-laptops.png",
+    "/assets/categories/servers-storage.png",
+    "/assets/categories/networking.png",
+    "/assets/categories/printing-scanning.png",
+    "/assets/categories/cctv-surveillance.png",
+    "/assets/categories/power-protection.png",
+    "/assets/categories/software-licensing.png",
+    "/assets/categories/accessories-peripherals.png",
+    "/assets/categories/components-upgrades.png",
+    "/assets/services/support.png",
+    "/assets/services/network.png",
+    "/assets/services/managed.png",
+    "/assets/services/surveillance.png",
+    "/assets/services/backup.png",
+    "/assets/services/repair.png",
+    "/assets/services/cybersecurity.png",
+    "/assets/services/licensing.png"
+  ],
+  "reducedMotion": [
+    {
+      "width": 1440,
+      "name": "none",
+      "duration": 1E-06
+    },
+    {
+      "width": 375,
+      "name": "none",
+      "duration": 1E-06
+    }
+  ],
+  "errors": []
+}

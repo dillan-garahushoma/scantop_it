@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "checks": [
+    "Catalogue retains all nine categories",
+    "Equipment search: laptop",
+    "Equipment search: UPS",
+    "Equipment search: toner",
+    "Equipment search: SSD",
+    "Search text follows browser history",
+    "Search combines with equipment category filter",
+    "Empty filtered search provides recovery actions",
+    "Reset clears search and category filter",
+    "Equipment add gives immediate button and toast feedback",
+    "Quotation quantity persists after reload",
+    "Quotation notes persist after reload",
+    "Quotation drawer contains keyboard focus",
+    "Reviewing an added product does not duplicate it",
+    "Quotation continues across category pages and mobile layout",
+    "Quote adjustment, removal and close targets are at least 44px",
+    "Quotation item removal works",
+    "Quotation reaches the existing enquiry route",
+    "Mobile category selector navigates and retains selection",
+    "Mobile search works inside the selected category",
+    "Service deep link clears the sticky mobile header",
+    "Service preparation guidance is available",
+    "Services page preserves managed support enquiry context",
+    "No runtime errors during catalogue and quotation flows"
+  ],
+  "submittedForms": 0,
+  "errors": []
+}

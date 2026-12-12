@@ -4,6 +4,8 @@ const Toaster = ({ ...props }) => {
   return (
     <Sonner
       theme="light"
+      position="bottom-right"
+      mobileOffset={{ bottom: 96, left: 20, right: 20 }}
       className="toaster group"
       toastOptions={{
         classNames: {

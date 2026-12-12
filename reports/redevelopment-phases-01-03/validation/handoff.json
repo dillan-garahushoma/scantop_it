@@ -1,0 +1,12 @@
+{
+  "build": "PASS",
+  "command": "npm.cmd run build",
+  "date": "2026-12-12",
+  "durationSeconds": 81,
+  "transformedModules": 1844,
+  "snapshotEntries": 40,
+  "captureRuntimeErrors": 0,
+  "overflowEntries": 0,
+  "lintScript": "Not defined",
+  "testScript": "Not defined"
+}

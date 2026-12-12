@@ -1,0 +1,122 @@
+{
+  "result": "PASS",
+  "layouts": [
+    {
+      "width": 320,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 320,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 0,
+      "maxAlignmentError": 0.026231818151501343,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 375,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 375,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 0,
+      "maxAlignmentError": 0.020470533687994195,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 640,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 640,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 0,
+      "maxAlignmentError": 0.04114526594701649,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 767,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 767,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 0,
+      "maxAlignmentError": 0.044539531068024024,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 768,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 704,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.04587925775778828,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 900,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 836,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.04941058844013093,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 1024,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 655,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.04704338910391086,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 1130,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 761,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.046413418278626405,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 1440,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 795.6875,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.054154233817479865,
+      "minimumControlSize": 44
+    },
+    {
+      "width": 1920,
+      "pageOverflow": 0,
+      "titleOverflow": 0,
+      "imageWidth": 795.6875,
+      "imageSource": "/assets/experiences/office-cutaway-960.webp",
+      "visiblePins": 7,
+      "maxAlignmentError": 0.054154233817479865,
+      "minimumControlSize": 44
+    }
+  ],
+  "loadedImages": [
+    "/assets/brand/scantop-logo.png",
+    "/assets/hero/hero-hardware-alt.webp",
+    "/assets/categories/computers-laptops.png",
+    "/assets/categories/servers-storage.png",
+    "/assets/categories/networking.png",
+    "/assets/categories/printing-scanning.png",
+    "/assets/categories/cctv-surveillance.png",
+    "/assets/categories/power-protection.png",
+    "/assets/categories/software-licensing.png",
+    "/assets/categories/accessories-peripherals.png",
+    "/assets/categories/components-upgrades.png",
+    "/assets/services/support.png",
+    "/assets/experiences/office-cutaway-960.webp"
+  ],
+  "reducedMotion": true,
+  "afterServices": true
+}

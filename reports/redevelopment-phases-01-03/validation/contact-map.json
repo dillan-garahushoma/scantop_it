@@ -1,0 +1,10 @@
+[
+  {
+    "viewport": "desktop",
+    "mapPresent": false
+  },
+  {
+    "viewport": "mobile",
+    "mapPresent": false
+  }
+]
