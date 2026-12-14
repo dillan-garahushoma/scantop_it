@@ -1,0 +1,454 @@
+[
+  {
+    "family": "Manrope",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Manrope",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Manrope\"\ndesigner: \"Mikhail Sharanda\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2019-10-03\"\nfonts {\n  name: \"Manrope\"\n  style: \"normal\"\n  weight: 400\n  filename: \"Manrope[wght].ttf\"\n  post_script_name: \"Manrope-ExtraLight\"\n  full_name: \"Manrope ExtraLight\"\n  copyright: \"Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)\"\n}\nsubsets: \"cyrillic\"\nsubsets: \"cyrillic-ext\"\nsubsets: \"greek\"\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 200.0\n  max_value: 800.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/manrope\"\n  commit: \"6f81ebecdf65e4463b798cc07b16a4f8d5216917\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Instrument Sans",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Instrument+Sans",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Instrument Sans\"\ndesigner: \"Rodrigo Fuenzalida, Jordan Egstad\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2023-04-13\"\nfonts {\n  name: \"Instrument Sans\"\n  style: \"normal\"\n  weight: 400\n  filename: \"InstrumentSans[wdth,wght].ttf\"\n  post_script_name: \"InstrumentSans-Regular\"\n  full_name: \"Instrument Sans Regular\"\n  copyright: \"Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)\"\n}\nfonts {\n  name: \"Instrument Sans\"\n  style: \"italic\"\n  weight: 400\n  filename: \"InstrumentSans-Italic[wdth,wght].ttf\"\n  post_script_name: \"InstrumentSans-Italic\"\n  full_name: \"Instrument Sans Italic\"\n  copyright: \"Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\naxes {\n  tag: \"wdth\"\n  min_value: 75.0\n  max_value: 100.0\n}\naxes {\n  tag: \"wght\"\n  min_value: 400.0\n  max_value: 700.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/instrument-sans\"\n  commit: \"7fa22308a3d0c94ee2b3cd537a1196b65db34a3e\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"fonts/variable/InstrumentSans[wdth,wght].ttf\"\n    dest_file: \"InstrumentSans[wdth,wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/InstrumentSans-Italic[wdth,wght].ttf\"\n    dest_file: \"InstrumentSans-Italic[wdth,wght].ttf\"\n  }\n  branch: \"master\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LI",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wdth",
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "IBM Plex Sans",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/IBM+Plex+Sans",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"IBM Plex Sans\"\ndesigner: \"Mike Abbink, Bold Monday\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2018-03-12\"\nfonts {\n  name: \"IBM Plex Sans\"\n  style: \"normal\"\n  weight: 400\n  filename: \"IBMPlexSans[wdth,wght].ttf\"\n  post_script_name: \"IBMPlexSans-Regular\"\n  full_name: \"IBM Plex Sans Regular\"\n  copyright: \"Copyright 2019 IBM Corp. All rights reserved.\"\n}\nfonts {\n  name: \"IBM Plex Sans\"\n  style: \"italic\"\n  weight: 400\n  filename: \"IBMPlexSans-Italic[wdth,wght].ttf\"\n  post_script_name: \"IBMPlexSans-Italic\"\n  full_name: \"IBM Plex Sans Italic\"\n  copyright: \"Copyright 2019 IBM Corp. All rights reserved.\"\n}\nsubsets: \"cyrillic\"\nsubsets: \"cyrillic-ext\"\nsubsets: \"greek\"\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wdth\"\n  min_value: 75.0\n  max_value: 100.0\n}\naxes {\n  tag: \"wght\"\n  min_value: 100.0\n  max_value: 700.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/plex\"\n  commit: \"3e312890b3b9e47378b30dedfe4196a42151243c\"\n  files {\n    source_file: \"LICENSE.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"Google-Fonts-Fixes/descriptions/DESCRIPTION.en_us.html\"\n    dest_file: \"DESCRIPTION.en_us.html\"\n  }\n  files {\n    source_file: \"Google-Fonts-Fixes/fonts/IBM-Plex-Sans/fonts/complete/ttf/IBMPlexSans[wdth,wght].ttf\"\n    dest_file: \"IBMPlexSans[wdth,wght].ttf\"\n  }\n  files {\n    source_file: \"Google-Fonts-Fixes/fonts/IBM-Plex-Sans/fonts/complete/ttf/IBMPlexSans-Italic[wdth,wght].ttf\"\n    dest_file: \"IBMPlexSans-Italic[wdth,wght].ttf\"\n  }\n  branch: \"master\"\n}\n",
+    "licenseEvidence": "Copyright \u00a9 2017 IBM Corp. with Reserved Font Name \"Plex\"\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL\r\n\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wdth",
+      "wght"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Space Grotesk",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Space+Grotesk",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Space Grotesk\"\ndesigner: \"Florian Karsten\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2020-10-07\"\nfonts {\n  name: \"Space Grotesk\"\n  style: \"normal\"\n  weight: 400\n  filename: \"SpaceGrotesk[wght].ttf\"\n  post_script_name: \"SpaceGrotesk-Light\"\n  full_name: \"Space Grotesk Light\"\n  copyright: \"Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 300.0\n  max_value: 700.0\n}\nsource {\n  repository_url: \"https://github.com/floriankarsten/space-grotesk\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"DESCRIPTION.en_us.html\"\n    dest_file: \"DESCRIPTION.en_us.html\"\n  }\n  files {\n    source_file: \"fonts/ttf/SpaceGrotesk[wght].ttf\"\n    dest_file: \"SpaceGrotesk[wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/static/SpaceGrotesk-Bold.ttf\"\n    dest_file: \"static/SpaceGrotesk-Bold.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/static/SpaceGrotesk-Light.ttf\"\n    dest_file: \"static/SpaceGrotesk-Light.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/static/SpaceGrotesk-Medium.ttf\"\n    dest_file: \"static/SpaceGrotesk-Medium.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/static/SpaceGrotesk-Regular.ttf\"\n    dest_file: \"static/SpaceGrotesk-Regular.ttf\"\n  }\n  branch: \"master\"\n  commit: \"03507d024a01282884232081fc6011c09ff4e849\"\n}\nminisite_url: \"https://floriankarsten.github.io/space-grotesk\"\n",
+    "licenseEvidence": "Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\nThis license is copied below, and is also available with a FAQ at:\r\nhttp://scripts.sil.org/OFL\r\n\r\n\r\n-----------------------------------------------------------\r\nSIL OPEN ",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Bricolage Grotesque",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Bricolage Grotesque\"\ndesigner: \"Mathieu Triay\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2023-06-15\"\nfonts {\n  name: \"Bricolage Grotesque\"\n  style: \"normal\"\n  weight: 400\n  filename: \"BricolageGrotesque[opsz,wdth,wght].ttf\"\n  post_script_name: \"BricolageGrotesque-96ptExtraBold\"\n  full_name: \"Bricolage Grotesque 96pt ExtraBold\"\n  copyright: \"Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"opsz\"\n  min_value: 12.0\n  max_value: 96.0\n}\naxes {\n  tag: \"wdth\"\n  min_value: 75.0\n  max_value: 100.0\n}\naxes {\n  tag: \"wght\"\n  min_value: 200.0\n  max_value: 800.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/bricolage\"\n  commit: \"84745e5b96261ae5f8c6c856e262fe78d1d6efdd\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"fonts/variable/BricolageGrotesque[opsz,wdth,wght].ttf\"\n    dest_file: \"BricolageGrotesque[opsz,wdth,wght].ttf\"\n  }\n  branch: \"main\"\n  config_yaml: \"sources/config.yaml\"\n}\nminisite_url: \"https://ateliertriay.github.io/bricolage\"\nstroke: \"SANS_SERIF\"\nclassifications: \"DISPLAY\"\n",
+    "licenseEvidence": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LI",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "opsz",
+      "wdth",
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Public Sans",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Public+Sans",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Public Sans\"\ndesigner: \"USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2019-06-07\"\nfonts {\n  name: \"Public Sans\"\n  style: \"normal\"\n  weight: 400\n  filename: \"PublicSans[wght].ttf\"\n  post_script_name: \"PublicSans-Thin\"\n  full_name: \"Public Sans Thin\"\n  copyright: \"Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)\"\n}\nfonts {\n  name: \"Public Sans\"\n  style: \"italic\"\n  weight: 400\n  filename: \"PublicSans-Italic[wght].ttf\"\n  post_script_name: \"PublicSans-ThinItalic\"\n  full_name: \"Public Sans Thin Italic\"\n  copyright: \"Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 100.0\n  max_value: 900.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/public-sans\"\n  commit: \"c7923167a592d941646f99fb7b5fba17aa7d69e1\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"fonts/variable/PublicSans[wght].ttf\"\n    dest_file: \"PublicSans[wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/PublicSans-Italic[wght].ttf\"\n    dest_file: \"PublicSans-Italic[wght].ttf\"\n  }\n  branch: \"main\"\n}\nminisite_url: \"https://public-sans.digital.gov/\"\n",
+    "licenseEvidence": "Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Schibsted Grotesk",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Schibsted+Grotesk",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Schibsted Grotesk\"\ndesigner: \"Bakken & B\u00e6ck, Henrik Kongsvoll\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2023-03-03\"\nfonts {\n  name: \"Schibsted Grotesk\"\n  style: \"normal\"\n  weight: 400\n  filename: \"SchibstedGrotesk[wght].ttf\"\n  post_script_name: \"SchibstedGrotesk-Regular\"\n  full_name: \"Schibsted Grotesk Regular\"\n  copyright: \"Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)\"\n}\nfonts {\n  name: \"Schibsted Grotesk\"\n  style: \"italic\"\n  weight: 400\n  filename: \"SchibstedGrotesk-Italic[wght].ttf\"\n  post_script_name: \"SchibstedGrotesk-Italic\"\n  full_name: \"Schibsted Grotesk Italic\"\n  copyright: \"Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\naxes {\n  tag: \"wght\"\n  min_value: 400.0\n  max_value: 900.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/schibsted-grotesk\"\n  commit: \"d485f61f105e1b3935f4d21dfb4d371359798603\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"fonts/variable/SchibstedGrotesk[wght].ttf\"\n    dest_file: \"SchibstedGrotesk[wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/SchibstedGrotesk-Italic[wght].ttf\"\n    dest_file: \"SchibstedGrotesk-Italic[wght].ttf\"\n  }\n  branch: \"main\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Archivo",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Archivo",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Archivo\"\ndesigner: \"Omnibus-Type\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2016-12-03\"\nfonts {\n  name: \"Archivo\"\n  style: \"normal\"\n  weight: 400\n  filename: \"Archivo[wdth,wght].ttf\"\n  post_script_name: \"Archivo-SemiBold\"\n  full_name: \"Archivo SemiBold\"\n  copyright: \"Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)\"\n}\nfonts {\n  name: \"Archivo\"\n  style: \"italic\"\n  weight: 400\n  filename: \"Archivo-Italic[wdth,wght].ttf\"\n  post_script_name: \"Archivo-SemiBoldItalic\"\n  full_name: \"Archivo SemiBold Italic\"\n  copyright: \"Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wdth\"\n  min_value: 62.0\n  max_value: 125.0\n}\naxes {\n  tag: \"wght\"\n  min_value: 100.0\n  max_value: 900.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/Archivo\"\n  commit: \"b5d63988ce19d044d3e10362de730af00526b672\"\n  files {\n    source_file: \"fonts/variable/Archivo[wdth,wght].ttf\"\n    dest_file: \"Archivo[wdth,wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/Archivo-Italic[wdth,wght].ttf\"\n    dest_file: \"Archivo-Italic[wdth,wght].ttf\"\n  }\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  branch: \"master\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wdth",
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Barlow",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Barlow",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Barlow\"\ndesigner: \"Jeremy Tribby\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2017-10-26\"\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 100\n  filename: \"Barlow-Thin.ttf\"\n  post_script_name: \"Barlow-Thin\"\n  full_name: \"Barlow Thin\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 100\n  filename: \"Barlow-ThinItalic.ttf\"\n  post_script_name: \"Barlow-ThinItalic\"\n  full_name: \"Barlow Thin Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 200\n  filename: \"Barlow-ExtraLight.ttf\"\n  post_script_name: \"Barlow-ExtraLight\"\n  full_name: \"Barlow ExtraLight\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 200\n  filename: \"Barlow-ExtraLightItalic.ttf\"\n  post_script_name: \"Barlow-ExtraLightItalic\"\n  full_name: \"Barlow ExtraLight Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 300\n  filename: \"Barlow-Light.ttf\"\n  post_script_name: \"Barlow-Light\"\n  full_name: \"Barlow Light\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 300\n  filename: \"Barlow-LightItalic.ttf\"\n  post_script_name: \"Barlow-LightItalic\"\n  full_name: \"Barlow Light Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 400\n  filename: \"Barlow-Regular.ttf\"\n  post_script_name: \"Barlow-Regular\"\n  full_name: \"Barlow Regular\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 400\n  filename: \"Barlow-Italic.ttf\"\n  post_script_name: \"Barlow-Italic\"\n  full_name: \"Barlow Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 500\n  filename: \"Barlow-Medium.ttf\"\n  post_script_name: \"Barlow-Medium\"\n  full_name: \"Barlow Medium\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 500\n  filename: \"Barlow-MediumItalic.ttf\"\n  post_script_name: \"Barlow-MediumItalic\"\n  full_name: \"Barlow Medium Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 600\n  filename: \"Barlow-SemiBold.ttf\"\n  post_script_name: \"Barlow-SemiBold\"\n  full_name: \"Barlow SemiBold\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 600\n  filename: \"Barlow-SemiBoldItalic.ttf\"\n  post_script_name: \"Barlow-SemiBoldItalic\"\n  full_name: \"Barlow SemiBold Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 700\n  filename: \"Barlow-Bold.ttf\"\n  post_script_name: \"Barlow-Bold\"\n  full_name: \"Barlow Bold\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 700\n  filename: \"Barlow-BoldItalic.ttf\"\n  post_script_name: \"Barlow-BoldItalic\"\n  full_name: \"Barlow Bold Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 800\n  filename: \"Barlow-ExtraBold.ttf\"\n  post_script_name: \"Barlow-ExtraBold\"\n  full_name: \"Barlow ExtraBold\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 800\n  filename: \"Barlow-ExtraBoldItalic.ttf\"\n  post_script_name: \"Barlow-ExtraBoldItalic\"\n  full_name: \"Barlow ExtraBold Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"normal\"\n  weight: 900\n  filename: \"Barlow-Black.ttf\"\n  post_script_name: \"Barlow-Black\"\n  full_name: \"Barlow Black\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nfonts {\n  name: \"Barlow\"\n  style: \"italic\"\n  weight: 900\n  filename: \"Barlow-BlackItalic.ttf\"\n  post_script_name: \"Barlow-BlackItalic\"\n  full_name: \"Barlow Black Italic\"\n  copyright: \"Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\nsource {\n  repository_url: \"https://github.com/googlefonts/barlow\"\n  commit: \"b4726ddf91525818e85e5fce111c285b9273d764\"\n}\n",
+    "licenseEvidence": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 Feb",
+    "weights": [
+      "100",
+      "200",
+      "300",
+      "400",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "axesDeclared": [],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Work Sans",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Work+Sans",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Work Sans\"\ndesigner: \"Wei Huang\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2015-07-08\"\nfonts {\n  name: \"Work Sans\"\n  style: \"normal\"\n  weight: 400\n  filename: \"WorkSans[wght].ttf\"\n  post_script_name: \"WorkSans-Regular\"\n  full_name: \"Work Sans Regular\"\n  copyright: \"Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)\"\n}\nfonts {\n  name: \"Work Sans\"\n  style: \"italic\"\n  weight: 400\n  filename: \"WorkSans-Italic[wght].ttf\"\n  post_script_name: \"WorkSans-Italic\"\n  full_name: \"Work Sans Italic\"\n  copyright: \"Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 100.0\n  max_value: 900.0\n}\nsource {\n  repository_url: \"https://github.com/weiweihuanghuang/Work-Sans\"\n  commit: \"b35c81086186162164947bd39574683073d9b268\"\n  files {\n    source_file: \"fonts/variable/WorkSans[wght].ttf\"\n    dest_file: \"WorkSans[wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/WorkSans-Italic[wght].ttf\"\n    dest_file: \"WorkSans-Italic[wght].ttf\"\n  }\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  branch: \"master\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE V",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Source Sans 3",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Source+Sans+3",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Source Sans 3\"\ndesigner: \"Paul D. Hunt\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2021-09-17\"\nfonts {\n  name: \"Source Sans 3\"\n  style: \"normal\"\n  weight: 400\n  filename: \"SourceSans3[wght].ttf\"\n  post_script_name: \"SourceSans3-Roman\"\n  full_name: \"Source Sans 3\"\n  copyright: \"\u00a9 2023 Adobe (http://www.adobe.com/), with Reserved Font Name \u2018Source\u2019\"\n}\nfonts {\n  name: \"Source Sans 3\"\n  style: \"italic\"\n  weight: 400\n  filename: \"SourceSans3-Italic[wght].ttf\"\n  post_script_name: \"SourceSans3-Italic\"\n  full_name: \"Source Sans 3 Italic\"\n  copyright: \"\u00a9 2023 Adobe (http://www.adobe.com/), with Reserved Font Name \u2018Source\u2019\"\n}\nsubsets: \"cyrillic\"\nsubsets: \"cyrillic-ext\"\nsubsets: \"greek\"\nsubsets: \"greek-ext\"\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 200.0\n  max_value: 900.0\n}\nsource {\n  repository_url: \"https://github.com/adobe-fonts/source-sans\"\n  commit: \"272b22b02e097e8eff1372111f88b5ab6063499f\"\n}\n",
+    "licenseEvidence": "Copyright 2010-2020 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'. All Rights Reserved. Source is a trademark of Adobe in the United States and/or other countries.\r\n\r\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\r\n\r\nThis license is copied below, and is also available with a FAQ at: http://scripts.sil",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Atkinson+Hyperlegible",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/atkinsonhyperlegible/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Atkinson Hyperlegible\"\ndesigner: \"Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Linus Boman, Theodore Petrosky\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2021-04-30\"\nfonts {\n  name: \"Atkinson Hyperlegible\"\n  style: \"normal\"\n  weight: 400\n  filename: \"AtkinsonHyperlegible-Regular.ttf\"\n  post_script_name: \"AtkinsonHyperlegible-Regular\"\n  full_name: \"Atkinson Hyperlegible Regular\"\n  copyright: \"Copyright 2020 Braille Institute of America, Inc.\"\n}\nfonts {\n  name: \"Atkinson Hyperlegible\"\n  style: \"italic\"\n  weight: 400\n  filename: \"AtkinsonHyperlegible-Italic.ttf\"\n  post_script_name: \"AtkinsonHyperlegible-Italic\"\n  full_name: \"Atkinson Hyperlegible Italic\"\n  copyright: \"Copyright 2020 Braille Institute of America, Inc.\"\n}\nfonts {\n  name: \"Atkinson Hyperlegible\"\n  style: \"normal\"\n  weight: 700\n  filename: \"AtkinsonHyperlegible-Bold.ttf\"\n  post_script_name: \"AtkinsonHyperlegible-Bold\"\n  full_name: \"Atkinson Hyperlegible Bold\"\n  copyright: \"Copyright 2020 Braille Institute of America, Inc.\"\n}\nfonts {\n  name: \"Atkinson Hyperlegible\"\n  style: \"italic\"\n  weight: 700\n  filename: \"AtkinsonHyperlegible-BoldItalic.ttf\"\n  post_script_name: \"AtkinsonHyperlegible-BoldItalic\"\n  full_name: \"Atkinson Hyperlegible Bold Italic\"\n  copyright: \"Copyright 2020 Braille Institute of America, Inc.\"\n}\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsource {\n  repository_url: \"https://github.com/googlefonts/atkinson-hyperlegible\"\n  commit: \"1cb311624b2ddf88e9e37873999d165a8cd28b46\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"DESCRIPTION.en_us.html\"\n    dest_file: \"DESCRIPTION.en_us.html\"\n  }\n  files {\n    source_file: \"fonts/ttf/AtkinsonHyperlegible-Regular.ttf\"\n    dest_file: \"AtkinsonHyperlegible-Regular.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/AtkinsonHyperlegible-Bold.ttf\"\n    dest_file: \"AtkinsonHyperlegible-Bold.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/AtkinsonHyperlegible-Italic.ttf\"\n    dest_file: \"AtkinsonHyperlegible-Italic.ttf\"\n  }\n  files {\n    source_file: \"fonts/ttf/AtkinsonHyperlegible-BoldItalic.ttf\"\n    dest_file: \"AtkinsonHyperlegible-BoldItalic.ttf\"\n  }\n  branch: \"main\"\n  config_yaml: \"sources/config.yml\"\n}\n",
+    "licenseEvidence": "Copyright 2020 Braille Institute of America, Inc.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n--------------",
+    "weights": [
+      "400",
+      "700"
+    ],
+    "axesDeclared": [],
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "provider": "Google Fonts / upstream project",
+    "source": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+    "metadataUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/METADATA.pb",
+    "licenseUrl": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "cost": "No font licence purchase under OFL; notice/terms retained",
+    "availability": "Candidate survey only",
+    "metadata": "name: \"Plus Jakarta Sans\"\ndesigner: \"Tokotype\"\nlicense: \"OFL\"\ncategory: \"SANS_SERIF\"\ndate_added: \"2022-03-24\"\nfonts {\n  name: \"Plus Jakarta Sans\"\n  style: \"normal\"\n  weight: 400\n  filename: \"PlusJakartaSans[wght].ttf\"\n  post_script_name: \"PlusJakartaSans-Regular\"\n  full_name: \"Plus Jakarta Sans Regular\"\n  copyright: \"Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)\"\n}\nfonts {\n  name: \"Plus Jakarta Sans\"\n  style: \"italic\"\n  weight: 400\n  filename: \"PlusJakartaSans-Italic[wght].ttf\"\n  post_script_name: \"PlusJakartaSans-Italic\"\n  full_name: \"Plus Jakarta Sans Italic\"\n  copyright: \"Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)\"\n}\nsubsets: \"cyrillic-ext\"\nsubsets: \"latin\"\nsubsets: \"latin-ext\"\nsubsets: \"menu\"\nsubsets: \"vietnamese\"\naxes {\n  tag: \"wght\"\n  min_value: 200.0\n  max_value: 800.0\n}\nsource {\n  repository_url: \"https://github.com/googlefonts/PlusJakartaSans\"\n  commit: \"163c006ff169bbb932757276b98a26f36a1409d8\"\n  files {\n    source_file: \"OFL.txt\"\n    dest_file: \"OFL.txt\"\n  }\n  files {\n    source_file: \"fonts/variable/PlusJakartaSans[wght].ttf\"\n    dest_file: \"PlusJakartaSans[wght].ttf\"\n  }\n  files {\n    source_file: \"fonts/variable/PlusJakartaSans-Italic[wght].ttf\"\n    dest_file: \"PlusJakartaSans-Italic[wght].ttf\"\n  }\n  branch: \"master\"\n  config_yaml: \"sources/config.yaml\"\n}\n",
+    "licenseEvidence": "Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LIC",
+    "weights": [
+      "400"
+    ],
+    "axesDeclared": [
+      "wght"
+    ],
+    "subsets": [
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "menu",
+      "vietnamese"
+    ],
+    "glyphCoverage": "Inspect subset metadata; Latin specimens use actual downloaded Latin subset; no Shona/Ndebele coverage certification claimed",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "S\u00f6hne",
+    "provider": "Klim",
+    "source": "https://klim.co.nz/retail-fonts/soehne/",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "cost": "No current project quote verified; do not budget from unverified third-party price",
+    "availability": "Not acquired; no licensed trial available in this session",
+    "pageTitle": "S\u00f6hne fonts \u00b7 Klim Type Foundry",
+    "pageBytes": 150502,
+    "pageFetch": "Reached source HTML; dynamic specimen/cart may be unavailable",
+    "weights": "Not independently parsed; inspect foundry specimen before licensing",
+    "glyphCoverage": "Not independently verified; no trial rendered",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Neue Montreal",
+    "provider": "Pangram Pangram",
+    "source": "https://pangrampangram.com/products/neue-montreal",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "cost": "No current project quote verified; do not budget from unverified third-party price",
+    "availability": "Not acquired; no licensed trial available in this session",
+    "sourceIssue": "HTTP Error 429: Too Many Requests",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "ABC Diatype",
+    "provider": "Dinamo",
+    "source": "https://abcdinamo.com/typefaces/diatype",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "cost": "No current project quote verified; do not budget from unverified third-party price",
+    "availability": "Not acquired; no licensed trial available in this session",
+    "pageTitle": "Diatype  \u2014  Dinamo Typefaces",
+    "pageBytes": 588150,
+    "pageFetch": "Reached source HTML; dynamic specimen/cart may be unavailable",
+    "weights": "Not independently parsed; inspect foundry specimen before licensing",
+    "glyphCoverage": "Not independently verified; no trial rendered",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Suisse Int\u2019l",
+    "provider": "Swiss Typefaces",
+    "source": "https://www.swisstypefaces.com/fonts/suisse/",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "cost": "No current project quote verified; do not budget from unverified third-party price",
+    "availability": "Not acquired; no licensed trial available in this session",
+    "pageTitle": " Suisse \u2013 Swiss Typefaces",
+    "pageBytes": 242867,
+    "pageFetch": "Reached source HTML; dynamic specimen/cart may be unavailable",
+    "weights": "Not independently parsed; inspect foundry specimen before licensing",
+    "glyphCoverage": "Not independently verified; no trial rendered",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Switzer",
+    "provider": "Indian Type Foundry / Fontshare",
+    "source": "https://www.fontshare.com/fonts/switzer",
+    "licenseUrl": "https://www.fontshare.com/licenses",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "cost": "Listed as free collection; exact licence terms govern",
+    "availability": "Not acquired in this session",
+    "sourceIssue": "'NoneType' object has no attribute 'group'",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "General Sans",
+    "provider": "Indian Type Foundry / Fontshare",
+    "source": "https://www.fontshare.com/fonts/general-sans",
+    "licenseUrl": "https://www.fontshare.com/licenses",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "cost": "Listed as free collection; exact licence terms govern",
+    "availability": "Not acquired in this session",
+    "sourceIssue": "'NoneType' object has no attribute 'group'",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Satoshi",
+    "provider": "Indian Type Foundry / Fontshare",
+    "source": "https://www.fontshare.com/fonts/satoshi",
+    "licenseUrl": "https://www.fontshare.com/licenses",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "cost": "Listed as free collection; exact licence terms govern",
+    "availability": "Not acquired in this session",
+    "sourceIssue": "'NoneType' object has no attribute 'group'",
+    "date": "2026-12-12"
+  },
+  {
+    "family": "Cabinet Grotesk",
+    "provider": "Indian Type Foundry / Fontshare",
+    "source": "https://www.fontshare.com/fonts/cabinet-grotesk",
+    "licenseUrl": "https://www.fontshare.com/licenses",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "cost": "Listed as free collection; exact licence terms govern",
+    "availability": "Not acquired in this session",
+    "sourceIssue": "'NoneType' object has no attribute 'group'",
+    "date": "2026-12-12"
+  }
+]

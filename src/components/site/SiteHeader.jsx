@@ -1,8 +1,8 @@
 // FILE LOCATION IN THE SITE: src/components/site/SiteHeader.jsx
 import { useEffect, useRef, useState } from "react";
-import { Link, useLocation } from "@tanstack/react-router";
+import { Link, useLocation, useNavigate } from "@tanstack/react-router";
 import * as Dialog from "@radix-ui/react-dialog";
-import { ChevronDown, Menu, X, ArrowRight, Phone, MessageCircle, ClipboardList } from "lucide-react";
+import { ChevronDown, Menu, X, ArrowRight, Phone, MessageCircle, ClipboardList, Search } from "lucide-react";
 import Wordmark from "@/components/site/Wordmark";
 import { Image } from "@/components/ui/image";
 import { useQuote } from "@/lib/QuoteContext";
@@ -18,6 +18,7 @@ export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { count, setOpen } = useQuote();
   const headerRef = useRef(null);
+  const navigate = useNavigate();
   const pathname = useLocation({ select: (location) => location.pathname });
 
   useEffect(() => { setMenu(null); setMobileOpen(false); }, [pathname]);
@@ -52,7 +53,7 @@ export default function SiteHeader() {
       className="site-header sticky top-0 z-50 bg-surface"
       onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setMenu(null); }}
     >
-      <header className="shell header-inner flex items-center justify-between gap-6">
+      <header className="shell header-inner v2-header-inner flex items-center justify-between gap-6">
         <Link to="/" aria-label="Scantop IT Solutions — home" onClick={() => setMenu(null)}>
           <Wordmark />
         </Link>
@@ -84,6 +85,11 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2.5">
+          <form className="header-catalogue-search" role="search" onSubmit={e => { e.preventDefault(); const q = new FormData(e.currentTarget).get('q').trim(); setMenu(null); navigate({to:'/products',search:{q:q||undefined}}); }}>
+            <label htmlFor="header-query" className="sr-only">Search equipment</label>
+            <input id="header-query" name="q" type="search" placeholder="Find equipment" maxLength={160}/>
+            <button type="submit" aria-label="Search catalogue"><Search size={18} aria-hidden="true"/></button>
+          </form>
           <button
             type="button"
             onClick={() => setOpen(true)}

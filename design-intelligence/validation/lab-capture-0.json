@@ -1,0 +1,1582 @@
+{
+  "conditions": "Microsoft Edge, localhost static HTTP, warm browser cache across samples, no CPU/network throttling, reduced motion, screenshots after fonts and image decode. Metrics are observations, not Lighthouse scores.",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "results": [
+    {
+      "id": "home-a",
+      "path": "prototype.html?view=home-a",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Technology.Put to work. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 28.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 11.900000005960464
+        }
+      ],
+      "resourceBytes": 741785,
+      "fcp": 112,
+      "domReady": 179.69999999552965,
+      "cls": 0.00011177232530381944,
+      "lcp": 1360,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-b",
+      "path": "prototype.html?view=home-b",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "The right IT.Working together. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 31
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 29.799999997019768
+        }
+      ],
+      "resourceBytes": 455251,
+      "fcp": 92,
+      "domReady": 89.40000000596046,
+      "cls": 0.00011177232530381944,
+      "lcp": 228,
+      "clipCandidates": []
+    },
+    {
+      "id": "catalogue",
+      "path": "prototype.html?view=catalogue",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Find the right equipment. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 16.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 24.5
+        }
+      ],
+      "resourceBytes": 719783,
+      "fcp": 96,
+      "domReady": 77.60000000149012,
+      "cls": 0.00011177232530381944,
+      "lcp": 196,
+      "clipCandidates": []
+    },
+    {
+      "id": "monitor",
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 21.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 36.5
+        }
+      ],
+      "resourceBytes": 295389,
+      "fcp": 160,
+      "domReady": 165.19999999552965,
+      "cls": 0.00011177232530381944,
+      "lcp": 344,
+      "clipCandidates": []
+    },
+    {
+      "id": "server",
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "ThinkSystem ST50 V2 \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 26.600000001490116
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 116,
+      "domReady": 117.69999999552965,
+      "cls": 0.00011177232530381944,
+      "lcp": 300,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-a",
+      "path": "prototype.html?view=home-a",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Technology.Put to work. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 32.69999999552965
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 36.79999999701977
+        }
+      ],
+      "resourceBytes": 740495,
+      "fcp": 144,
+      "domReady": 153,
+      "cls": 0.00024107866920530796,
+      "lcp": 396,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-b",
+      "path": "prototype.html?view=home-b",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "The right IT.Working together. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 25.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 31.200000002980232
+        }
+      ],
+      "resourceBytes": 341075,
+      "fcp": 144,
+      "domReady": 151.39999999850988,
+      "cls": 0.00024107866920530796,
+      "lcp": 380,
+      "clipCandidates": []
+    },
+    {
+      "id": "catalogue",
+      "path": "prototype.html?view=catalogue",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Find the right equipment. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 69.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 32.899999998509884
+        }
+      ],
+      "resourceBytes": 608029,
+      "fcp": 156,
+      "domReady": 116.10000000149012,
+      "cls": 0.00024107866920530796,
+      "lcp": 256,
+      "clipCandidates": []
+    },
+    {
+      "id": "monitor",
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 48.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 51.19999999552965
+        }
+      ],
+      "resourceBytes": 295389,
+      "fcp": 208,
+      "domReady": 181.39999999850988,
+      "cls": 0.001278394677986701,
+      "lcp": 360,
+      "clipCandidates": []
+    },
+    {
+      "id": "server",
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "ThinkSystem ST50 V2 \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 58.69999999552965
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 68.10000000149012
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 212,
+      "domReady": 212.29999999701977,
+      "cls": 0.00024107866920530796,
+      "lcp": 476,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-a",
+      "path": "prototype.html?view=home-a",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Technology.Put to work. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 34
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 50.100000001490116
+        }
+      ],
+      "resourceBytes": 687225,
+      "fcp": 176,
+      "domReady": 171.89999999850988,
+      "cls": 0.0020468948966174995,
+      "lcp": 1216,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-b",
+      "path": "prototype.html?view=home-b",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "The right IT.Working together. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 39.900000005960464
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 37.29999999701977
+        }
+      ],
+      "resourceBytes": 341075,
+      "fcp": 192,
+      "domReady": 196.10000000149012,
+      "cls": 0.0020468948966174995,
+      "lcp": 1424,
+      "clipCandidates": []
+    },
+    {
+      "id": "catalogue",
+      "path": "prototype.html?view=catalogue",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Find the right equipment. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 23.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 26.5
+        }
+      ],
+      "resourceBytes": 608029,
+      "fcp": 128,
+      "domReady": 97.29999999701977,
+      "cls": 0.0020468948966174995,
+      "lcp": 212,
+      "clipCandidates": []
+    },
+    {
+      "id": "monitor",
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 37.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 45.80000000447035
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 164,
+      "domReady": 126.70000000298023,
+      "cls": 0.004934747531091637,
+      "lcp": 296,
+      "clipCandidates": []
+    },
+    {
+      "id": "server",
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ThinkSystem ST50 V2 \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33.30000000447035
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 41.600000001490116
+        }
+      ],
+      "resourceBytes": 300559,
+      "fcp": 144,
+      "domReady": 150.10000000149012,
+      "cls": 0.0020468948966174995,
+      "lcp": 328,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-a",
+      "path": "prototype.html?view=home-a",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Technology.Put to work. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33.29999999701977
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 45
+        }
+      ],
+      "resourceBytes": 606135,
+      "fcp": 156,
+      "domReady": 158.29999999701977,
+      "cls": 0.002299861680700818,
+      "lcp": 1188,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-b",
+      "path": "prototype.html?view=home-b",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "The right IT.Working together. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 37.599999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 37.900000005960464
+        }
+      ],
+      "resourceBytes": 178089,
+      "fcp": 244,
+      "domReady": 216.70000000298023,
+      "cls": 0.002299861680700818,
+      "lcp": 1528,
+      "clipCandidates": []
+    },
+    {
+      "id": "catalogue",
+      "path": "prototype.html?view=catalogue",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Find the right equipment. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 90.39999999850988
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 57.70000000298023
+        }
+      ],
+      "resourceBytes": 771015,
+      "fcp": 296,
+      "domReady": 315.79999999701977,
+      "cls": 0.002299861680700818,
+      "lcp": 496,
+      "clipCandidates": []
+    },
+    {
+      "id": "monitor",
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 47.30000000447035
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 56.5
+        }
+      ],
+      "resourceBytes": 132403,
+      "fcp": 144,
+      "domReady": 116.29999999701977,
+      "cls": 0.002299861680700818,
+      "lcp": 360,
+      "clipCandidates": []
+    },
+    {
+      "id": "server",
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "ThinkSystem ST50 V2 \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 24.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 29.200000002980232
+        }
+      ],
+      "resourceBytes": 300559,
+      "fcp": 104,
+      "domReady": 95.69999999552965,
+      "cls": 0.002299861680700818,
+      "lcp": 204,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-a",
+      "path": "prototype.html?view=home-a",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Technology.Put to work. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 54.100000001490116
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 41
+        }
+      ],
+      "resourceBytes": 606135,
+      "fcp": 488,
+      "domReady": 481.8999999985099,
+      "cls": 0.0020667026146442523,
+      "lcp": 672,
+      "clipCandidates": []
+    },
+    {
+      "id": "home-b",
+      "path": "prototype.html?view=home-b",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "The right IT.Working together. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 46.80000000447035
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 20.700000002980232
+        }
+      ],
+      "resourceBytes": 341075,
+      "fcp": 100,
+      "domReady": 90.79999999701977,
+      "cls": 0.0020667026146442523,
+      "lcp": 600,
+      "clipCandidates": []
+    },
+    {
+      "id": "catalogue",
+      "path": "prototype.html?view=catalogue",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Find the right equipment. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 21.299999997019768
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 26.30000000447035
+        }
+      ],
+      "resourceBytes": 719783,
+      "fcp": 128,
+      "domReady": 133.89999999850988,
+      "cls": 0.0020667026146442523,
+      "lcp": 1144,
+      "clipCandidates": []
+    },
+    {
+      "id": "monitor",
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 53.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 50.29999999701977
+        }
+      ],
+      "resourceBytes": 295389,
+      "fcp": 124,
+      "domReady": 133,
+      "cls": 0.0020667026146442523,
+      "lcp": 376,
+      "clipCandidates": []
+    },
+    {
+      "id": "server",
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "ThinkSystem ST50 V2 \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 80.70000000298023
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 76.10000000149012
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 256,
+      "domReady": 268.8999999985099,
+      "cls": 0.0020667026146442523,
+      "lcp": 588,
+      "clipCandidates": []
+    }
+  ],
+  "errors": []
+}

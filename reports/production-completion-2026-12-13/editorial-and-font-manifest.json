@@ -1,0 +1,53 @@
+{
+  "editorial": [
+    {
+      "file": "public/assets/editorial/architecture-1536.webp",
+      "sha256": "cad7b935b8e6988264c86e20650c516bb5ed9fe220bcd47f673475bfa064bddb",
+      "origin": "design-intelligence/experiments/assets/architecture-1536.webp",
+      "kind": "Generated illustrative infrastructure study; not Scantop premises or an exact SKU",
+      "prompt": "design-intelligence/asset-intelligence/image-prompts/architecture.txt"
+    },
+    {
+      "file": "public/assets/editorial/architecture-768.webp",
+      "sha256": "823573673093ef576fd84261037ad11da16dd0b18669acd502b3afe6a7801413",
+      "origin": "design-intelligence/experiments/assets/architecture-768.webp",
+      "kind": "Generated illustrative infrastructure study; not Scantop premises or an exact SKU",
+      "prompt": "design-intelligence/asset-intelligence/image-prompts/architecture.txt"
+    }
+  ],
+  "fonts": [
+    {
+      "file": "public/assets/fonts/schibsted-grotesk.woff2",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 400.0,
+          "max": 900.0,
+          "default": 400.0
+        }
+      ],
+      "license": "public/assets/fonts/schibsted-grotesk-OFL.txt",
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05"
+    },
+    {
+      "file": "public/assets/fonts/public-sans.woff2",
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100.0,
+          "max": 900.0,
+          "default": 100.0
+        }
+      ],
+      "license": "public/assets/fonts/public-sans-OFL.txt",
+      "sha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68"
+    }
+  ],
+  "clientCampaign": [
+    "public/assets/hero/hero-hardware-alt.webp",
+    "public/assets/hero/hero-main.png"
+  ],
+  "productDerivatives": "catalogue-asset-manifest.json",
+  "legacyOriginals": "../../design-intelligence/asset-intelligence/legacy-asset-manifest.json",
+  "deferredWorkplace": "No new workplace art integrated; original production assets unchanged."
+}

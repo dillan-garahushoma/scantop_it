@@ -1,0 +1,1582 @@
+{
+  "conditions": "Microsoft Edge, localhost static HTTP, warm browser cache across samples, no CPU/network throttling, reduced motion, screenshots after fonts and image decode. Metrics are observations, not Lighthouse scores.",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "results": [
+    {
+      "id": "workplace",
+      "path": "prototype.html?view=workplace",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 931.2999999970198
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 100.60000000149012
+        }
+      ],
+      "resourceBytes": 442473,
+      "fcp": 1144,
+      "domReady": 1181.2999999970198,
+      "cls": 0.00013412679036458333,
+      "lcp": 1444,
+      "clipCandidates": []
+    },
+    {
+      "id": "exploded",
+      "path": "prototype.html?view=exploded",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 120.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 57.5
+        }
+      ],
+      "resourceBytes": 305078,
+      "fcp": 248,
+      "domReady": 185.69999999552965,
+      "cls": 0.00982953011469586,
+      "lcp": 332,
+      "clipCandidates": []
+    },
+    {
+      "id": "process",
+      "path": "prototype.html?view=process",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "From first messageto approval. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 168.39999999850988
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 37.29999999701977
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 248,
+      "domReady": 238.89999999850988,
+      "cls": 0.00013412679036458333,
+      "lcp": 364,
+      "clipCandidates": []
+    },
+    {
+      "id": "services",
+      "path": "prototype.html?view=services",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Technical expertise.Applied to your IT. \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 31.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 41.100000001490116
+        }
+      ],
+      "resourceBytes": 404019,
+      "fcp": 136,
+      "domReady": 132.5,
+      "cls": 0.00013412679036458333,
+      "lcp": 372,
+      "clipCandidates": []
+    },
+    {
+      "id": "support",
+      "path": "prototype.html?view=support",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "title": "Somethingnot working? \u2014 Scantop creative study",
+      "scrollWidth": 1440,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 24.799999997019768
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 24.099999994039536
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 132,
+      "domReady": 139.70000000298023,
+      "cls": 0.00013412679036458333,
+      "lcp": 300,
+      "clipCandidates": []
+    },
+    {
+      "id": "workplace",
+      "path": "prototype.html?view=workplace",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 27.299999997019768
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33.399999998509884
+        }
+      ],
+      "resourceBytes": 182995,
+      "fcp": 108,
+      "domReady": 96.89999999850988,
+      "cls": 0.00028929440304636955,
+      "lcp": 208,
+      "clipCandidates": []
+    },
+    {
+      "id": "exploded",
+      "path": "prototype.html?view=exploded",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 12.800000004470348
+        }
+      ],
+      "resourceBytes": 422002,
+      "fcp": 96,
+      "domReady": 77.20000000298023,
+      "cls": 0.00028929440304636955,
+      "lcp": 132,
+      "clipCandidates": []
+    },
+    {
+      "id": "process",
+      "path": "prototype.html?view=process",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "From first messageto approval. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 20.80000000447035
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 40
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 112,
+      "domReady": 101.79999999701977,
+      "cls": 0.00028929440304636955,
+      "lcp": 180,
+      "clipCandidates": []
+    },
+    {
+      "id": "services",
+      "path": "prototype.html?view=services",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Technical expertise.Applied to your IT. \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 54.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 49.29999999701977
+        }
+      ],
+      "resourceBytes": 404019,
+      "fcp": 148,
+      "domReady": 152.39999999850988,
+      "cls": 0.00028929440304636955,
+      "lcp": 532,
+      "clipCandidates": []
+    },
+    {
+      "id": "support",
+      "path": "prototype.html?view=support",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "title": "Somethingnot working? \u2014 Scantop creative study",
+      "scrollWidth": 768,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 82.39999999850988
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 63.600000001490116
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 212,
+      "domReady": 174.79999999701977,
+      "cls": 0.0012020370922982693,
+      "lcp": 296,
+      "clipCandidates": []
+    },
+    {
+      "id": "workplace",
+      "path": "prototype.html?view=workplace",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 55.20000000298023
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 57.399999998509884
+        }
+      ],
+      "resourceBytes": 294749,
+      "fcp": 188,
+      "domReady": 152.79999999701977,
+      "cls": 0.0024562738759409996,
+      "lcp": 504,
+      "clipCandidates": []
+    },
+    {
+      "id": "exploded",
+      "path": "prototype.html?view=exploded",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 295.3999999985099
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 58.599999994039536
+        }
+      ],
+      "resourceBytes": 473768,
+      "fcp": 624,
+      "domReady": 632.8999999985099,
+      "cls": 0.0024562738759409996,
+      "lcp": 908,
+      "clipCandidates": []
+    },
+    {
+      "id": "process",
+      "path": "prototype.html?view=process",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "From first messageto approval. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 55.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 89.29999999701977
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 184,
+      "domReady": 195.39999999850988,
+      "cls": 0.0024562738759409996,
+      "lcp": 316,
+      "clipCandidates": []
+    },
+    {
+      "id": "services",
+      "path": "prototype.html?view=services",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Technical expertise.Applied to your IT. \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 53
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 43.5
+        }
+      ],
+      "resourceBytes": 404019,
+      "fcp": 192,
+      "domReady": 182.29999999701977,
+      "cls": 0.0024562738759409996,
+      "lcp": 624,
+      "clipCandidates": []
+    },
+    {
+      "id": "support",
+      "path": "prototype.html?view=support",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Somethingnot working? \u2014 Scantop creative study",
+      "scrollWidth": 390,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 19.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 25
+        }
+      ],
+      "resourceBytes": 184169,
+      "fcp": 76,
+      "domReady": 82.5,
+      "cls": 0.0024562738759409996,
+      "lcp": 160,
+      "clipCandidates": []
+    },
+    {
+      "id": "workplace",
+      "path": "prototype.html?view=workplace",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 44.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 60.29999999701977
+        }
+      ],
+      "resourceBytes": 294749,
+      "fcp": 180,
+      "domReady": 151.5,
+      "cls": 0.002759834016840982,
+      "lcp": 444,
+      "clipCandidates": []
+    },
+    {
+      "id": "exploded",
+      "path": "prototype.html?view=exploded",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 72.70000000298023
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 145.90000000596046
+        }
+      ],
+      "resourceBytes": 422002,
+      "fcp": 272,
+      "domReady": 226.30000000447035,
+      "cls": 0.002759834016840982,
+      "lcp": 736,
+      "clipCandidates": []
+    },
+    {
+      "id": "process",
+      "path": "prototype.html?view=process",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "From first messageto approval. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 40.399999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 58
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 164,
+      "domReady": 167.19999999552965,
+      "cls": 0.002759834016840982,
+      "lcp": 280,
+      "clipCandidates": []
+    },
+    {
+      "id": "services",
+      "path": "prototype.html?view=services",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Technical expertise.Applied to your IT. \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 34.5
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 44.30000000447035
+        }
+      ],
+      "resourceBytes": 404019,
+      "fcp": 156,
+      "domReady": 132.20000000298023,
+      "cls": 0.002759834016840982,
+      "lcp": 240,
+      "clipCandidates": []
+    },
+    {
+      "id": "support",
+      "path": "prototype.html?view=support",
+      "width": 375,
+      "height": 812,
+      "status": 200,
+      "title": "Somethingnot working? \u2014 Scantop creative study",
+      "scrollWidth": 375,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 35.20000000298023
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 81.30000000447035
+        }
+      ],
+      "resourceBytes": 132403,
+      "fcp": 176,
+      "domReady": 138.80000000447035,
+      "cls": 0.002759834016840982,
+      "lcp": 376,
+      "clipCandidates": []
+    },
+    {
+      "id": "workplace",
+      "path": "prototype.html?view=workplace",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 148.20000000298023
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 138.10000000149012
+        }
+      ],
+      "resourceBytes": 346515,
+      "fcp": 412,
+      "domReady": 461.19999999552965,
+      "cls": 0.0024800431375731026,
+      "lcp": 724,
+      "clipCandidates": []
+    },
+    {
+      "id": "exploded",
+      "path": "prototype.html?view=exploded",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Everything worksbetter together. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 92.10000000149012
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 32.899999998509884
+        }
+      ],
+      "resourceBytes": 422002,
+      "fcp": 196,
+      "domReady": 163.39999999850988,
+      "cls": 0.0024800431375731026,
+      "lcp": 444,
+      "clipCandidates": []
+    },
+    {
+      "id": "process",
+      "path": "prototype.html?view=process",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "From first messageto approval. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 49.099999994039536
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 41.19999999552965
+        }
+      ],
+      "resourceBytes": 244157,
+      "fcp": 172,
+      "domReady": 180.60000000149012,
+      "cls": 0.0024800431375731026,
+      "lcp": 288,
+      "clipCandidates": []
+    },
+    {
+      "id": "services",
+      "path": "prototype.html?view=services",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Technical expertise.Applied to your IT. \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 33.899999998509884
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 39.399999998509884
+        }
+      ],
+      "resourceBytes": 404019,
+      "fcp": 144,
+      "domReady": 135.20000000298023,
+      "cls": 0.0024800431375731026,
+      "lcp": 580,
+      "clipCandidates": []
+    },
+    {
+      "id": "support",
+      "path": "prototype.html?view=support",
+      "width": 320,
+      "height": 812,
+      "status": 200,
+      "title": "Somethingnot working? \u2014 Scantop creative study",
+      "scrollWidth": 320,
+      "overflow": false,
+      "images": [],
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded",
+          "weight": "200 800"
+        },
+        {
+          "family": "Schibsted",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Instrument",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Public",
+          "status": "loaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Bricolage",
+          "status": "unloaded",
+          "weight": "400 700"
+        },
+        {
+          "family": "Plex",
+          "status": "unloaded",
+          "weight": "400 700"
+        }
+      ],
+      "fontRequests": [
+        {
+          "name": "http://127.0.0.1:4178/assets/schibsted-grotesk.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 30.600000001490116
+        },
+        {
+          "name": "http://127.0.0.1:4178/assets/public-sans.woff2",
+          "encoded": 0,
+          "decoded": 0,
+          "duration": 17
+        }
+      ],
+      "resourceBytes": 295923,
+      "fcp": 160,
+      "domReady": 142.5,
+      "cls": 0.0024800431375731026,
+      "lcp": 212,
+      "clipCandidates": []
+    }
+  ],
+  "errors": []
+}

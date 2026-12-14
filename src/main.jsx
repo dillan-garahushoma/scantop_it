@@ -5,6 +5,7 @@ import { RouterProvider } from "@tanstack/react-router";
 import { getRouter } from "./router";
 import "./index.css";
 import "./styles/phase-two.css";
+import "./styles/redevelopment-v2.css";
 
 const { router, queryClient } = getRouter();
 

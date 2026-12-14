@@ -1,0 +1,288 @@
+{
+  "results": [
+    {
+      "id": "home-a",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-b",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "workplace",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "exploded",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "process",
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-a",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-b",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "workplace",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "exploded",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "process",
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-a",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-b",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "workplace",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "exploded",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "process",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-a",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-b",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "workplace",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "exploded",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "process",
+      "width": 375,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-a",
+      "width": 320,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "home-b",
+      "width": 320,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "workplace",
+      "width": 320,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "exploded",
+      "width": 320,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "id": "process",
+      "width": 320,
+      "height": 812,
+      "overflow": false,
+      "brokenImages": []
+    }
+  ],
+  "mappings": [
+    {
+      "id": "workstations",
+      "links": [
+        {
+          "text": "Computers & laptops",
+          "href": "prototype.html?view=enquiry&category=computers-laptops"
+        },
+        {
+          "text": "Software & licensing",
+          "href": "prototype.html?view=catalogue&category=Software"
+        },
+        {
+          "text": "Discuss it support & consulting",
+          "href": "prototype.html?view=enquiry&intent=service&service=support"
+        },
+        {
+          "text": "Discuss software & licensing",
+          "href": "prototype.html?view=enquiry&intent=service&service=licensing"
+        }
+      ]
+    },
+    {
+      "id": "connectivity",
+      "links": [
+        {
+          "text": "Networking equipment",
+          "href": "prototype.html?view=catalogue&category=Networking"
+        },
+        {
+          "text": "Discuss networking & infrastructure",
+          "href": "prototype.html?view=enquiry&intent=service&service=network"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "links": [
+        {
+          "text": "Servers",
+          "href": "prototype.html?view=catalogue&category=Servers"
+        },
+        {
+          "text": "Storage",
+          "href": "prototype.html?view=catalogue&category=Storage"
+        },
+        {
+          "text": "Discuss backup & data recovery",
+          "href": "prototype.html?view=enquiry&intent=service&service=backup"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "links": [
+        {
+          "text": "Power protection",
+          "href": "prototype.html?view=catalogue&category=Power"
+        },
+        {
+          "text": "Discuss it support & consulting",
+          "href": "prototype.html?view=enquiry&intent=service&service=support"
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "links": [
+        {
+          "text": "Printing & consumables",
+          "href": "prototype.html?view=catalogue&category=Printing"
+        },
+        {
+          "text": "Discuss it support & consulting",
+          "href": "prototype.html?view=enquiry&intent=service&service=support"
+        },
+        {
+          "text": "Discuss networking & infrastructure",
+          "href": "prototype.html?view=enquiry&intent=service&service=network"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "links": [
+        {
+          "text": "CCTV & surveillance equipment",
+          "href": "prototype.html?view=enquiry&category=cctv-surveillance"
+        },
+        {
+          "text": "Discuss cctv & surveillance",
+          "href": "prototype.html?view=enquiry&intent=service&service=surveillance"
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "links": [
+        {
+          "text": "Discuss managed it support",
+          "href": "prototype.html?view=enquiry&intent=managed&service=managed"
+        },
+        {
+          "text": "Discuss it support & consulting",
+          "href": "prototype.html?view=enquiry&intent=service&service=support"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+[
+  {
+    "path": "src\\index.css",
+    "sha256": "E5E5CF6B0802D267EB6393E095CE8B209ABA038C722710273CEFEFA5EC51FA40"
+  },
+  {
+    "path": "src\\main.jsx",
+    "sha256": "5C3251598A640B23D6B3DF89D8198D2FB3EA1DDF43EE474081531597A1813643"
+  },
+  {
+    "path": "src\\router.jsx",
+    "sha256": "62916BD8B4C0B08A1F07553CCBFEEEF6704405ECB82A165F80BFB75C3EEB60E6"
+  },
+  {
+    "path": "src\\routeTree.gen.ts",
+    "sha256": "53BD21EA18BEF06A185B80C13961BBC791F45C1326ADD9F304564D4BC3089E49"
+  },
+  {
+    "path": "src\\components\\DefaultCatchBoundary.jsx",
+    "sha256": "7393DB9EB0CBDF2F62AA2B84C8FAFD2CA16C86CEE5205FB1F597277F5C273600"
+  },
+  {
+    "path": "src\\components\\NotFound.jsx",
+    "sha256": "6668B5F9968F1FFEAA677FC9C5AA4226A052DFE9F0B6CDAB0930EB465049D2BA"
+  },
+  {
+    "path": "src\\components\\auth\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\forms\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\forms\\EnquiryForm.jsx",
+    "sha256": "9D660FB426F34C0170D0EF1F7FD6484F9C319CAA6B0A53E0C05630FF3C52478C"
+  },
+  {
+    "path": "src\\components\\forms\\FormField.jsx",
+    "sha256": "A1331CCA9C07E1B8907F55F9C6BBFAAFF22B6486CFA37BF6CA878400327267FE"
+  },
+  {
+    "path": "src\\components\\forms\\SupportForm.jsx",
+    "sha256": "1965DE2AFCAB34B6BFC95B2253F6537AF2277CBF0393EDDDE524BF5B3F2689CE"
+  },
+  {
+    "path": "src\\components\\home\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\home\\AudiencePathways.jsx",
+    "sha256": "55D90A66B6B98D3EB8B9F50B2866233D5F39569B563D22603E3FA2957D25F6B3"
+  },
+  {
+    "path": "src\\components\\home\\CategoryGrid.jsx",
+    "sha256": "7D307526CFFF743A887937F553F42CC4BD0873DEC4ECD9F0908429C81D7986F8"
+  },
+  {
+    "path": "src\\components\\home\\ContactBand.jsx",
+    "sha256": "4F51DC60F53C2DC408530FA670859F10143800809474CDF363479A5E487845B9"
+  },
+  {
+    "path": "src\\components\\home\\EnquirySteps.jsx",
+    "sha256": "EB203C2FC01CFA8145BC39B370B6027B5212A1977CA825DED5F2EC14BEF92964"
+  },
+  {
+    "path": "src\\components\\home\\Hero.jsx",
+    "sha256": "545AED5F6AF685FE1C897EDEF027996E3D5BF01EE87B34861B4BC757098A158F"
+  },
+  {
+    "path": "src\\components\\home\\RelationshipFlow.jsx",
+    "sha256": "FC57FA6CFA1A829081A880A99A5FCA3F547707A072BD8B4004633399BFECF496"
+  },
+  {
+    "path": "src\\components\\home\\ServicesGrid.jsx",
+    "sha256": "A8B7B60D2493EFB9626CBDE81506A0FCABD6C3BC3C9DFF8B1AB11C16CDC75CD7"
+  },
+  {
+    "path": "src\\components\\home\\workplace\\capabilities.js",
+    "sha256": "EB13F9DB768083DFB46C11355B639A633B9E754C808E882BC1602764F9B56317"
+  },
+  {
+    "path": "src\\components\\home\\workplace\\ConnectedWorkplace.jsx",
+    "sha256": "F02EF64E5E2195353B43EB62C4C7369F5F95175A3050DE9504276F5F626CB254"
+  },
+  {
+    "path": "src\\components\\home\\workplace\\workplace.css",
+    "sha256": "AD8F5C1883922FC07B651865F9EF501BFBDA1A72B9A5637A8AC04AD5BFC8E35E"
+  },
+  {
+    "path": "src\\components\\home\\workplace\\WorkplaceDetails.jsx",
+    "sha256": "38B0B0E784CC0A555A3B16369F32F7178D1087870F8E1C192132DF4926748E24"
+  },
+  {
+    "path": "src\\components\\home\\workplace\\WorkplaceMap.jsx",
+    "sha256": "A1B91D1910BAB67216BE57E2FED419C45865411B609DC43CCCF8A4A5F6F1D5B2"
+  },
+  {
+    "path": "src\\components\\products\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\products\\CategoryCard.jsx",
+    "sha256": "D497D91BA1640F157B4C7C34D78E18592DFC9A47BB3A40B1F50F3328C326AB39"
+  },
+  {
+    "path": "src\\components\\products\\ProductTypeCard.jsx",
+    "sha256": "91F852B1DB7EE76DA401DE5D50C19B08810BB33378DEF2A1ABA518A3C803EBD6"
+  },
+  {
+    "path": "src\\components\\quote\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\quote\\QuoteDrawer.jsx",
+    "sha256": "63CED0B601FF8791151356E959BD1F24A1E61A92474C03C0A64A24FD5CCD13F7"
+  },
+  {
+    "path": "src\\components\\quote\\QuoteMobileBar.jsx",
+    "sha256": "9EB4CA321FAD1A9B43C69CFFEC3F09203A6995AC00AE97FD9D8DBF73C09736ED"
+  },
+  {
+    "path": "src\\components\\site\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\site\\Preloader.jsx",
+    "sha256": "11FD6E572EAB0298E7A8A2D67FA3A73724E94F04F364722AB2A7BAE3CFA73565"
+  },
+  {
+    "path": "src\\components\\site\\SiteFooter.jsx",
+    "sha256": "5153A44440B5255034E9023A9FEE90952398C604A013D7C4A0E15E376A745358"
+  },
+  {
+    "path": "src\\components\\site\\SiteHeader.jsx",
+    "sha256": "707957F73CF7677AC84577C04E766E4AA18A4BF6EF851A7CAD2F04A9D0500229"
+  },
+  {
+    "path": "src\\components\\site\\SiteLayout.jsx",
+    "sha256": "0DB2E9C519E9891528BEB818D9074C52F5EE4D4A0A4FDC5A2CFDFA0EDA2D4EEE"
+  },
+  {
+    "path": "src\\components\\site\\Wordmark.jsx",
+    "sha256": "C4FABFB05DC30F164EA67CB7AEF227ACD46EBF2A7FCBF449BFD85ED922D9D06F"
+  },
+  {
+    "path": "src\\components\\ui\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\components\\ui\\accordion.jsx",
+    "sha256": "09C28F09C9B881AC4D485061C7DCDEC2C0A5602A9986E25DF92FC38CC98E489E"
+  },
+  {
+    "path": "src\\components\\ui\\alert-dialog.jsx",
+    "sha256": "A5DB5CF9358397948105821EB2001BFC3E3E60D39C73AB58D1C735C32FB64F97"
+  },
+  {
+    "path": "src\\components\\ui\\alert.jsx",
+    "sha256": "7606FB91F0FD3414443DBEADAE5C35D4F845B489F67687D4CAD5EF1ED986BCA3"
+  },
+  {
+    "path": "src\\components\\ui\\aspect-ratio.jsx",
+    "sha256": "2D6B0A90B67D366090793CA789B04A66D58D66F623D6A6069A6393ADE26E103B"
+  },
+  {
+    "path": "src\\components\\ui\\avatar.jsx",
+    "sha256": "48E51F9DFF01F4A7F96DA4AC9F71B9CF5469BA70870EFB590C932F3567AFDC84"
+  },
+  {
+    "path": "src\\components\\ui\\badge.jsx",
+    "sha256": "152205392310E1F5EA20C9404E2210880D9404419CE7CCE704BAC805C3BD696F"
+  },
+  {
+    "path": "src\\components\\ui\\breadcrumb.jsx",
+    "sha256": "BA522B75194EFF1EA9A73547E6354BC0773E5269A9532D710475BE5244873F0B"
+  },
+  {
+    "path": "src\\components\\ui\\button.jsx",
+    "sha256": "156DD0912F92FEAB8A1EC559DFBD9F51AA9B9BA190C9D1B5063454568DF80CD4"
+  },
+  {
+    "path": "src\\components\\ui\\calendar.jsx",
+    "sha256": "C0BE380375A0F84F87A240AB3F9E3EB7A580EA6A4ED3FB4666CFA48A2766845A"
+  },
+  {
+    "path": "src\\components\\ui\\card.jsx",
+    "sha256": "9263895F7F34C659CA861E7A68444F688D130807C674DCFD26748339AD554A3E"
+  },
+  {
+    "path": "src\\components\\ui\\carousel.jsx",
+    "sha256": "47EB7CA64E01D43235BBAEC6ECAE500048518ED114ECED3FCB7EA1A0F43A1ACA"
+  },
+  {
+    "path": "src\\components\\ui\\chart.jsx",
+    "sha256": "475A793AC301DEC3AF6B5D15690A55D786A7027CCCA16C9C2031366CEC1F2280"
+  },
+  {
+    "path": "src\\components\\ui\\checkbox.jsx",
+    "sha256": "80EDCDCF30E0160FC93E2A1A79AC64722F8B2F0FB4092A080FA98ED43F27CAFC"
+  },
+  {
+    "path": "src\\components\\ui\\collapsible.jsx",
+    "sha256": "8359E2DAE99B6172A8AE9CFB4B369C4DE8F82C10295261C7E9BA6195CE5642F5"
+  },
+  {
+    "path": "src\\components\\ui\\command.jsx",
+    "sha256": "E1AF8CA415F78EAA03588FF5D48CD5AF8CFD2B8D273ED13CD48E72B444F7152D"
+  },
+  {
+    "path": "src\\components\\ui\\context-menu.jsx",
+    "sha256": "490451CDAA9BDC831CC1399362021E14201002F4DDBE1D8F92EF59023E5BCF32"
+  },
+  {
+    "path": "src\\components\\ui\\dialog.jsx",
+    "sha256": "F58386956CAB993160C9DC88C87B4C91AD9B7EA141EE75004AA09616EB028D97"
+  },
+  {
+    "path": "src\\components\\ui\\drawer.jsx",
+    "sha256": "570CF3E2E389F2435361EB6EE0065F23215035F4720241100C95410DA608D042"
+  },
+  {
+    "path": "src\\components\\ui\\dropdown-menu.jsx",
+    "sha256": "4CB5C443534B972F871AA06E64E4B5C5134FE3CC78F25D9D6915D35E266D1804"
+  },
+  {
+    "path": "src\\components\\ui\\form.jsx",
+    "sha256": "7AE0BA86485AD2F0E20C3C746D476245732C904DC3745C3E242ECDE19CD4FB9C"
+  },
+  {
+    "path": "src\\components\\ui\\hover-card.jsx",
+    "sha256": "21073D61CDF21ABD2DCCE180A4445D2012842CF4DDE61924537BB69214F5B3BE"
+  },
+  {
+    "path": "src\\components\\ui\\image.jsx",
+    "sha256": "E5944191CC28320186B88981AC1C05278AE15812778F98BC060AAFB96D49DE91"
+  },
+  {
+    "path": "src\\components\\ui\\input-otp.jsx",
+    "sha256": "6CA49BB066261F2F71B91E1AE7686198715C67E39A2E9F8BBD9EE77CDC5841BC"
+  },
+  {
+    "path": "src\\components\\ui\\input.jsx",
+    "sha256": "4E4773EF3125EDE16E29030ED3A981352C47C0C4835C751A374545A705997622"
+  },
+  {
+    "path": "src\\components\\ui\\label.jsx",
+    "sha256": "43F260F190CED9785FA8A32A5030067380B966E3D1FDE2E34A3A56666C30AA58"
+  },
+  {
+    "path": "src\\components\\ui\\menubar.jsx",
+    "sha256": "B3A9465CF04A72075B3B0DBCDA214996DA483F3477A8D75D3BFE9CBD7EB8BE7C"
+  },
+  {
+    "path": "src\\components\\ui\\navigation-menu.jsx",
+    "sha256": "080B9E7B49FB191C7286C75EB62F1A2DEF349B9FF0352795D62CB45573F5B1A0"
+  },
+  {
+    "path": "src\\components\\ui\\pagination.jsx",
+    "sha256": "8E5693D66E26C25DA3ADCB9685AC3FC77881187E27D9C273D0EBD0576C13415A"
+  },
+  {
+    "path": "src\\components\\ui\\popover.jsx",
+    "sha256": "FBB5B21982686F7E08D12EAEC19D89CEFED74D9443328B50E9D7B668011A8611"
+  },
+  {
+    "path": "src\\components\\ui\\progress.jsx",
+    "sha256": "A02DFC8C847C4F802F86C208F5B6961DF9C991F0FD5589362E1D668F74D37DA7"
+  },
+  {
+    "path": "src\\components\\ui\\radio-group.jsx",
+    "sha256": "25A7CDD895958B0B282CB8ECDBB4B064E65E4932FC6E1582A8C876145854B932"
+  },
+  {
+    "path": "src\\components\\ui\\resizable.jsx",
+    "sha256": "BC259817C67651734785A2F41974D896931B717EC40C9C473A1A4E5301772E06"
+  },
+  {
+    "path": "src\\components\\ui\\scroll-area.jsx",
+    "sha256": "78547029DCBDB96A38EABAC986884CAD18E4F4DAE7AC0CA73BE5814AE9629474"
+  },
+  {
+    "path": "src\\components\\ui\\select.jsx",
+    "sha256": "3DB4591CD6B0E8882DB584920F20F5FCA69D10F19F0DC9433C8C7228DB090DC3"
+  },
+  {
+    "path": "src\\components\\ui\\separator.jsx",
+    "sha256": "408A0E153A3B69971239E72EA39DB704C16D046AE62D771E69EB3CA1A8A0CCBD"
+  },
+  {
+    "path": "src\\components\\ui\\sheet.jsx",
+    "sha256": "99F2D458B6C82B0B54335CD905144B55B19C84C58F99921E34F74D1CCE656613"
+  },
+  {
+    "path": "src\\components\\ui\\skeleton.jsx",
+    "sha256": "4B157EEC18607029E4F44B93530C8401A64EE095BD6118FA59B8EAC5F0659EE5"
+  },
+  {
+    "path": "src\\components\\ui\\slider.jsx",
+    "sha256": "3430AA898CF3668CE58F176753CCCB98B35F661010DDF420531A26CC4DC9138D"
+  },
+  {
+    "path": "src\\components\\ui\\sonner.jsx",
+    "sha256": "C4FFAB363B11C5294185ABDAAA96BD667A6A495084883C352683EB10ACB28521"
+  },
+  {
+    "path": "src\\components\\ui\\switch.jsx",
+    "sha256": "B761545165038BDF3A9B5AB759B4BB29023A0D1650A13E1FF10413AAFBCFA7BC"
+  },
+  {
+    "path": "src\\components\\ui\\table.jsx",
+    "sha256": "5F45A73B423DA83321E3211551C9843202806E86EE4239900FB77E529D1DA28B"
+  },
+  {
+    "path": "src\\components\\ui\\tabs.jsx",
+    "sha256": "890E301B9B5205535BBC97AE6A819FAF9A18DF649CA29181EF290AD736A409D6"
+  },
+  {
+    "path": "src\\components\\ui\\textarea.jsx",
+    "sha256": "8B49E990D8108F58AF29C3FCFE4A1D805F08307185C8B20535493CE15275953C"
+  },
+  {
+    "path": "src\\components\\ui\\toast.jsx",
+    "sha256": "74D55390025971DEEB707C7EFD0E2B57F91E3E47AADF01DCED6118D37744079B"
+  },
+  {
+    "path": "src\\components\\ui\\toaster.jsx",
+    "sha256": "ADB3A0C62DC3612F42A1F8E645209AC9896E1CE17A3FA26FFC38C284D7B1EC34"
+  },
+  {
+    "path": "src\\components\\ui\\toggle-group.jsx",
+    "sha256": "A7DCCED9A590C212D334CCC182EB637D53C472F588F5AAB587CB44FC9913CC80"
+  },
+  {
+    "path": "src\\components\\ui\\toggle.jsx",
+    "sha256": "67BF8F2F1F7AE41B510A9DDD9F20C6657B747A4AD610BB4CCE86DF09EDB578C8"
+  },
+  {
+    "path": "src\\components\\ui\\tooltip.jsx",
+    "sha256": "AEBDC5AD780CD624B16E480E9358646B2E0643584996AB7A74A344EC52FBED31"
+  },
+  {
+    "path": "src\\components\\ui\\use-toast.jsx",
+    "sha256": "0FB5A32F7509589F1A546F6E64609D30C0F758DFCEC91EDBB9E6EB88346C42BF"
+  },
+  {
+    "path": "src\\lib\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\lib\\enquiry-transport.js",
+    "sha256": "F217273B240317122D6E5AC5B1F1529D540AE18A588C15F2E10F56689F4A8D38"
+  },
+  {
+    "path": "src\\lib\\query-client.js",
+    "sha256": "B05E0D0F7CE3A5F9A66ABD5B1F5B51942FF5301ECC33F9CCC139A16E3A8C9A74"
+  },
+  {
+    "path": "src\\lib\\QuoteContext.jsx",
+    "sha256": "B5EAF23B1D8698DA43C3F37945743140D39325BAC517414419556A928A2B438B"
+  },
+  {
+    "path": "src\\lib\\service-presentation.js",
+    "sha256": "08CBCD1E19B099D051937B3A3B35B40F5C814CE231BFF7B3D5961A991D0E852B"
+  },
+  {
+    "path": "src\\lib\\site-data.js",
+    "sha256": "99FC12A922A20C530742BF00C712A8DCAEFED40B91D894A04A9E5961D459E6D0"
+  },
+  {
+    "path": "src\\lib\\useExplorerSelection.js",
+    "sha256": "FDA1FC4E514B866DA72B574C48359F2B8BAFE926BBB3EE16DD1EE6D6FA18D388"
+  },
+  {
+    "path": "src\\lib\\utils.js",
+    "sha256": "C5A02637B3B2D22EECE704BE65A4C3779E34D7AB3483DBDE1C1CF2E92D158EC4"
+  },
+  {
+    "path": "src\\routes\\__root.jsx",
+    "sha256": "5B88DEA84344AD9C1E33394DF5DF8605B5FB5E320120C6566531DAAAB23E764D"
+  },
+  {
+    "path": "src\\routes\\_site.jsx",
+    "sha256": "C89A316D08F46842B4A601AD76E5129A4DDC0F9AB366E6A063CF6E80B40DB5EF"
+  },
+  {
+    "path": "src\\routes\\_site\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "src\\routes\\_site\\contact.jsx",
+    "sha256": "7C83AD17F80BD32C0A7F17F471DFC8EA956768E1E59C736AC421B6C15859D1ED"
+  },
+  {
+    "path": "src\\routes\\_site\\enquiry.jsx",
+    "sha256": "D20551B23B9722F37F1EAF4CF8B49D9CE4915C8627486A9132FC47BCA976C1A8"
+  },
+  {
+    "path": "src\\routes\\_site\\index.jsx",
+    "sha256": "3029102E6C85AD09C151F69F865D0394794245FC1AA85AB650E65384E674A01D"
+  },
+  {
+    "path": "src\\routes\\_site\\privacy.jsx",
+    "sha256": "995FBF97C91D4D7A066ABCFF3383D7C33C8EDB775306BF45A3342DFBD7E4DE5F"
+  },
+  {
+    "path": "src\\routes\\_site\\products.$categorySlug.jsx",
+    "sha256": "A1CEC7EC8349F31ADBDC6A09FAE1A6B994566DAC6BE67CAAF2CFD142398174CB"
+  },
+  {
+    "path": "src\\routes\\_site\\products.index.jsx",
+    "sha256": "F5BBBFBEAC7ABBCE4B2D6E7976C5A4845BBF26D01F71FBB83F83932DBAF92F5F"
+  },
+  {
+    "path": "src\\routes\\_site\\services.jsx",
+    "sha256": "1148DBA7CC9F64430EB89E1B3CD27EE7C5DF0D6155E03C18D19D40E882FB69AA"
+  },
+  {
+    "path": "src\\routes\\_site\\support.jsx",
+    "sha256": "7FF694BE5BCD5023DFB9F604A186BF8D5F002CBE17B9284F139DFD21EEEC25C4"
+  },
+  {
+    "path": "src\\styles\\phase-two.css",
+    "sha256": "2D94D4B64E18C5038E88501B85C80CD9C0923234DF3BF27D3947AE6EA900F188"
+  },
+  {
+    "path": "public\\favicon.png",
+    "sha256": "DB4690FB9560C14F8B210CEDDFF2AC8EE93A1D9CB8F43FD054583C8EC68C80CE"
+  },
+  {
+    "path": "public\\favicon.svg",
+    "sha256": "61BC9A161DE58248288E6905425D7180F0624C2865007B97D763FDAC12043A66"
+  },
+  {
+    "path": "public\\icons.svg",
+    "sha256": "B45FA506195CFCDEF406BA9F0C77B36DDC1A7C224040926EC70ABC2FDEA7B93A"
+  },
+  {
+    "path": "public\\assets\\brand\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "public\\assets\\brand\\scantop-logo.png",
+    "sha256": "1C73C245DDB805020AC90C3A531D207BA07F98C260677D97E3724D3A7AE1A61B"
+  },
+  {
+    "path": "public\\assets\\categories\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "public\\assets\\categories\\accessories-peripherals.png",
+    "sha256": "B624BD1D13FE342252B432ED5B439D4E390B45BC3E207ABF0DA8E0B593A4E520"
+  },
+  {
+    "path": "public\\assets\\categories\\cctv-surveillance.png",
+    "sha256": "197583963D177DCECE91EF69087F900ED21E6BF8F90DA6175F58D807D5FEFADC"
+  },
+  {
+    "path": "public\\assets\\categories\\components-upgrades.png",
+    "sha256": "44DE473EAAD5CBCB0F7FA37EBC9549A5E5977E938CBB87F7F0EA6F29C8BC44CE"
+  },
+  {
+    "path": "public\\assets\\categories\\computers-laptops.png",
+    "sha256": "F1C30944AA1CD79FAFB53518A4863F7F3F3FEA9A27F468BCCC51C901422DB621"
+  },
+  {
+    "path": "public\\assets\\categories\\networking.png",
+    "sha256": "D2FD2914339B3C8E5614992BD00F14C671EC405A13C13EE5E6716CC35A272AB9"
+  },
+  {
+    "path": "public\\assets\\categories\\power-protection.png",
+    "sha256": "9E795BC2089354AA9FFD5310864F9A2147A14C5958B2CFBB58C6A0BC2C437B77"
+  },
+  {
+    "path": "public\\assets\\categories\\printing-scanning.png",
+    "sha256": "14F6A749D20E06CCED39737AA681E805D267BBEBC7C4B35C223E7F345DF35A54"
+  },
+  {
+    "path": "public\\assets\\categories\\servers-storage.png",
+    "sha256": "03F436FACA07F02450994F0DBF6770D2CE28ECB6D9B4D25AEA13F2152AD1566F"
+  },
+  {
+    "path": "public\\assets\\categories\\software-licensing.png",
+    "sha256": "086E486E22007BD9F193DC70BB27232095284EC8F8642430478539F9B78DAF12"
+  },
+  {
+    "path": "public\\assets\\experiences\\office-cutaway-1672.webp",
+    "sha256": "1F9C786A74A2522CD224D6769F79840D903BBE33750380AB7832AA6CD441F34C"
+  },
+  {
+    "path": "public\\assets\\experiences\\office-cutaway-960.webp",
+    "sha256": "39830752D8D8C0B99E62A156A40C3D1788F6EB9F62E98399EE15F82C30DCF949"
+  },
+  {
+    "path": "public\\assets\\experiences\\office-cutaway.png",
+    "sha256": "3B4DD9D4B91F450141569DD3FAD3283EF4736BD0CDF1013049A7A1E3CBF2BB87"
+  },
+  {
+    "path": "public\\assets\\fonts\\manrope-latin-variable.woff2",
+    "sha256": "A30DDCD349703AFF7464C34BEF3FFFDFF405EE50C113440D7C8693C02D210972"
+  },
+  {
+    "path": "public\\assets\\fonts\\Manrope-OFL.txt",
+    "sha256": "D6A309FCFB963D329A93BAF9DF66FA5F3C23A4BE2B5F67EDF24D6CAFECDE12AC"
+  },
+  {
+    "path": "public\\assets\\hero\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "public\\assets\\hero\\hero-hardware-alt.webp",
+    "sha256": "5832F2AB6E03F8F55343DC1BCD835625931718789F7E70735E3A4DA405B18AB5"
+  },
+  {
+    "path": "public\\assets\\hero\\hero-hardware.webp",
+    "sha256": "513DAA1B9103C9EEBA9BC539CF403D1897CB2FA2997466081E346A6432DCCF3E"
+  },
+  {
+    "path": "public\\assets\\hero\\hero-main.png",
+    "sha256": "E9484B5CE1F83F587C501AE4FBE8537DBDA30227C00A92285DED3FF30B6D9AC3"
+  },
+  {
+    "path": "public\\assets\\services\\.gitkeep",
+    "sha256": "A5A605E6A36D5E849BEC71AF052E6920173B27731E1225ABC04B1C944314B7EC"
+  },
+  {
+    "path": "public\\assets\\services\\backup.png",
+    "sha256": "0F211C9D24EA033046A70B9ECA7B867CF7DE42A043FE53D900996E42A6E69F52"
+  },
+  {
+    "path": "public\\assets\\services\\cybersecurity.png",
+    "sha256": "2A2E14C3B5CDC774CD944717E0643FDBAB909C8F1308956C147CC76E5C46534E"
+  },
+  {
+    "path": "public\\assets\\services\\licensing.png",
+    "sha256": "D3C74C5D6EC85763012576C2470FECA754923C3F851A758280AA1479F663A975"
+  },
+  {
+    "path": "public\\assets\\services\\managed.png",
+    "sha256": "0A081AE23AF1CC6227B2893FB951D7262904FDC5B073EAB49525C3EF8C3C7400"
+  },
+  {
+    "path": "public\\assets\\services\\network.png",
+    "sha256": "A91088FE73AAA19F323F1E8318FAABA977C4681C02683651AC8C30678FF53136"
+  },
+  {
+    "path": "public\\assets\\services\\repair.png",
+    "sha256": "F868B4AC696AFA8D1222C3F543467F4E209B20059CD73D2D2ACB77774C0B3F4C"
+  },
+  {
+    "path": "public\\assets\\services\\support.png",
+    "sha256": "3AC7F07B563B55C6D914A03494952B7BFA19132D446BE5133F8F4C2567E02FC1"
+  },
+  {
+    "path": "public\\assets\\services\\surveillance.png",
+    "sha256": "DD790AF726379F695817DE94881DE374DB96105E4F7F200A2F1A2CE8C5BD0B4B"
+  }
+]

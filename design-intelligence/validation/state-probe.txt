@@ -1,0 +1,15 @@
+### Result
+{"focusBefore":{"tag":"BUTTON","html":"<button class=\"icon-button\" data-close-dialog=\"\" aria-label=\"Close navigation\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"></path></svg></button>"},"focusAfter":{"tag":"BODY","html":"<body style=\"overflow: hidden;\"><a class=\"skip\" href=\"#main\">Skip to content</a><div class=\"review-bar\"><a href=\"index.html\">Creative review</a><span>Local experiment · enquiries are previews</span><a href=\"type.html\">Typography studies</a></div><header id=\"header\"><div class=\"site-header\"><a class=\"brand\" href=\"prototype.html?view=home-a\" aria-label=\"Scantop home\"><img src=\"assets/logo.png\" width"},"focusForward":{"tag":"BUTTON","html":"<button class=\"icon-button\" data-close-dialog=\"\" aria-label=\"Close navigation\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"></path></svg></button>"},"paths":[{"display":"none","offset":"1800px","animation":"signal-path","play":"running","animations":[]},{"display":"block","offset":"0px","animation":"signal-path","play":"running","animations":[{"state":"finished","current":1800,"timing":{"delay":0,"direction":"normal","duration":1800,"easing":"linear","endDelay":0,"fill":"both","iterationStart":0,"iterations":1,"activeDuration":1800,"currentIteration":0,"endTime":1800,"localTime":1800,"progress":1}}]}]}
+### Ran Playwright code
+```js
+await (async page => {
+ const out={};await page.setViewportSize({width:390,height:844});await page.goto('http://127.0.0.1:4178/prototype.html?view=home-a',{waitUntil:'networkidle'});await page.getByRole('button',{name:'Open navigation',exact:true}).click();out.focusBefore=await page.evaluate(()=>({tag:document.activeElement.tagName,html:document.activeElement.outerHTML.slice(0,400)}));await page.keyboard.press('Shift+Tab');out.focusAfter=await page.evaluate(()=>({tag:document.activeElement.tagName,html:document.activeElement.outerHTML.slice(0,400)}));await page.keyboard.press('Tab');out.focusForward=await page.evaluate(()=>({tag:document.activeElement.tagName,html:document.activeElement.outerHTML.slice(0,200)}));await page.keyboard.press('Escape');
+ await page.goto('http://127.0.0.1:4178/prototype.html?view=process',{waitUntil:'networkidle'});await page.emulateMedia({reducedMotion:'no-preference'});await page.getByRole('button',{name:'Replay the connection',exact:true}).click();await page.waitForTimeout(2500);out.paths=await page.locator('.process-path').evaluateAll(es=>es.map(e=>({display:getComputedStyle(e.closest('svg')).display,offset:getComputedStyle(e).strokeDashoffset,animation:getComputedStyle(e).animationName,play:getComputedStyle(e).animationPlayState,animations:e.getAnimations().map(a=>({state:a.playState,current:a.currentTime,timing:a.effect.getComputedTiming()}))})));return out;
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:4178/prototype.html?view=process
+- Page Title: From first messageto approval. — Scantop creative study
+### Events
+- New console entries: .playwright-cli\console-2026-12-12T21-09-24-200Z.log#L90

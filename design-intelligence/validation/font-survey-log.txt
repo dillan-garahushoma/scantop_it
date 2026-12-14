@@ -1,0 +1,155 @@
+[
+  {
+    "family": "Manrope",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Instrument Sans",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wdth",
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "IBM Plex Sans",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wdth",
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Space Grotesk",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Bricolage Grotesque",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "opsz",
+      "wdth",
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Public Sans",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Schibsted Grotesk",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Archivo",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wdth",
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Barlow",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [],
+    "sourceIssue": null
+  },
+  {
+    "family": "Work Sans",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Source Sans 3",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "Atkinson Hyperlegible",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [],
+    "sourceIssue": null
+  },
+  {
+    "family": "Plus Jakarta Sans",
+    "rights": "SIL Open Font License 1.1 verified from upstream notice",
+    "axes": [
+      "wght"
+    ],
+    "sourceIssue": null
+  },
+  {
+    "family": "S\u00f6hne",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "axes": null,
+    "sourceIssue": null
+  },
+  {
+    "family": "Neue Montreal",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "axes": null,
+    "sourceIssue": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "family": "ABC Diatype",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "axes": null,
+    "sourceIssue": null
+  },
+  {
+    "family": "Suisse Int\u2019l",
+    "rights": "Commercial; project-specific webfont licence and client ownership required",
+    "axes": null,
+    "sourceIssue": null
+  },
+  {
+    "family": "Switzer",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "axes": null,
+    "sourceIssue": "'NoneType' object has no attribute 'group'"
+  },
+  {
+    "family": "General Sans",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "axes": null,
+    "sourceIssue": "'NoneType' object has no attribute 'group'"
+  },
+  {
+    "family": "Satoshi",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "axes": null,
+    "sourceIssue": "'NoneType' object has no attribute 'group'"
+  },
+  {
+    "family": "Cabinet Grotesk",
+    "rights": "Fontshare free-font EULA must be reviewed for chosen file and client use; not OFL by assumption",
+    "axes": null,
+    "sourceIssue": "'NoneType' object has no attribute 'group'"
+  }
+]

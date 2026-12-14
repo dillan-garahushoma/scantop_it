@@ -1,0 +1,29 @@
+
+> scantop-it-solutions@0.1.0 test
+> node --test tests/*.test.js
+
+✔ historical catalogue validates, with genuine assets and no availability claims (19.8443ms)
+✔ duplicate IDs, fabricated availability and invalid dimensions fail validation (1.7204ms)
+✔ model search normalizes punctuation and spec terms combine with AND (2.8194ms)
+✔ category, brand, specification and sort are composable without mutating source (3.6261ms)
+✔ URL state rejects invalid types/categories and preserves supported view/filter terms (3.9206ms)
+✔ legacy category requirements keep their identity instead of becoming a guessed SKU (0.791ms)
+✔ known products preserve IDs, unknown IDs become explicit unresolved requirements (0.7449ms)
+✔ quantity validation handles decimals, NaN, negative and excessive values (0.4595ms)
+✔ v2 precedence, corrupt-storage recovery and migration never delete v1 (1.3059ms)
+✔ enquiry payload has canonical exact product IDs/quantities and legacy requirements (1.1571ms)
+✔ reply preference requires its matching contact, and rejects malformed contacts (10.6691ms)
+✔ support requires a device and useful symptoms, quotation can use exact selected equipment (0.6065ms)
+✔ payload strips unknown data, caps free text and canonicalizes exact equipment (2.4233ms)
+✔ no delivery integration never falls back to mailto or a fake receipt (1.9136ms)
+✔ unsent summary omits empty optional rows without losing section breaks (0.7888ms)
+✔ explicit test transport confirms only a delivered reference and preserves failure (1.2716ms)
+✔ discovery stays private without an approved origin; configured sitemap contains real detail URLs (1.9247ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 365.5782

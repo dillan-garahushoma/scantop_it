@@ -1,0 +1,125 @@
+{
+  "conditions": "Built Vite preview on loopback; Edge, cold HTTP cache, 4x CPU slowdown, 4Mbps download / 1Mbps upload, 150ms simulated latency; one run per page and width. Event durations are lab observations, not field INP.",
+  "rows": [
+    {
+      "id": "home",
+      "width": 1440,
+      "lcp": 2772,
+      "cls": 0.001546226804966135,
+      "events": [
+        528,
+        528,
+        528,
+        528,
+        528,
+        528,
+        192,
+        80,
+        192,
+        80
+      ],
+      "resources": 1162163,
+      "domReady": 857.8000000119209
+    },
+    {
+      "id": "catalogue",
+      "width": 1440,
+      "lcp": 1860,
+      "cls": 0.001546226804966135,
+      "events": [
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        160,
+        72,
+        160,
+        72
+      ],
+      "resources": 456204,
+      "domReady": 1008.7999999821186
+    },
+    {
+      "id": "support",
+      "width": 1440,
+      "lcp": 1724,
+      "cls": 0.001546226804966135,
+      "events": [
+        176,
+        176,
+        176,
+        176,
+        176,
+        176,
+        152,
+        56,
+        152,
+        56
+      ],
+      "resources": 380580,
+      "domReady": 852.0999999940395
+    },
+    {
+      "id": "home",
+      "width": 390,
+      "lcp": 2504,
+      "cls": 0,
+      "events": [
+        184,
+        184,
+        184,
+        184,
+        184,
+        184,
+        160,
+        72,
+        160,
+        72
+      ],
+      "resources": 995753,
+      "domReady": 939.2000000178814
+    },
+    {
+      "id": "catalogue",
+      "width": 390,
+      "lcp": 1732,
+      "cls": 0,
+      "events": [
+        176,
+        176,
+        176,
+        176,
+        176,
+        176,
+        120,
+        48,
+        120,
+        48
+      ],
+      "resources": 475592,
+      "domReady": 965.6999999880791
+    },
+    {
+      "id": "support",
+      "width": 390,
+      "lcp": 1688,
+      "cls": 0,
+      "events": [
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        120,
+        48,
+        120,
+        48
+      ],
+      "resources": 380580,
+      "domReady": 953.3000000119209
+    }
+  ]
+}

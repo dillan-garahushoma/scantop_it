@@ -1,0 +1,32 @@
+[
+  {
+    "pair": "Graphite / ivory",
+    "foreground": "#23272C",
+    "background": "#FFFDFA",
+    "ratio": 14.79
+  },
+  {
+    "pair": "Secondary / ivory",
+    "foreground": "#555D64",
+    "background": "#FFFDFA",
+    "ratio": 6.6
+  },
+  {
+    "pair": "White / action red",
+    "foreground": "#FFFFFF",
+    "background": "#C4241D",
+    "ratio": 5.81
+  },
+  {
+    "pair": "White / signal red",
+    "foreground": "#FFFFFF",
+    "background": "#E5322A",
+    "ratio": 4.36
+  },
+  {
+    "pair": "Graphite / titanium",
+    "foreground": "#23272C",
+    "background": "#E9EDEF",
+    "ratio": 12.75
+  }
+]

@@ -1,0 +1,1 @@
+{"name":"scantop-creative-laboratory","private":true,"version":"0.1.0","description":"Dependency-free, local-only Phase A/B prototypes","scripts":{"dev":"python server.py","check":"node --check lab.js"}}

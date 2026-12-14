@@ -1,0 +1,4 @@
+# Baymard public search guidance
+Source: [public autocomplete guidance](https://baymard.com/research-articles/autocomplete-design), accessed12 December 2026 as extracted text after the original browser page was incomplete.
+
+The accessible sections explain that a manageable suggestion list reduces choice overload and that category scope should be visually distinct from the query suggestion itself. For Scantop, direct search and explicit active filters are sufficient for this22-record prototype. If autocomplete is later justified, keep suggestions compact, distinguish model matches from category scopes and validate keyboard/mobile behavior. This is a proposed application, not a claim that the lab implements autocomplete. No paid findings, benchmark percentages or copied illustrations are used.

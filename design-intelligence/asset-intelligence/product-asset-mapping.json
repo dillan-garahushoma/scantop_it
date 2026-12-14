@@ -1,0 +1,156 @@
+[
+  {
+    "productId": "sc-asus-va27ehf",
+    "original": "products/71G4oiAPpxL.jpg",
+    "rendered": "assets/71G4oiAPpxL.webp",
+    "status": "Mapped via export",
+    "issue": ""
+  },
+  {
+    "productId": "sc-samsung-27-fhd",
+    "original": "products/LD0006028466_0006028636.jpg",
+    "rendered": "assets/LD0006028466_0006028636.webp",
+    "status": "Mapped via export",
+    "issue": "Exact Samsung model is missing; do not infer from photograph."
+  },
+  {
+    "productId": "sc-dell-p2417h",
+    "original": null,
+    "rendered": null,
+    "status": "Missing",
+    "issue": "No mapped original image in export."
+  },
+  {
+    "productId": "sc-lenovo-st50-v2",
+    "original": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "rendered": "assets/Lenovo-ThinkSystem-ST50-v2.webp",
+    "status": "Mapped via export",
+    "issue": "Exact machine type/configuration unconfirmed; withdrawn platform per Lenovo Press; legacy configuration retained."
+  },
+  {
+    "productId": "sc-lenovo-st250-v2",
+    "original": "products/LN16617380.jpg",
+    "rendered": "assets/LN16617380.webp",
+    "status": "Mapped via export",
+    "issue": "Exact machine type and drive configuration missing."
+  },
+  {
+    "productId": "sc-ubiquiti-u7-pro",
+    "original": "products/uap-ac-pro-.jpg",
+    "rendered": null,
+    "status": "Quarantined",
+    "issue": "Filename suggests UAP-AC-PRO; image quarantined from exact-model presentation."
+  },
+  {
+    "productId": "sc-cudy-wr3000",
+    "original": "products/CD-WR3000_b-600x600-1.png",
+    "rendered": "assets/CD-WR3000_b-600x600-1.webp",
+    "status": "Mapped via export",
+    "issue": "Hardware revision not recorded."
+  },
+  {
+    "productId": "sc-cudy-r700",
+    "original": "products/CDY.jpg",
+    "rendered": "assets/CDY.webp",
+    "status": "Mapped via export",
+    "issue": "Firmware and hardware revision not recorded."
+  },
+  {
+    "productId": "sc-cudy-m1200-kit",
+    "original": "products/M1200-3PACK_wr_01a.jpg",
+    "rendered": "assets/M1200-3PACK_wr_01a.webp",
+    "status": "Mapped via export",
+    "issue": "Confirm exact model/variant before quotation."
+  },
+  {
+    "productId": "sc-seagate-barracuda-1tb",
+    "original": "products/laptop-1tb.jpg",
+    "rendered": "assets/laptop-1tb.webp",
+    "status": "Mapped via export",
+    "issue": "Exact part number and dimensions missing."
+  },
+  {
+    "productId": "sc-seagate-barracuda-2tb",
+    "original": "products/Desktop-2TB.jpg",
+    "rendered": "assets/Desktop-2TB.webp",
+    "status": "Mapped via export",
+    "issue": "Exact part number missing."
+  },
+  {
+    "productId": "sc-seagate-exos-12tb",
+    "original": "products/EXS.jpg",
+    "rendered": "assets/EXS.webp",
+    "status": "Mapped via export",
+    "issue": "Exact part number missing."
+  },
+  {
+    "productId": "sc-seagate-skyhawk-8tb",
+    "original": "products/IRON.jpg",
+    "rendered": null,
+    "status": "Quarantined",
+    "issue": "Filename IRON may indicate another product family; image quarantined pending review."
+  },
+  {
+    "productId": "sc-microsoft-365",
+    "original": "products/365.jpg",
+    "rendered": "assets/365.webp",
+    "status": "Mapped via export",
+    "issue": "Edition, seats and subscription term must be specified."
+  },
+  {
+    "productId": "sc-eset-internet-security",
+    "original": "products/eset.jpg",
+    "rendered": "assets/eset.webp",
+    "status": "Mapped via export",
+    "issue": "Product name, edition and current replacement require confirmation."
+  },
+  {
+    "productId": "sc-absolute-protection",
+    "original": "products/absolute-hm.jpg",
+    "rendered": "assets/absolute-hm.webp",
+    "status": "Mapped via export",
+    "issue": "Current product naming and entitlement require confirmation."
+  },
+  {
+    "productId": "sc-windows-server-2019",
+    "original": "products/win-server.jpg",
+    "rendered": "assets/win-server.webp",
+    "status": "Mapped via export",
+    "issue": "Edition, cores, CALs and current licensing rights require review."
+  },
+  {
+    "productId": "sc-apc-surge",
+    "original": "products/apc.jpg",
+    "rendered": "assets/apc.webp",
+    "status": "Mapped via export",
+    "issue": "Model and electrical rating missing; not a UPS."
+  },
+  {
+    "productId": "sc-apc-ups-range",
+    "original": null,
+    "rendered": null,
+    "status": "Missing",
+    "issue": "No exact model/image; runtime must be sized to load. Not confirmed inventory."
+  },
+  {
+    "productId": "sc-toshiba-external",
+    "original": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "rendered": "assets/external-hdd-toshiba-canvio-500gb-usb-30.webp",
+    "status": "Mapped via export",
+    "issue": "Filename indicates 500 GB USB 3.0; range text says up to 10 TB. Do not apply range capacity to pictured unit."
+  },
+  {
+    "productId": "sc-ram-range",
+    "original": "products/a-data_DRAM_DDR3_4GB.jpg",
+    "rendered": "assets/a-data_DRAM_DDR3_4GB.webp",
+    "status": "Mapped via export",
+    "issue": "Filename identifies DDR3 4 GB image; range text is not that pictured module specification."
+  },
+  {
+    "productId": "sc-generic-toners",
+    "original": "products/AFRI.jpg",
+    "rendered": "assets/AFRI.webp",
+    "status": "Mapped via export",
+    "issue": "Printer compatibility must be checked; no invented yields."
+  }
+]

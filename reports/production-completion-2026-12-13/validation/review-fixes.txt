@@ -1,0 +1,15 @@
+### Result
+[{"width":1440,"svgIcons":8,"overflow":false},{"width":390,"svgIcons":8,"overflow":false}]
+### Ran Playwright code
+```js
+await (async page=>{const out=[];for(const width of [1440,390]){await page.setViewportSize({width,height:width===390?844:900});await page.goto('http://127.0.0.1:5173/services',{waitUntil:'networkidle'});await page.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('img').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/viewport-services-${width}.png`});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/final-services-${width}.jpg`,fullPage:true,type:'jpeg',quality:85});out.push({width,svgIcons:await page.locator('.service-accordion-v2 summary svg').count(),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)})}return out}
+)(page);
+```
+### Open tabs
+- 0: (current) [Technical services — Scantop IT Solutions, Harare](http://127.0.0.1:5173/services)
+- 1: [Downloads](edge://downloads-hub/)
+### Page
+- Page URL: http://127.0.0.1:5173/services
+- Page Title: Technical services — Scantop IT Solutions, Harare
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L228-L230

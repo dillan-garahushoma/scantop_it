@@ -1,0 +1,534 @@
+[
+  {
+    "file": "experiments/assets/20200309_102655.webp",
+    "sha256": "97456234b46814daa6c24168d13e4370fb66fb0282486517f9163bad301606c4",
+    "bytes": 160120,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2020/06/20200309_102655.jpg",
+    "role": "20200309_102655",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1400,
+    "height": 1050
+  },
+  {
+    "file": "experiments/assets/20221012_155127.webp",
+    "sha256": "48d022b06217d3c3cacaa2349ee0923ca7cd2243a725f542274dc1c41b8a85d0",
+    "bytes": 84144,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/03/20221012_155127.jpg",
+    "role": "20221012_155127",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 912,
+    "height": 1400
+  },
+  {
+    "file": "experiments/assets/300Mbps-Router.webp",
+    "sha256": "dedb0ec94c70106615a021d438f71e5a5f1c9ba0fa0624dcaf75ecdd91d9c77b",
+    "bytes": 53420,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/01/300Mbps-Router.jpeg",
+    "role": "300Mbps Router",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 832,
+    "height": 691
+  },
+  {
+    "file": "experiments/assets/365.webp",
+    "sha256": "d5c59adce9acc94bc4fefc97f42e37f456c06aa7efb1109d231e089fa8808a40",
+    "bytes": 17230,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/365.jpg",
+    "role": "365",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 572,
+    "height": 572
+  },
+  {
+    "file": "experiments/assets/71G4oiAPpxL.webp",
+    "sha256": "6ce3cf31ed61473dc8015e416b983d0e5b001f4ce6b0ccf6940cf9126dfc63ee",
+    "bytes": 29858,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/71G4oiAPpxL.jpg",
+    "role": "71G4oiAPpxL",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/a-data_DRAM_DDR3_4GB.webp",
+    "sha256": "bc4747bd953eaa5d2b7776a12c56b913d6e98db8a72d5e6e5d9164f9773121e4",
+    "bytes": 144018,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/a-data_DRAM_DDR3_4GB.jpg",
+    "role": "a data_DRAM_DDR3_4GB",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 926
+  },
+  {
+    "file": "experiments/assets/absolute-hm.webp",
+    "sha256": "223a99678ae6cedb8a216fa2692293c12ac7cf25224690af11eaa9d1430e887c",
+    "bytes": 21140,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/absolute-hm.jpg",
+    "role": "absolute hm",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 550,
+    "height": 550
+  },
+  {
+    "file": "experiments/assets/accessories-peripherals.png",
+    "sha256": "b624bd1d13fe342252b432ed5b439d4e390b45bc3e207abf0da8e0b593a4e520",
+    "bytes": 77232,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/AFRI.webp",
+    "sha256": "6503081519bd793586cee2ece16261eb642ba3143e1d7c581ff48c4c6d65c154",
+    "bytes": 40178,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/AFRI.jpg",
+    "role": "AFRI",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 730,
+    "height": 730
+  },
+  {
+    "file": "experiments/assets/apc.webp",
+    "sha256": "75830261ea37a9edf1e9e18742c448dc9d00d6ff08d572a47ed5f3757d5f859f",
+    "bytes": 16306,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/apc.jpg",
+    "role": "apc",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 500,
+    "height": 500
+  },
+  {
+    "file": "experiments/assets/architecture-1536.webp",
+    "sha256": "cad7b935b8e6988264c86e20650c516bb5ed9fe220bcd47f673475bfa064bddb",
+    "bytes": 159862,
+    "origin": "Built-in image_gen__imagegen; original copied to experiments/generated-originals/architecture-original.png",
+    "role": "Generated architecture, never SKU/premises evidence",
+    "approvalStatus": "Original illustrative experiment; pending client approval",
+    "width": 1536,
+    "height": 1024,
+    "promptFile": "image-prompts/architecture.txt",
+    "tool": "image_gen__imagegen"
+  },
+  {
+    "file": "experiments/assets/architecture-768.webp",
+    "sha256": "823573673093ef576fd84261037ad11da16dd0b18669acd502b3afe6a7801413",
+    "bytes": 45686,
+    "origin": "Built-in image_gen__imagegen; original copied to experiments/generated-originals/architecture-original.png",
+    "role": "Generated architecture, never SKU/premises evidence",
+    "approvalStatus": "Original illustrative experiment; pending client approval",
+    "width": 768,
+    "height": 512,
+    "promptFile": "image-prompts/architecture.txt",
+    "tool": "image_gen__imagegen"
+  },
+  {
+    "file": "experiments/assets/bricolage-grotesque.woff2",
+    "sha256": "183c5d98c55eca732194a0ed8ffa9c41621d573e6ffc95a0117953c9f981ced4",
+    "bytes": 41248,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/cctv-surveillance.png",
+    "sha256": "197583963d177dcece91ef69087f900ed21e6bf8f90da6175f58d807d5fefadc",
+    "bytes": 48293,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/CD-WR3000_b-600x600-1.webp",
+    "sha256": "4b2b098b9b3701ddede9e2aed7f887311c3a99fe0bdf89df5c1865a744c425b7",
+    "bytes": 22796,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/CD-WR3000_b-600x600-1.png",
+    "role": "CD WR3000_b 600x600 1",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "file": "experiments/assets/CDY.webp",
+    "sha256": "16191670f9aedb180293fd12f62f06b7abb7d2981a2dbafb1b3216da41a4f027",
+    "bytes": 53820,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/CDY.jpg",
+    "role": "CDY",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/components-upgrades.png",
+    "sha256": "44de473eaad5cbcb0f7fa37ebc9549a5e5977e938cbb87f7f0ea6f29c8bc44ce",
+    "bytes": 76578,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/computers-laptops.png",
+    "sha256": "f1c30944aa1cd79fafb53518a4863f7f3f3fea9a27f468bccc51c901422db621",
+    "bytes": 57848,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/csm_protection-plans-essp.webp",
+    "sha256": "bfa481ab95fba71d443e6c0c8e68d23d6c9803748021693cdedaf2f9a9ced93f",
+    "bytes": 17344,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2026/03/csm_protection-plans-essp.png",
+    "role": "csm_protection plans essp",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 600,
+    "height": 412
+  },
+  {
+    "file": "experiments/assets/Desktop-2TB.webp",
+    "sha256": "7195f0ada0e397b529c5bf51b43754106b29510356942abc28ad698cacbd4a72",
+    "bytes": 76598,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/02/Desktop-2TB.jpg",
+    "role": "Desktop 2TB",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/eset.webp",
+    "sha256": "cc933739c34091573233feb2673b2fe369b2a77236ddb9985996f552c269c017",
+    "bytes": 98808,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/eset.jpg",
+    "role": "eset",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/EXS.webp",
+    "sha256": "c85cc8ba61bc8c414e9a63143f324bc4ee8f552f5acd146672081ddcbfac251f",
+    "bytes": 4084,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/EXS.jpg",
+    "role": "EXS",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 250,
+    "height": 250
+  },
+  {
+    "file": "experiments/assets/external-hdd-toshiba-canvio-500gb-usb-30.webp",
+    "sha256": "7be517b532fef5d011317ec242e4bca1d392195b41a140cf8828d771ddf0b54a",
+    "bytes": 14702,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "role": "external hdd toshiba canvio 500gb usb 30",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 458,
+    "height": 458
+  },
+  {
+    "file": "experiments/assets/hero-a.webp",
+    "sha256": "5832f2ab6e03f8f55343dc1bcd835625931718789f7e70735e3a4da405b18ab5",
+    "bytes": 99838,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "file": "experiments/assets/hero-existing.png",
+    "sha256": "e9484b5ce1f83f587c501ae4fbe8537dbda30227c00a92285ded3ff30b6d9ac3",
+    "bytes": 46568,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/ibm-plex-sans.woff2",
+    "sha256": "e2291e842cf5af167122a22881a740c7f2dda7716f1e8cd76680264f4a859470",
+    "bytes": 45712,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/IMG_20250224_123307.webp",
+    "sha256": "1c9bd027dfce63eb26368cae279ec90f3159f683275f4b870809a364b0ec8592",
+    "bytes": 130494,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2025/09/IMG_20250224_123307.jpg",
+    "role": "IMG_20250224_123307",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1038,
+    "height": 1400
+  },
+  {
+    "file": "experiments/assets/instrument-sans.woff2",
+    "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+    "bytes": 30092,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/IRON.webp",
+    "sha256": "e9bc6aef76b7278ac68db53d50582731a1e5fe357395382410360ed9fe3d7b01",
+    "bytes": 68352,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/IRON.jpg",
+    "role": "IRON",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 825,
+    "height": 825
+  },
+  {
+    "file": "experiments/assets/laptop-1tb.webp",
+    "sha256": "0f4c2f1815143eb240628b75008010db9358dd1f9adfd03da5d0ba1c0e3fdea0",
+    "bytes": 16618,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/02/laptop-1tb.jpg",
+    "role": "laptop 1tb",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 355,
+    "height": 355
+  },
+  {
+    "file": "experiments/assets/laptop.webp",
+    "sha256": "fe312abda9637001194208369abaaa45e1ee50fdc7cf2c7293165567f9654dd1",
+    "bytes": 47016,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/laptop.jpg",
+    "role": "laptop",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 893,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/LD0006028466_0006028636.webp",
+    "sha256": "179f5b5b9a760579d60977e460c0fe5e0cf0126c7084328a53fbddf9a7f1b6be",
+    "bytes": 41414,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/LD0006028466_0006028636.jpg",
+    "role": "LD0006028466_0006028636",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1000,
+    "height": 1000
+  },
+  {
+    "file": "experiments/assets/Lenovo-ThinkSystem-ST50-v2.webp",
+    "sha256": "f272cc75f8cc2613f96391d783173461329e3d33f2126d57759401b0711d8dc2",
+    "bytes": 5170,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/Lenovo-ThinkSystem-ST50-v2-Front-Left-300x300-1.jpg",
+    "role": "Lenovo ThinkSystem ST50 v2",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 300,
+    "height": 300
+  },
+  {
+    "file": "experiments/assets/LN16617380.webp",
+    "sha256": "2c71c5d8344c59221ce76bad7129aecf2e1faad731aca9b4a1bcd9c9a7fe254b",
+    "bytes": 3678,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/LN16617380.jpg",
+    "role": "LN16617380",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 250,
+    "height": 250
+  },
+  {
+    "file": "experiments/assets/logo.png",
+    "sha256": "1c73c245ddb805020ac90c3a531d207ba07f98c260677d97e3724d3a7ae1a61b",
+    "bytes": 111754,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 3305,
+    "height": 844
+  },
+  {
+    "file": "experiments/assets/M1200-3PACK_wr_01a.webp",
+    "sha256": "c43b24a025f7477a30e440ce183979d533eb794caa6bee95af34de1e28e5c1ae",
+    "bytes": 14064,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/M1200-3PACK_wr_01a.jpg",
+    "role": "M1200 3PACK_wr_01a",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "file": "experiments/assets/manrope.woff2",
+    "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972",
+    "bytes": 24836,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/network.png",
+    "sha256": "a91088fe73aaa19f323f1e8318faaba977c4681c02683651ac8c30678ff53136",
+    "bytes": 145034,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/Network.webp",
+    "sha256": "92bc516412203bab360bf819a4365023babd396d3e1edbfede0c2b4674884256",
+    "bytes": 146746,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2016/01/Network.jpg",
+    "role": "Network",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1050,
+    "height": 1400
+  },
+  {
+    "file": "experiments/assets/networking.png",
+    "sha256": "d2fd2914339b3c8e5614992bd00f14c671ec405a13c13ee5e6716cc35a272ab9",
+    "bytes": 43413,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/office-small.webp",
+    "sha256": "39830752d8d8c0b99e62a156a40c3d1788f6eb9f62e98399ee15f82c30dcf949",
+    "bytes": 50592,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "file": "experiments/assets/office.webp",
+    "sha256": "1f9c786a74a2522cd224d6769f79840d903bbe33750380ab7832aa6cd441f34c",
+    "bytes": 146550,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "file": "experiments/assets/power-protection.png",
+    "sha256": "9e795bc2089354aa9ffd5310864f9a2147a14c5958b2cfbb58c6a0bc2c437b77",
+    "bytes": 76600,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/printing-scanning.png",
+    "sha256": "14f6a749d20e06cced39737aa681e805d267bbebc7c4b35c223e7f345df35a54",
+    "bytes": 55422,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/public-sans.woff2",
+    "sha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
+    "bytes": 26832,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/repair.png",
+    "sha256": "f868b4ac696afa8d1222c3f543467f4e209b20059cd73d2d2acb77774c0b3f4c",
+    "bytes": 108597,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/rk.webp",
+    "sha256": "8e8209d47850979f44b9716bb64e2ddcabd8b0722d01a16c009fd15551489573",
+    "bytes": 267150,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2021/04/rk.jpg",
+    "role": "rk",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 1050,
+    "height": 1400
+  },
+  {
+    "file": "experiments/assets/schibsted-grotesk.woff2",
+    "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05",
+    "bytes": 46752,
+    "origin": "Google Fonts/upstream OFL notice or existing Manrope; see typography/download-evidence.json",
+    "role": "Licensed Latin specimen",
+    "approvalStatus": "OFL notices retained"
+  },
+  {
+    "file": "experiments/assets/servers-storage.png",
+    "sha256": "03f436faca07f02450994f0dbf6770d2ce28ecb6d9b4d25aea13f2152ad1566f",
+    "bytes": 72836,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/software-licensing.png",
+    "sha256": "086e486e22007bd9f193dc70bb27232095284ec8f8642430478539f9b78daf12",
+    "bytes": 53746,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/support.png",
+    "sha256": "3ac7f07b563b55c6d914a03494952b7bfa19132d446be5133f8f4c2567e02fc1",
+    "bytes": 112840,
+    "origin": "Isolated unchanged copy from public/assets; see experiments/prepare.py",
+    "role": "Supplied brand/representative artwork",
+    "approvalStatus": "Existing client asset; no new approval implied",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "file": "experiments/assets/TH-CE285A-5.webp",
+    "sha256": "e0acafad33efc6ee77d9b6029a0d4a3deaa6e0727821dfef649fc83a989abe62",
+    "bytes": 15370,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2018/01/TH-CE285A-5.jpg",
+    "role": "TH CE285A 5",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 500,
+    "height": 500
+  },
+  {
+    "file": "experiments/assets/uap-ac-pro-.webp",
+    "sha256": "4d37f8eced0b7c23e876f43f5ebcb8b408fc89f8661612412f34804a6bbfcd13",
+    "bytes": 5922,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2024/10/uap-ac-pro-.jpg",
+    "role": "uap ac pro ",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 700,
+    "height": 700
+  },
+  {
+    "file": "experiments/assets/win-server.webp",
+    "sha256": "051ef8777acff3855ad4bb15f468f37537043a58be5de8a3fb9a4b0d64f3d98d",
+    "bytes": 9956,
+    "origin": "https://www.scantop.co.zw/wp-content/uploads/sites/110/2019/03/win-server.jpg",
+    "role": "win server",
+    "approvalStatus": "Historical manufacturer/client asset; publication rights pending",
+    "width": 600,
+    "height": 600
+  }
+]

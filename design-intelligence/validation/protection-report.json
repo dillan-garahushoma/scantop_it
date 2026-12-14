@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-12",
+  "productionAndRootFilesHashed": 147,
+  "changedProductionFiles": [],
+  "legacyFilesHashed": 70,
+  "changedLegacyOriginals": [],
+  "startingOutsideLabGitStatus": [
+    " D NEW-CHAT-KICKOFF-PROMPT.md"
+  ],
+  "finalOutsideLabGitStatus": [
+    " D NEW-CHAT-KICKOFF-PROMPT.md"
+  ],
+  "outsideLabStatusPreserved": true,
+  "productionUnchangedFromStartingWorkingTree": true,
+  "temporaryCliErrorArtifact": "A206-byte error log accidentally created by inline Windows CLI quoting was inspected and removed; no residual root artifact. File-based browser scripts used thereafter.",
+  "commitPushDeploy": "Not performed"
+}

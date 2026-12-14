@@ -1,0 +1,14 @@
+{
+  "preservedComponents": {
+    "src/components/home/CategoryGrid.jsx": true,
+    "src/components/home/ServicesGrid.jsx": true,
+    "src/styles/phase-two.css": true,
+    "src/components/home/workplace/ConnectedWorkplace.jsx": true,
+    "src/components/home/workplace/capabilities.js": true,
+    "src/components/home/workplace/WorkplaceMap.jsx": true,
+    "src/components/home/workplace/WorkplaceDetails.jsx": true,
+    "src/components/home/workplace/workplace.css": true
+  },
+  "legacyOriginalCount": 70,
+  "legacyChanged": []
+}

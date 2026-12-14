@@ -1,0 +1,48 @@
+{
+  "reports": [
+    {
+      "path": "/",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    },
+    {
+      "path": "/products",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    },
+    {
+      "path": "/services",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    },
+    {
+      "path": "/support",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    },
+    {
+      "path": "/contact",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    },
+    {
+      "path": "/enquiry",
+      "contrastFindings": [],
+      "main": 1,
+      "skip": true,
+      "fields": true
+    }
+  ],
+  "reducedMotionAnimation": "none",
+  "limit": "Computed solid-background text sampling plus explicit keyboard journey checks; not an external WCAG certification. Photographic backgrounds require visual inspection."
+}

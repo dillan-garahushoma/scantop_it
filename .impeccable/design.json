@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T21:41:00Z",
+  "title": "Design System: Scantop IT Solutions",
+  "extensions": {
+    "typographyMeta": {
+      "display": {
+        "displayName": "Campaign display",
+        "purpose": "Approved homepage campaign only; 48px on small mobile."
+      },
+      "headline": {
+        "displayName": "Interior headline",
+        "purpose": "Services, Support and Contact; route-specific catalogue and enquiry sizes remain documented in DESIGN.md."
+      },
+      "body": {
+        "displayName": "Reading and controls",
+        "purpose": "Public Sans body, labels, forms and tabular information."
+      }
+    },
+    "shadows": [
+      {
+        "name": "catalogue-filter-drawer",
+        "value": "-10px 0 28px #23272c22",
+        "purpose": "Scoped mobile catalogue modal; ordinary content remains flat."
+      },
+      {
+        "name": "quote-drawer",
+        "value": "0 25px 50px -12px rgb(0 0 0 / 0.25)",
+        "purpose": "Existing quote drawer uses Tailwind shadow-2xl."
+      }
+    ],
+    "motion": [
+      {
+        "name": "pill-state",
+        "value": "background .16s, color .16s",
+        "purpose": "Campaign action feedback."
+      },
+      {
+        "name": "explorer-selection",
+        "value": "380ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Retained explorer selection; removed with reduced motion."
+      },
+      {
+        "name": "process-replay",
+        "value": "1.7s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Explicit desktop replay only; removed with reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-product-column-max",
+        "value": "379px"
+      },
+      {
+        "name": "compact-catalogue-max",
+        "value": "540px"
+      },
+      {
+        "name": "campaign-mobile-max",
+        "value": "600px"
+      },
+      {
+        "name": "shell-sm-min",
+        "value": "640px"
+      },
+      {
+        "name": "stacked-interior-max",
+        "value": "767px"
+      },
+      {
+        "name": "desktop-navigation-min",
+        "value": "1024px"
+      },
+      {
+        "name": "two-product-columns-max",
+        "value": "1100px"
+      }
+    ],
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Action red",
+        "tonalRamp": [
+          "oklch(15% 0.05 27)",
+          "oklch(26% 0.09 27)",
+          "oklch(38% 0.14 27)",
+          "oklch(50% 0.18 27)",
+          "oklch(62% 0.17 27)",
+          "oklch(74% 0.12 27)",
+          "oklch(86% 0.06 27)",
+          "oklch(95% 0.02 27)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Action hover",
+        "tonalRamp": [
+          "oklch(15% 0.05 27)",
+          "oklch(26% 0.09 27)",
+          "oklch(38% 0.14 27)",
+          "oklch(50% 0.18 27)",
+          "oklch(62% 0.17 27)",
+          "oklch(74% 0.12 27)",
+          "oklch(86% 0.06 27)",
+          "oklch(95% 0.02 27)"
+        ]
+      },
+      "signal": {
+        "role": "primary",
+        "displayName": "Signal red",
+        "tonalRamp": [
+          "oklch(15% 0.05 27)",
+          "oklch(26% 0.09 27)",
+          "oklch(38% 0.14 27)",
+          "oklch(50% 0.18 27)",
+          "oklch(62% 0.17 27)",
+          "oklch(74% 0.12 27)",
+          "oklch(86% 0.06 27)",
+          "oklch(95% 0.02 27)"
+        ]
+      },
+      "porcelain": {
+        "role": "neutral",
+        "displayName": "Porcelain",
+        "tonalRamp": [
+          "oklch(15% 0.004 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(50% 0.009 75)",
+          "oklch(62% 0.009 75)",
+          "oklch(74% 0.008 75)",
+          "oklch(86% 0.005 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "mineral": {
+        "role": "neutral",
+        "displayName": "Mineral",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "support-surface": {
+        "role": "neutral",
+        "displayName": "Support surface",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "closing-surface": {
+        "role": "neutral",
+        "displayName": "Closing surface",
+        "tonalRamp": [
+          "oklch(15% 0.004 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(50% 0.009 75)",
+          "oklch(62% 0.009 75)",
+          "oklch(74% 0.008 75)",
+          "oklch(86% 0.005 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "equipment-surface": {
+        "role": "neutral",
+        "displayName": "Equipment surface",
+        "tonalRamp": [
+          "oklch(15% 0.004 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(50% 0.009 75)",
+          "oklch(62% 0.009 75)",
+          "oklch(74% 0.008 75)",
+          "oklch(86% 0.005 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "expertise-surface": {
+        "role": "neutral",
+        "displayName": "Expertise surface",
+        "tonalRamp": [
+          "oklch(15% 0.004 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(50% 0.009 75)",
+          "oklch(62% 0.009 75)",
+          "oklch(74% 0.008 75)",
+          "oklch(86% 0.005 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "product-surface": {
+        "role": "neutral",
+        "displayName": "Product surface",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone",
+        "tonalRamp": [
+          "oklch(15% 0.004 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(50% 0.009 75)",
+          "oklch(62% 0.009 75)",
+          "oklch(74% 0.008 75)",
+          "oklch(86% 0.005 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "copy-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary copy",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "catalogue-copy": {
+        "role": "neutral",
+        "displayName": "Catalogue copy",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "catalogue-line": {
+        "role": "neutral",
+        "displayName": "Catalogue line",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Field border",
+        "tonalRamp": [
+          "oklch(15% 0.004 240)",
+          "oklch(26% 0.007 240)",
+          "oklch(38% 0.008 240)",
+          "oklch(50% 0.009 240)",
+          "oklch(62% 0.009 240)",
+          "oklch(74% 0.008 240)",
+          "oklch(86% 0.005 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Campaign primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary campaign or form review action.",
+      "html": "<button class=\"ds-primary\">Review enquiry</button>",
+      "css": ".ds-primary{font-family:var(--font-body,'Public Sans',sans-serif);display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border:1px solid #23272c;border-radius:50px;font-size:15px;font-weight:600;line-height:1.4;text-decoration:none;transition:background .16s,color .16s;background:var(--color-action,#c4241d);border-color:var(--color-action,#c4241d);color:#fff}.ds-primary:hover{background:#a91c17;border-color:#a91c17}.ds-primary:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Campaign outline action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Adjacent campaign action.",
+      "html": "<button class=\"ds-outline\">Explore services</button>",
+      "css": ".ds-outline{font-family:var(--font-body,'Public Sans',sans-serif);display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border:1px solid #23272c;border-radius:50px;font-size:15px;font-weight:600;line-height:1.4;text-decoration:none;transition:background .16s,color .16s;color:var(--color-graphite,#23272c);background:transparent}.ds-outline:hover{background:#23272c;color:#fff}.ds-outline:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Utility secondary action",
+      "kind": "button",
+      "description": "Catalogue and local summary actions retain rectangular utility styling.",
+      "html": "<button class=\"ds-secondary\">Save text summary</button>",
+      "css": ".ds-secondary{font-family:var(--font-body,'Public Sans',sans-serif);display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #e6dfd3;border-radius:10px;padding:12px 20px;background:var(--color-ivory,#fffdfa);color:#23272c;font-size:15px;font-weight:600;transition:background .2s,border-color .2s}.ds-secondary:hover{background:#f7f3ec;border-color:#23272c4d}.ds-secondary:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Labelled request field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Native labelled form control with optional text and hint.",
+      "html": "<label class=\"ds-field\">Organisation <span>(optional)</span><input autocomplete=\"organization\" /><small>Provide email or a phone number.</small></label>",
+      "css": ".ds-field{font-family:var(--font-body,'Public Sans',sans-serif);display:block;color:#23272c;font-size:15px;font-weight:500}.ds-field span{color:#5c6168;font-size:13px;font-weight:400}.ds-field input{font-family:var(--font-body,'Public Sans',sans-serif);display:block;width:100%;min-height:48px;margin-top:8px;padding:10px 14px;border:1px solid #8d959a;border-radius:4px;background:var(--color-ivory,#fffdfa);color:#23272c;font-size:16px}.ds-field input:hover{border-color:#8d959a}.ds-field input:focus{border-color:#23272c66;outline:none;box-shadow:0 0 0 2px #23272c26}.ds-field small{display:block;margin-top:8px;color:#5c6168;font-size:13px;line-height:1.65;font-weight:400}"
+    },
+    {
+      "name": "Primary navigation link",
+      "kind": "nav",
+      "description": "Quiet desktop navigation with a visible disclosure affordance.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary preview\"><button aria-expanded=\"false\">Products <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button><a href=\"/support\">Support</a></nav>",
+      "css": ".ds-nav{display:flex;gap:4px}.ds-nav a,.ds-nav button{font-family:var(--font-body,'Public Sans',sans-serif);display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:12px;color:#5c6168;font-size:14px;font-weight:600;border:0;background:transparent;text-decoration:none}.ds-nav a:hover,.ds-nav button:hover{color:var(--color-action,#c4241d)}.ds-nav a:focus-visible{outline:2px solid #23272c;outline-offset:2px}.ds-nav button:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Category index item",
+      "kind": "custom",
+      "description": "Selected retained explorer index treatment; actual category artwork stays in the app.",
+      "html": "<button class=\"ds-category\" aria-selected=\"true\">Computers</button>",
+      "css": ".ds-category{font-family:var(--font-body,'Public Sans',sans-serif);display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 4px;border:0;border-bottom:2px solid var(--color-signal,#e5322a);color:var(--color-action,#c4241d);font-size:13px;font-weight:700;line-height:1.4;background:transparent}.ds-category:hover{background:var(--expertise-surface,#f6f3ed)}.ds-category:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Catalogue product with unverified image",
+      "kind": "card",
+      "description": "Real catalogue placeholder pattern; do not substitute invented photography.",
+      "html": "<article class=\"ds-product\"><div class=\"ds-product-image\">Product photograph<br/>pending verification</div><div class=\"ds-product-copy\"><small>Dell · Monitors</small><h3>P2417H 24 inch Monitor</h3><p>24 inch</p><button>Add to quote</button></div></article>",
+      "css": ".ds-product{font-family:var(--font-body,'Public Sans',sans-serif);max-width:310px;border-bottom:1px solid #d4d5d3;color:#23272c}.ds-product-image{height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#f1f3f3;color:#555d64;text-align:center;font-size:14px;line-height:1.6}.ds-product-copy{padding:20px 0 24px}.ds-product small{font-size:13px;color:#555d64}.ds-product h3{font-family:var(--font-heading,'Schibsted Grotesk',sans-serif);font-size:21px;line-height:1.2;letter-spacing:-.025em;font-weight:600;margin:8px 0 13px}.ds-product p{color:#555d64;font-size:14px;line-height:1.65;margin-bottom:22px}.ds-product button{font-family:var(--font-body,'Public Sans',sans-serif);border:1px solid #e6dfd3;border-radius:10px;padding:12px 20px;background:#fffdfa;color:#23272c;font-size:15px;font-weight:600}.ds-product button:hover{background:#f7f3ec;border-color:#23272c4d}.ds-product button:focus-visible{outline:2px solid #23272c;outline-offset:2px}"
+    },
+    {
+      "name": "Service disclosure",
+      "kind": "custom",
+      "description": "Native capability disclosure with an inline SVG indicator.",
+      "html": "<details class=\"ds-service\"><summary>Network installation<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><p>Discuss network installation and the details useful to getting started.</p></details>",
+      "css": ".ds-service{font-family:var(--font-body,'Public Sans',sans-serif);border-block:1px solid #c9cdcf;color:#23272c}.ds-service summary{display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:23px 0;font:500 26px/1.3 var(--font-heading,'Schibsted Grotesk',sans-serif)}.ds-service summary::-webkit-details-marker{display:none}.ds-service summary svg{transition:transform .16s ease-out;flex:none}.ds-service[open] summary svg{transform:rotate(180deg)}.ds-service summary:hover{color:#c4241d}.ds-service summary:focus-visible{outline:2px solid #23272c;outline-offset:2px}.ds-service p{padding-bottom:32px;color:#5c6168;line-height:1.65}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Hardware, with presence",
+    "overview": "The approved Campaign A system pairs tangible equipment imagery with clear technical guidance. Porcelain and mineral surfaces, graphite typography and controlled red actions keep the presentation commercially credible. The homepage campaign has deliberate scale; catalogue and enquiry tasks use quieter, familiar controls.",
+    "keyCharacteristics": [
+      "Light material surfaces with equipment carrying visual depth.",
+      "Schibsted Grotesk headings and Public Sans reading text.",
+      "Rounded campaign actions beside rectangular task controls.",
+      "Preserved equipment and service homepage explorers."
+    ],
+    "rules": [
+      {
+        "name": "The Action Contrast Rule",
+        "body": "Use the dark action role behind small white action text; keep decorative signal accents separate from that role.",
+        "section": "colors"
+      },
+      {
+        "name": "The Campaign Scale Rule",
+        "body": "Reserve the maximum display size for the approved homepage campaign; retain the smaller hierarchy of task pages and explorers.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do preserve client imagery and the existing homepage explorer behaviour.",
+      "Do use the active Schibsted Grotesk/Public Sans roles and measured interior hierarchy.",
+      "Do keep native procurement controls, visible focus and keyboard/modal semantics.",
+      "Do distinguish representative imagery, historical catalogue evidence and unsent local reviews."
+    ],
+    "donts": [
+      "Don't generalize the campaign's display scale to task pages or add theatrical black section slabs.",
+      "Don't replace familiar service or catalogue tasks with decorative interaction.",
+      "Don't invent stock, price, response-time or delivery-success states.",
+      "Don't treat the deferred workplace concept or delivery infrastructure as shipped design patterns."
+    ]
+  }
+}

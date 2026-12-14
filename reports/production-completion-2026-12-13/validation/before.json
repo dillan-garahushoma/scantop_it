@@ -1,0 +1,72 @@
+[
+  {
+    "id": "home",
+    "width": 1440,
+    "path": "/"
+  },
+  {
+    "id": "products",
+    "width": 1440,
+    "path": "/products"
+  },
+  {
+    "id": "category",
+    "width": 1440,
+    "path": "/products/servers-storage"
+  },
+  {
+    "id": "services",
+    "width": 1440,
+    "path": "/services"
+  },
+  {
+    "id": "support",
+    "width": 1440,
+    "path": "/support"
+  },
+  {
+    "id": "contact",
+    "width": 1440,
+    "path": "/contact"
+  },
+  {
+    "id": "enquiry",
+    "width": 1440,
+    "path": "/enquiry"
+  },
+  {
+    "id": "home",
+    "width": 390,
+    "path": "/"
+  },
+  {
+    "id": "products",
+    "width": 390,
+    "path": "/products"
+  },
+  {
+    "id": "category",
+    "width": 390,
+    "path": "/products/servers-storage"
+  },
+  {
+    "id": "services",
+    "width": 390,
+    "path": "/services"
+  },
+  {
+    "id": "support",
+    "width": 390,
+    "path": "/support"
+  },
+  {
+    "id": "contact",
+    "width": 390,
+    "path": "/contact"
+  },
+  {
+    "id": "enquiry",
+    "width": 390,
+    "path": "/enquiry"
+  }
+]

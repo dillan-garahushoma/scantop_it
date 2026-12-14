@@ -4,7 +4,6 @@ import Hero from "@/components/home/Hero";
 import CategoryGrid from "@/components/home/CategoryGrid";
 import ServicesGrid from "@/components/home/ServicesGrid";
 import ConnectedWorkplace from "@/components/home/workplace/ConnectedWorkplace";
-import AudiencePathways from "@/components/home/AudiencePathways";
 import EnquirySteps from "@/components/home/EnquirySteps";
 import ContactBand from "@/components/home/ContactBand";
 
@@ -35,7 +34,6 @@ function HomePage() {
       <CategoryGrid />
       <ServicesGrid />
       <ConnectedWorkplace />
-      <AudiencePathways />
       <EnquirySteps />
       <ContactBand />
     </>

@@ -1,0 +1,16 @@
+### Result
+[{"id":"home","width":1440,"path":"/"},{"id":"products","width":1440,"path":"/products"},{"id":"category","width":1440,"path":"/products/servers-storage"},{"id":"services","width":1440,"path":"/services"},{"id":"support","width":1440,"path":"/support"},{"id":"contact","width":1440,"path":"/contact"},{"id":"enquiry","width":1440,"path":"/enquiry"},{"id":"home","width":390,"path":"/"},{"id":"products","width":390,"path":"/products"},{"id":"category","width":390,"path":"/products/servers-storage"},{"id":"services","width":390,"path":"/services"},{"id":"support","width":390,"path":"/support"},{"id":"contact","width":390,"path":"/contact"},{"id":"enquiry","width":390,"path":"/enquiry"}]
+### Ran Playwright code
+```js
+await (async page => {
+ const out=[];await page.emulateMedia({reducedMotion:'reduce'});
+ for(const [width,height] of [[1440,900],[390,844]]){await page.setViewportSize({width,height});for(const [id,path] of [['home','/'],['products','/products'],['category','/products/servers-storage'],['services','/services'],['support','/support'],['contact','/contact'],['enquiry','/enquiry']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'domcontentloaded'});await page.locator('main h1').waitFor({timeout:10000});await page.evaluate(async()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager');await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/before-${id}-${width}.jpg`,fullPage:true,type:'jpeg',quality:80});if(id==='home'){for(const section of ['.hardware-discovery','.expertise-section'])await page.locator(section).screenshot({path:`reports/production-completion-2026-12-13/captures/before-${section.slice(1)}-${width}.jpg`,type:'jpeg',quality:84});}out.push({id,width,path});}}
+ return out;
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:5173/enquiry
+- Page Title: Scantop IT Solutions — IT equipment and technical support, Harare
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-15-28-127Z.log#L8-L24
