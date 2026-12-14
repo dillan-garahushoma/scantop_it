@@ -1,0 +1,9 @@
+import fs from 'node:fs';
+import {parse} from '@babel/parser';
+import generator from '@babel/generator';
+import postcss from 'postcss';
+const files=['src/lib/QuoteContext.jsx','src/lib/quote-model.js','src/lib/catalogue-model.js','src/lib/catalogue.js','src/lib/enquiry-model.js','src/lib/enquiry-delivery.js','src/lib/site-origin.js','src/components/products/Catalogue.jsx','src/components/products/ProductCard.jsx','src/components/home/Hero.jsx','src/components/home/EnquirySteps.jsx','src/components/home/ContactBand.jsx','src/components/forms/RequestForm.jsx','src/components/forms/EnquiryForm.jsx','src/components/forms/SupportForm.jsx','src/components/site/DirectContacts.jsx','src/routes/_site/products.index.jsx','src/routes/_site/products.$categorySlug.jsx','src/routes/_site/products.$categorySlug.index.jsx','src/routes/_site/products.$categorySlug.$productSlug.jsx','src/routes/_site/enquiry.jsx','src/routes/_site/services.jsx','src/routes/_site/support.jsx','src/routes/_site/contact.jsx','src/routes/_site/privacy.jsx','scripts/discovery-assets.js'];
+for(const file of files){const ast=parse(fs.readFileSync(file,'utf8'),{sourceType:'module',plugins:['jsx']});const code=(generator.default||generator)(ast,{comments:true,jsescOption:{minimal:true}}).code;fs.writeFileSync(file,code+'\n')}
+const cssPath='src/styles/redevelopment-v2.css',root=postcss.parse(fs.readFileSync(cssPath,'utf8'));
+function format(container,depth=0){for(const node of container.nodes||[]){node.raws.before='\n'+(node.type==='rule'||node.type==='atrule'?'\n':'')+'  '.repeat(depth);if(node.type==='decl')node.raws.between=': ';else if(node.nodes){node.raws.between=' ';node.raws.after='\n'+'  '.repeat(depth);format(node,depth+1)}}}
+format(root);fs.writeFileSync(cssPath,root.toString().trim()+'\n');console.log('Formatted '+files.length+' source files and production CSS; protected files excluded.');

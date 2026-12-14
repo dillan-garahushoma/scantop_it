@@ -1,0 +1,10 @@
+### Result
+[{"width":1440,"overflow":false,"fonts":"\"Schibsted Grotesk\", ui-sans-serif, system-ui, sans-serif","broken":[]},{"width":390,"overflow":false,"fonts":"\"Schibsted Grotesk\", ui-sans-serif, system-ui, sans-serif","broken":["http://127.0.0.1:5173/assets/hero/hero-hardware-alt.webp"]}]
+### Ran Playwright code
+```js
+await (async page=>{const out=[];for(const width of [1440,390]){await page.setViewportSize({width,height:900});await page.goto('http://127.0.0.1:5173/',{waitUntil:'networkidle'});await page.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('img').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/phase-d-home-${width}.jpg`,fullPage:true,type:'jpeg',quality:85});for(const [name,selector] of [['hero','.approved-campaign'],['process','.approved-process'],['preserved-categories','.hardware-discovery'],['preserved-services','.expertise-section']])await page.locator(selector).screenshot({path:`reports/production-completion-2026-12-13/captures/phase-d-${name}-${width}.jpg`,type:'jpeg',quality:85});out.push({width,overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),fonts:await page.locator('h1').evaluate(e=>getComputedStyle(e).fontFamily),broken:await page.locator('img').evaluateAll(imgs=>imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src))})}return out}
+
+)(page);
+```
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L2-L5

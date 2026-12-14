@@ -1,0 +1,569 @@
+[
+  {
+    "id": "sc-asus-va27ehf",
+    "slug": "asus-va27ehf",
+    "category": "Displays",
+    "subcategory": "Monitors",
+    "brand": "ASUS",
+    "model": "VA27EHF",
+    "title": "VA27EHF Eye Care Monitor",
+    "shortDescription": "27 inch \u00b7 IPS",
+    "specifications": {
+      "Screen": "27 inch",
+      "Panel": "IPS",
+      "Resolution": "1920 \u00d7 1080",
+      "Refresh rate": "100 Hz",
+      "Input": "HDMI"
+    },
+    "images": [
+      "assets/71G4oiAPpxL.webp"
+    ],
+    "legacyImage": "products/71G4oiAPpxL.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Manufacturer cross-check of core display attributes; legacy image mapping",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [],
+    "manufacturerSource": "https://www.asus.com/uk/displays-desktops/monitors/eye-care/va27ehf/techspec/"
+  },
+  {
+    "id": "sc-samsung-27-fhd",
+    "slug": "samsung-27-fhd",
+    "category": "Displays",
+    "subcategory": "Monitors",
+    "brand": "Samsung",
+    "model": null,
+    "title": "27 inch Full HD Monitor",
+    "shortDescription": "27 inch \u00b7 Full HD 1080p",
+    "specifications": {
+      "Screen": "27 inch",
+      "Resolution": "Full HD 1080p",
+      "Refresh rate": "75 Hz",
+      "Inputs": "HDMI, VGA"
+    },
+    "images": [
+      "assets/LD0006028466_0006028636.webp"
+    ],
+    "legacyImage": "products/LD0006028466_0006028636.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical listing only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact Samsung model is missing; do not infer from photograph."
+    ]
+  },
+  {
+    "id": "sc-dell-p2417h",
+    "slug": "dell-p2417h",
+    "category": "Displays",
+    "subcategory": "Monitors",
+    "brand": "Dell",
+    "model": "P2417H",
+    "title": "P2417H 24 inch Monitor",
+    "shortDescription": "24 inch",
+    "specifications": {
+      "Screen": "24 inch"
+    },
+    "images": [],
+    "legacyImage": null,
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical listing only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "No mapped original image in export."
+    ]
+  },
+  {
+    "id": "sc-lenovo-st50-v2",
+    "slug": "lenovo-st50-v2",
+    "category": "Servers",
+    "subcategory": "Tower servers",
+    "brand": "Lenovo",
+    "model": "ThinkSystem ST50 V2",
+    "title": "ThinkSystem ST50 V2",
+    "shortDescription": "Xeon E-2324G \u00b7 4 core \u00b7 3.1 GHz \u00b7 16 GB DDR4 3200 MHz ECC",
+    "specifications": {
+      "Processor": "Xeon E-2324G \u00b7 4 core \u00b7 3.1 GHz",
+      "Memory": "16 GB DDR4 3200 MHz ECC",
+      "Storage": "2 \u00d7 960 GB Enterprise SSD",
+      "Network": "GbE LAN"
+    },
+    "images": [
+      "assets/Lenovo-ThinkSystem-ST50-v2.webp"
+    ],
+    "legacyImage": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical configuration; processor family cross-checked with Lenovo Press",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact machine type/configuration unconfirmed; withdrawn platform per Lenovo Press; legacy configuration retained."
+    ],
+    "manufacturerSource": "https://lenovopress.lenovo.com/lp1547-thinksystem-st50-v2-server"
+  },
+  {
+    "id": "sc-lenovo-st250-v2",
+    "slug": "lenovo-st250-v2",
+    "category": "Servers",
+    "subcategory": "Tower servers",
+    "brand": "Lenovo",
+    "model": "ThinkSystem ST250 V2",
+    "title": "ThinkSystem ST250 V2",
+    "shortDescription": "Xeon E-2378 \u00b7 8 core \u00b7 2.6 GHz \u00b7 32 GB DDR4 3200 MHz ECC",
+    "specifications": {
+      "Processor": "Xeon E-2378 \u00b7 8 core \u00b7 2.6 GHz",
+      "Memory": "32 GB DDR4 3200 MHz ECC",
+      "RAID": "5350-8i",
+      "Network": "Dual GbE LAN"
+    },
+    "images": [
+      "assets/LN16617380.webp"
+    ],
+    "legacyImage": "products/LN16617380.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical configuration only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact machine type and drive configuration missing."
+    ]
+  },
+  {
+    "id": "sc-ubiquiti-u7-pro",
+    "slug": "ubiquiti-u7-pro",
+    "category": "Networking",
+    "subcategory": "Routers & wireless",
+    "brand": "Ubiquiti",
+    "model": "U7-Pro",
+    "title": "UniFi U7-Pro Access Point",
+    "shortDescription": "Wi-Fi 7 \u00b7 tri-band \u00b7 1 \u00d7 2.5 Gbps Ethernet",
+    "specifications": {
+      "Wi-Fi": "Wi-Fi 7 \u00b7 tri-band",
+      "Uplink": "1 \u00d7 2.5 Gbps Ethernet",
+      "Band": "6 GHz support"
+    },
+    "images": [],
+    "legacyImage": "products/uap-ac-pro-.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Conflicting legacy image mapping",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Filename suggests UAP-AC-PRO; image quarantined from exact-model presentation."
+    ]
+  },
+  {
+    "id": "sc-cudy-wr3000",
+    "slug": "cudy-wr3000",
+    "category": "Networking",
+    "subcategory": "Routers & wireless",
+    "brand": "Cudy",
+    "model": "WR3000",
+    "title": "WR3000 Wi-Fi 6 Router",
+    "shortDescription": "AX3000 \u00b7 Wi-Fi 6 \u00b7 4 \u00d7 Gigabit ports",
+    "specifications": {
+      "Wireless": "AX3000 \u00b7 Wi-Fi 6",
+      "Ethernet": "4 \u00d7 Gigabit ports"
+    },
+    "images": [
+      "assets/CD-WR3000_b-600x600-1.webp"
+    ],
+    "legacyImage": "products/CD-WR3000_b-600x600-1.png",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical listing only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Hardware revision not recorded."
+    ]
+  },
+  {
+    "id": "sc-cudy-r700",
+    "slug": "cudy-r700",
+    "category": "Networking",
+    "subcategory": "Routers & wireless",
+    "brand": "Cudy",
+    "model": "R700",
+    "title": "R700 Multi-WAN VPN Router",
+    "shortDescription": "Gigabit \u00b7 PPTP, L2TP, WireGuard, OpenVPN, IPsec",
+    "specifications": {
+      "Ethernet": "Gigabit",
+      "VPN": "PPTP, L2TP, WireGuard, OpenVPN, IPsec"
+    },
+    "images": [
+      "assets/CDY.webp"
+    ],
+    "legacyImage": "products/CDY.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical listing only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Firmware and hardware revision not recorded."
+    ]
+  },
+  {
+    "id": "sc-cudy-m1200-kit",
+    "slug": "cudy-m1200-kit",
+    "category": "Networking",
+    "subcategory": "Routers & wireless",
+    "brand": "Cudy",
+    "model": "M1200",
+    "title": "AC1200 Mesh Wi-Fi Kit",
+    "shortDescription": "3 units \u00b7 867 Mbps on 5 GHz \u00b7 300 Mbps on 2.4 GHz",
+    "specifications": {
+      "Pack": "3 units",
+      "Wireless": "867 Mbps on 5 GHz \u00b7 300 Mbps on 2.4 GHz"
+    },
+    "images": [
+      "assets/M1200-3PACK_wr_01a.webp"
+    ],
+    "legacyImage": "products/M1200-3PACK_wr_01a.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical listing; model from filename",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Confirm exact model/variant before quotation."
+    ]
+  },
+  {
+    "id": "sc-seagate-barracuda-1tb",
+    "slug": "seagate-barracuda-1tb",
+    "category": "Storage",
+    "subcategory": "Drives",
+    "brand": "Seagate",
+    "model": "BarraCuda",
+    "title": "BarraCuda Laptop Drive",
+    "shortDescription": "1 TB \u00b7 SATA",
+    "specifications": {
+      "Capacity": "1 TB",
+      "Interface": "SATA",
+      "Use": "Laptop"
+    },
+    "images": [
+      "assets/laptop-1tb.webp"
+    ],
+    "legacyImage": "products/laptop-1tb.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical family-level listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact part number and dimensions missing."
+    ]
+  },
+  {
+    "id": "sc-seagate-barracuda-2tb",
+    "slug": "seagate-barracuda-2tb",
+    "category": "Storage",
+    "subcategory": "Drives",
+    "brand": "Seagate",
+    "model": "BarraCuda",
+    "title": "BarraCuda Desktop Drive",
+    "shortDescription": "2 TB \u00b7 SATA",
+    "specifications": {
+      "Capacity": "2 TB",
+      "Interface": "SATA",
+      "Use": "Desktop"
+    },
+    "images": [
+      "assets/Desktop-2TB.webp"
+    ],
+    "legacyImage": "products/Desktop-2TB.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical family-level listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact part number missing."
+    ]
+  },
+  {
+    "id": "sc-seagate-exos-12tb",
+    "slug": "seagate-exos-12tb",
+    "category": "Storage",
+    "subcategory": "Drives",
+    "brand": "Seagate",
+    "model": "Exos",
+    "title": "Exos Enterprise Drive",
+    "shortDescription": "12 TB \u00b7 SATA",
+    "specifications": {
+      "Capacity": "12 TB",
+      "Interface": "SATA",
+      "Form factor": "3.5 inch LFF"
+    },
+    "images": [
+      "assets/EXS.webp"
+    ],
+    "legacyImage": "products/EXS.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical family-level listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Exact part number missing."
+    ]
+  },
+  {
+    "id": "sc-seagate-skyhawk-8tb",
+    "slug": "seagate-skyhawk-8tb",
+    "category": "Storage",
+    "subcategory": "Drives",
+    "brand": "Seagate",
+    "model": "SkyHawk",
+    "title": "SkyHawk Surveillance Drive",
+    "shortDescription": "8 TB \u00b7 Surveillance",
+    "specifications": {
+      "Capacity": "8 TB",
+      "Use": "Surveillance"
+    },
+    "images": [],
+    "legacyImage": "products/IRON.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Conflicting legacy image mapping",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Filename IRON may indicate another product family; image quarantined pending review."
+    ]
+  },
+  {
+    "id": "sc-microsoft-365",
+    "slug": "microsoft-365",
+    "category": "Software",
+    "subcategory": "Licences",
+    "brand": "Microsoft",
+    "model": "Microsoft 365",
+    "title": "Microsoft 365 Subscriptions",
+    "shortDescription": "Home & Business subscriptions",
+    "specifications": {
+      "Range": "Home & Business subscriptions"
+    },
+    "images": [
+      "assets/365.webp"
+    ],
+    "legacyImage": "products/365.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Edition, seats and subscription term must be specified."
+    ]
+  },
+  {
+    "id": "sc-eset-internet-security",
+    "slug": "eset-internet-security",
+    "category": "Software",
+    "subcategory": "Licences",
+    "brand": "ESET",
+    "model": "Internet Security",
+    "title": "Internet Security Subscriptions",
+    "shortDescription": "Home & Business subscriptions",
+    "specifications": {
+      "Range": "Home & Business subscriptions"
+    },
+    "images": [
+      "assets/eset.webp"
+    ],
+    "legacyImage": "products/eset.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Product name, edition and current replacement require confirmation."
+    ]
+  },
+  {
+    "id": "sc-absolute-protection",
+    "slug": "absolute-protection",
+    "category": "Software",
+    "subcategory": "Licences",
+    "brand": "Absolute",
+    "model": null,
+    "title": "Device Protection Subscriptions",
+    "shortDescription": "Home & Office licence subscriptions",
+    "specifications": {
+      "Range": "Home & Office licence subscriptions"
+    },
+    "images": [
+      "assets/absolute-hm.webp"
+    ],
+    "legacyImage": "products/absolute-hm.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Current product naming and entitlement require confirmation."
+    ]
+  },
+  {
+    "id": "sc-windows-server-2019",
+    "slug": "windows-server-2019",
+    "category": "Software",
+    "subcategory": "Licences",
+    "brand": "Microsoft",
+    "model": "Windows Server 2019",
+    "title": "Windows Server 2019",
+    "shortDescription": "2019 editions",
+    "specifications": {
+      "Edition": "2019 editions"
+    },
+    "images": [
+      "assets/win-server.webp"
+    ],
+    "legacyImage": "products/win-server.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Edition, cores, CALs and current licensing rights require review."
+    ]
+  },
+  {
+    "id": "sc-apc-surge",
+    "slug": "apc-surge",
+    "category": "Power",
+    "subcategory": "Protection",
+    "brand": "APC",
+    "model": null,
+    "title": "Surge Protectors",
+    "shortDescription": "Surge protection",
+    "specifications": {
+      "Type": "Surge protection"
+    },
+    "images": [
+      "assets/apc.webp"
+    ],
+    "legacyImage": "products/apc.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Model and electrical rating missing; not a UPS."
+    ]
+  },
+  {
+    "id": "sc-apc-ups-range",
+    "slug": "apc-ups-range",
+    "category": "Power",
+    "subcategory": "Protection",
+    "brand": "APC",
+    "model": null,
+    "title": "UPS Systems",
+    "shortDescription": "650 VA to 10 kVA",
+    "specifications": {
+      "Historical range": "650 VA to 10 kVA"
+    },
+    "images": [],
+    "legacyImage": null,
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range claim only",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "No exact model/image; runtime must be sized to load. Not confirmed inventory."
+    ]
+  },
+  {
+    "id": "sc-toshiba-external",
+    "slug": "toshiba-external",
+    "category": "Storage",
+    "subcategory": "Drives",
+    "brand": "Toshiba",
+    "model": "Canvio (filename only)",
+    "title": "External Hard Drives",
+    "shortDescription": "Up to 10 TB",
+    "specifications": {
+      "Historical range": "Up to 10 TB"
+    },
+    "images": [
+      "assets/external-hdd-toshiba-canvio-500gb-usb-30.webp"
+    ],
+    "legacyImage": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Conflicting image/range evidence",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Filename indicates 500 GB USB 3.0; range text says up to 10 TB. Do not apply range capacity to pictured unit."
+    ]
+  },
+  {
+    "id": "sc-ram-range",
+    "slug": "ram-range",
+    "category": "Components",
+    "subcategory": "Memory",
+    "brand": "A-DATA (image only)",
+    "model": null,
+    "title": "Laptop, Desktop & Server RAM",
+    "shortDescription": "Up to 32 GB",
+    "specifications": {
+      "Historical range": "Up to 32 GB"
+    },
+    "images": [
+      "assets/a-data_DRAM_DDR3_4GB.webp"
+    ],
+    "legacyImage": "products/a-data_DRAM_DDR3_4GB.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Conflicting image/range evidence",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Filename identifies DDR3 4 GB image; range text is not that pictured module specification."
+    ]
+  },
+  {
+    "id": "sc-generic-toners",
+    "slug": "generic-toners",
+    "category": "Printing",
+    "subcategory": "Consumables",
+    "brand": "Generic",
+    "model": null,
+    "title": "Compatible Toner Cartridges",
+    "shortDescription": "36A, 78A, 83A, 85A, 05A, CRG737",
+    "specifications": {
+      "References": "36A, 78A, 83A, 85A, 05A, CRG737"
+    },
+    "images": [
+      "assets/AFRI.webp"
+    ],
+    "legacyImage": "products/AFRI.jpg",
+    "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+    "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md \u00a76.2; client manifest mapping",
+    "verificationStatus": "Historical range listing",
+    "availabilityStatus": "unknown",
+    "catalogueStatus": "Historical evidence \u2014 not client-approved current catalogue",
+    "issues": [
+      "Printer compatibility must be checked; no invented yields."
+    ]
+  }
+]

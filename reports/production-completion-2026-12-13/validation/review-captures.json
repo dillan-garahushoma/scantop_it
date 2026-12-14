@@ -1,0 +1,86 @@
+[
+  {
+    "id": "home",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "catalogue",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "detail",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "services",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "support",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "contact",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "enquiry",
+    "width": 1440,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "home",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "catalogue",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "detail",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "services",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "support",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "contact",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  },
+  {
+    "id": "enquiry",
+    "width": 390,
+    "titleCount": 1,
+    "descriptionCount": 1
+  }
+]

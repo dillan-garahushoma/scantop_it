@@ -1,0 +1,191 @@
+{
+  "totalRecords": 22,
+  "categories": {
+    "computers-laptops": 3,
+    "servers-storage": 7,
+    "networking": 4,
+    "software-licensing": 4,
+    "power-protection": 2,
+    "components-upgrades": 1,
+    "printing-scanning": 1
+  },
+  "recordsWithPhoto": 18,
+  "recordsWithoutVerifiedPhoto": [
+    "sc-dell-p2417h",
+    "sc-ubiquiti-u7-pro",
+    "sc-seagate-skyhawk-8tb",
+    "sc-apc-ups-range"
+  ],
+  "recordsWithModelIdentifier": 16,
+  "recordsNeedingCommercialConfirmation": 22,
+  "issues": [
+    {
+      "id": "sc-samsung-27-fhd",
+      "name": "27 inch Full HD Monitor",
+      "issues": [
+        "Exact Samsung model is missing; do not infer from photograph."
+      ],
+      "verification": "Historical listing only"
+    },
+    {
+      "id": "sc-dell-p2417h",
+      "name": "P2417H 24 inch Monitor",
+      "issues": [
+        "No mapped original image in export."
+      ],
+      "verification": "Historical listing only"
+    },
+    {
+      "id": "sc-lenovo-st50-v2",
+      "name": "ThinkSystem ST50 V2",
+      "issues": [
+        "Exact machine type/configuration unconfirmed; withdrawn platform per Lenovo Press; legacy configuration retained."
+      ],
+      "verification": "Historical configuration; processor family cross-checked with Lenovo Press"
+    },
+    {
+      "id": "sc-lenovo-st250-v2",
+      "name": "ThinkSystem ST250 V2",
+      "issues": [
+        "Exact machine type and drive configuration missing."
+      ],
+      "verification": "Historical configuration only"
+    },
+    {
+      "id": "sc-ubiquiti-u7-pro",
+      "name": "UniFi U7-Pro Access Point",
+      "issues": [
+        "Filename suggests UAP-AC-PRO; image quarantined from exact-model presentation."
+      ],
+      "verification": "Conflicting legacy image mapping"
+    },
+    {
+      "id": "sc-cudy-wr3000",
+      "name": "WR3000 Wi-Fi 6 Router",
+      "issues": [
+        "Hardware revision not recorded."
+      ],
+      "verification": "Historical listing only"
+    },
+    {
+      "id": "sc-cudy-r700",
+      "name": "R700 Multi-WAN VPN Router",
+      "issues": [
+        "Firmware and hardware revision not recorded."
+      ],
+      "verification": "Historical listing only"
+    },
+    {
+      "id": "sc-cudy-m1200-kit",
+      "name": "AC1200 Mesh Wi-Fi Kit",
+      "issues": [
+        "Confirm exact model/variant before quotation."
+      ],
+      "verification": "Historical listing; model from filename"
+    },
+    {
+      "id": "sc-seagate-barracuda-1tb",
+      "name": "BarraCuda Laptop Drive",
+      "issues": [
+        "Exact part number and dimensions missing."
+      ],
+      "verification": "Historical family-level listing"
+    },
+    {
+      "id": "sc-seagate-barracuda-2tb",
+      "name": "BarraCuda Desktop Drive",
+      "issues": [
+        "Exact part number missing."
+      ],
+      "verification": "Historical family-level listing"
+    },
+    {
+      "id": "sc-seagate-exos-12tb",
+      "name": "Exos Enterprise Drive",
+      "issues": [
+        "Exact part number missing."
+      ],
+      "verification": "Historical family-level listing"
+    },
+    {
+      "id": "sc-seagate-skyhawk-8tb",
+      "name": "SkyHawk Surveillance Drive",
+      "issues": [
+        "Filename IRON may indicate another product family; image quarantined pending review."
+      ],
+      "verification": "Conflicting legacy image mapping"
+    },
+    {
+      "id": "sc-microsoft-365",
+      "name": "Microsoft 365 Subscriptions",
+      "issues": [
+        "Edition, seats and subscription term must be specified."
+      ],
+      "verification": "Historical range listing"
+    },
+    {
+      "id": "sc-eset-internet-security",
+      "name": "Internet Security Subscriptions",
+      "issues": [
+        "Product name, edition and current replacement require confirmation."
+      ],
+      "verification": "Historical range listing"
+    },
+    {
+      "id": "sc-absolute-protection",
+      "name": "Device Protection Subscriptions",
+      "issues": [
+        "Current product naming and entitlement require confirmation."
+      ],
+      "verification": "Historical range listing"
+    },
+    {
+      "id": "sc-windows-server-2019",
+      "name": "Windows Server 2019",
+      "issues": [
+        "Edition, cores, CALs and current licensing rights require review."
+      ],
+      "verification": "Historical range listing"
+    },
+    {
+      "id": "sc-apc-surge",
+      "name": "Surge Protectors",
+      "issues": [
+        "Model and electrical rating missing; not a UPS."
+      ],
+      "verification": "Historical range listing"
+    },
+    {
+      "id": "sc-apc-ups-range",
+      "name": "UPS Systems",
+      "issues": [
+        "No exact model/image; runtime must be sized to load. Not confirmed inventory."
+      ],
+      "verification": "Historical range claim only"
+    },
+    {
+      "id": "sc-toshiba-external",
+      "name": "External Hard Drives",
+      "issues": [
+        "Filename indicates 500 GB USB 3.0; range text says up to 10 TB. Do not apply range capacity to pictured unit."
+      ],
+      "verification": "Conflicting image/range evidence"
+    },
+    {
+      "id": "sc-ram-range",
+      "name": "Laptop, Desktop & Server RAM",
+      "issues": [
+        "Filename identifies DDR3 4 GB image; range text is not that pictured module specification."
+      ],
+      "verification": "Conflicting image/range evidence"
+    },
+    {
+      "id": "sc-generic-toners",
+      "name": "Compatible Toner Cartridges",
+      "issues": [
+        "Printer compatibility must be checked; no invented yields."
+      ],
+      "verification": "Historical range listing"
+    }
+  ]
+}

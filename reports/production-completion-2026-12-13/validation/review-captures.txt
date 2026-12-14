@@ -1,0 +1,15 @@
+### Result
+[{"id":"home","width":1440,"titleCount":1,"descriptionCount":1},{"id":"catalogue","width":1440,"titleCount":1,"descriptionCount":1},{"id":"detail","width":1440,"titleCount":1,"descriptionCount":1},{"id":"services","width":1440,"titleCount":1,"descriptionCount":1},{"id":"support","width":1440,"titleCount":1,"descriptionCount":1},{"id":"contact","width":1440,"titleCount":1,"descriptionCount":1},{"id":"enquiry","width":1440,"titleCount":1,"descriptionCount":1},{"id":"home","width":390,"titleCount":1,"descriptionCount":1},{"id":"catalogue","width":390,"titleCount":1,"descriptionCount":1},{"id":"detail","width":390,"titleCount":1,"descriptionCount":1},{"id":"services","width":390,"titleCount":1,"descriptionCount":1},{"id":"support","width":390,"titleCount":1,"descriptionCount":1},{"id":"contact","width":390,"titleCount":1,"descriptionCount":1},{"id":"enquiry","width":390,"titleCount":1,"descriptionCount":1}]
+### Ran Playwright code
+```js
+await (async page=>{const out=[];for(const width of [1440,390]){await page.setViewportSize({width,height:width===390?844:900});for(const [id,path] of [['home','/'],['catalogue','/products'],['detail','/products/computers-laptops/asus-va27ehf'],['services','/services'],['support','/support'],['contact','/contact'],['enquiry','/enquiry']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'networkidle'});await page.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('img').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/viewport-${id}-${width}.png`});if(id==='home'){await page.screenshot({path:`reports/production-completion-2026-12-13/captures/final-home-${width}.jpg`,fullPage:true,type:'jpeg',quality:85});for(const [name,selector] of [['hero','.approved-campaign'],['process','.approved-process'],['categories','.hardware-discovery'],['services','.expertise-section'],['closing','.approved-closing']]){await page.locator(selector).screenshot({path:`reports/production-completion-2026-12-13/captures/section-${name}-${width}.png`,style:'.site-header{visibility:hidden}'});}}out.push({id,width,titleCount:await page.locator('title').count(),descriptionCount:await page.locator('meta[name=description]').count()})}}return out;}
+)(page);
+```
+### Open tabs
+- 0: (current) [Quotation & service enquiries — Scantop IT Solutions](http://127.0.0.1:5173/enquiry)
+- 1: [Downloads](edge://downloads-hub/)
+### Page
+- Page URL: http://127.0.0.1:5173/enquiry
+- Page Title: Quotation & service enquiries — Scantop IT Solutions
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L169-L187

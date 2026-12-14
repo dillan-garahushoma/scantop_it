@@ -1,0 +1,303 @@
+{
+  "out": [
+    {
+      "id": "home",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technology.Put to work.",
+      "title": "Scantop IT Solutions \u2014 IT equipment and technical support, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "catalogue",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Find the right equipment.",
+      "title": "Equipment catalogue \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "category",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Servers & Storage",
+      "title": "Servers & Storage \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "detail",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "VA27EHF Eye Care Monitor",
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "services",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technical expertise.Applied to your IT.",
+      "title": "Technical services \u2014 Scantop IT Solutions, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "support",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Somethingnot working?",
+      "title": "Technical support & fault reports \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "contact",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "A conversationstarts here.",
+      "title": "Contact Scantop \u2014 Belvedere Square, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "enquiry",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "Request a product quotation",
+      "title": "Quotation & service enquiries \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "privacy",
+      "width": 600,
+      "overflow": false,
+      "broken": [],
+      "h1": "How this website handles your information.",
+      "title": "Privacy notice \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "home",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technology.Put to work.",
+      "title": "Scantop IT Solutions \u2014 IT equipment and technical support, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "catalogue",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Find the right equipment.",
+      "title": "Equipment catalogue \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "category",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Servers & Storage",
+      "title": "Servers & Storage \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "detail",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "VA27EHF Eye Care Monitor",
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "services",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technical expertise.Applied to your IT.",
+      "title": "Technical services \u2014 Scantop IT Solutions, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "support",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Somethingnot working?",
+      "title": "Technical support & fault reports \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "contact",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "A conversationstarts here.",
+      "title": "Contact Scantop \u2014 Belvedere Square, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "enquiry",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "Request a product quotation",
+      "title": "Quotation & service enquiries \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "privacy",
+      "width": 768,
+      "overflow": false,
+      "broken": [],
+      "h1": "How this website handles your information.",
+      "title": "Privacy notice \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "home",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technology.Put to work.",
+      "title": "Scantop IT Solutions \u2014 IT equipment and technical support, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "catalogue",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Find the right equipment.",
+      "title": "Equipment catalogue \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "category",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Servers & Storage",
+      "title": "Servers & Storage \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "detail",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "VA27EHF Eye Care Monitor",
+      "title": "VA27EHF Eye Care Monitor \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "services",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Technical expertise.Applied to your IT.",
+      "title": "Technical services \u2014 Scantop IT Solutions, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "support",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Somethingnot working?",
+      "title": "Technical support & fault reports \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "contact",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "A conversationstarts here.",
+      "title": "Contact Scantop \u2014 Belvedere Square, Harare",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "enquiry",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "Request a product quotation",
+      "title": "Quotation & service enquiries \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    },
+    {
+      "id": "privacy",
+      "width": 850,
+      "overflow": false,
+      "broken": [],
+      "h1": "How this website handles your information.",
+      "title": "Privacy notice \u2014 Scantop IT Solutions",
+      "titleCount": 2,
+      "descriptionCount": 2,
+      "unlabeled": []
+    }
+  ],
+  "errors": [],
+  "failed": []
+}

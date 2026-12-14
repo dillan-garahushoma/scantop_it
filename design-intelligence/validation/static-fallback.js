@@ -1,0 +1,3 @@
+async page => {
+ const results=[];await page.emulateMedia({reducedMotion:'reduce'});for(const [width,height] of [[1440,900],[768,1024],[390,844],[375,812],[320,812]]){await page.setViewportSize({width,height});await page.goto('http://127.0.0.1:4178/workplace-static.html',{waitUntil:'networkidle'});await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'design-intelligence/validation/captures/static-workplace-'+width+'.jpg',fullPage:true,type:'jpeg',quality:80});results.push({width,height,...await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,scripts:document.scripts.length,capabilities:document.querySelectorAll('.review-list section').length,imagesOK:[...document.images].every(i=>i.naturalWidth>0)}))})}return results;
+}

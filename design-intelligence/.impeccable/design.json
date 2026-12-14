@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T21:33:41.089521+00:00",
+  "title": "Design System: Scantop creative laboratory — experimental recommendation",
+  "extensions": {
+    "colorMeta": {
+      "action-red": {
+        "role": "primary",
+        "displayName": "Action Red",
+        "canonical": "#c4241d",
+        "tonalRamp": [
+          "#220000",
+          "#530000",
+          "#8b0000",
+          "#b60e0d",
+          "#df4236",
+          "#ff6a5a",
+          "#ff9d8c",
+          "#ffe3dc"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "signal-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#e5322a",
+        "tonalRamp": [
+          "#240000",
+          "#570000",
+          "#910000",
+          "#bd0000",
+          "#e7342c",
+          "#ff6051",
+          "#ff9786",
+          "#ffe2da"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Action Hover",
+        "canonical": "#a91c17",
+        "tonalRamp": [
+          "#200000",
+          "#500000",
+          "#850000",
+          "#af241d",
+          "#d74d40",
+          "#ff7263",
+          "#ffa393",
+          "#ffe4de"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ivory",
+        "canonical": "#fffdfa",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262523",
+          "#43423f",
+          "#63615e",
+          "#84827f",
+          "#a6a5a2",
+          "#cac9c6",
+          "#efeeed"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone",
+        "canonical": "#eae5dc",
+        "tonalRamp": [
+          "#0c0b09",
+          "#272520",
+          "#45413b",
+          "#656159",
+          "#86827a",
+          "#a9a49c",
+          "#cdc9c1",
+          "#efeeec"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "titanium": {
+        "role": "neutral",
+        "displayName": "Titanium",
+        "canonical": "#e9edef",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232526",
+          "#3f4244",
+          "#5e6263",
+          "#7f8385",
+          "#a2a6a7",
+          "#c6cacb",
+          "#eeeeef"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#23272c",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232529",
+          "#3e4248",
+          "#5d6267",
+          "#7e8389",
+          "#a0a6ac",
+          "#c5cacf",
+          "#edeef0"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "secondary-ink": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#555d64",
+        "tonalRamp": [
+          "#090b0d",
+          "#21262a",
+          "#3c4349",
+          "#5a6269",
+          "#7b848b",
+          "#9da6ae",
+          "#c3cad1",
+          "#eceff1"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      },
+      "divider": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "canonical": "#d4d5d3",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#414241",
+          "#616160",
+          "#828381",
+          "#a4a5a3",
+          "#c8c9c8",
+          "#eeeeee"
+        ],
+        "rampPurpose": "OKLCH-derived panel visualization only; not a runtime scale"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Schibsted campaign",
+        "purpose": "Measured campaign language; mobile overrides belong to the surface."
+      },
+      "headline": {
+        "displayName": "Schibsted section heading",
+        "purpose": "Editorial hierarchy between equipment and engineering passages."
+      },
+      "title": {
+        "displayName": "Schibsted title",
+        "purpose": "Section subheads; denser card names use contextual sizes."
+      },
+      "body": {
+        "displayName": "Public Sans reading",
+        "purpose": "Navigation, forms and procurement information."
+      },
+      "label": {
+        "displayName": "Public Sans field label",
+        "purpose": "Direct identification of editable fields."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mega-menu",
+        "value": "0 18px 28px #23272c1a",
+        "purpose": "Open navigation disclosure"
+      },
+      {
+        "name": "drawer",
+        "value": "-10px 0 40px #23272c26",
+        "purpose": "Foreground side modal"
+      },
+      {
+        "name": "locator",
+        "value": "0 4px 10px #23272c1a",
+        "purpose": "Workplace image location"
+      },
+      {
+        "name": "toast",
+        "value": "0 6px 18px #23272c33",
+        "purpose": "Temporary quotation feedback"
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-feedback",
+        "value": "background .16s, color .16s",
+        "purpose": "Button hover response"
+      },
+      {
+        "name": "signal-path",
+        "value": "1.8s cubic-bezier(.22,1,.36,1) 1 both",
+        "purpose": "One-shot explanatory path that settles"
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none; scroll-behavior: auto",
+        "purpose": "Visible static content under reduced-motion preference"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "large-desktop",
+        "value": "1600px"
+      },
+      {
+        "name": "intermediate",
+        "value": "1150px"
+      },
+      {
+        "name": "tablet-navigation",
+        "value": "850px"
+      },
+      {
+        "name": "mobile",
+        "value": "600px"
+      },
+      {
+        "name": "narrow",
+        "value": "350px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Dark-red quotation or form action, with hover, focus and disabled states.",
+      "html": "<button class=\"ds-primary\">Preview enquiry</button>",
+      "css": ".ds-primary{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;min-height:48px;padding:12px 24px;background:var(--red,#c4241d);color:white;border:1px solid var(--red,#c4241d);border-radius:5px;font-weight:600;line-height:1.3;cursor:pointer;transition:background .16s,color .16s}.ds-primary:hover{background:#a91c17;border-color:#a91c17}.ds-primary:active{background:#a91c17}.ds-primary:disabled{opacity:.5;cursor:default}.ds-primary:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Secondary campaign action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined companion action using the campaign pill variant.",
+      "html": "<button class=\"ds-secondary\">Explore services</button>",
+      "css": ".ds-secondary{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;min-height:48px;padding:12px 24px;border:1px solid var(--ink,#23272c);border-radius:50px;background:transparent;color:var(--ink,#23272c);font-weight:600;line-height:1.3;cursor:pointer;transition:background .16s,color .16s}.ds-secondary:hover,.ds-secondary:active{background:var(--ink,#23272c);color:white}.ds-secondary:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Labelled input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Actual field hierarchy with label, white editing surface and associated hint.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-email\">Email</label><input id=\"ds-email\" type=\"email\" placeholder=\"name@company.co.zw\" aria-describedby=\"ds-email-hint\"><p id=\"ds-email-hint\">Use an address we can reply to.</p></div>",
+      "css": ".ds-field{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;color:var(--ink,#23272c)}.ds-field label{display:block;font-weight:500;font-size:15px;margin-bottom:9px}.ds-field input{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;display:block;width:100%;border:1px solid #8a9093;border-radius:3px;background:white;padding:12px 14px;min-height:49px;color:var(--ink,#23272c);caret-color:var(--red,#c4241d)}.ds-field input::placeholder{color:#60686d}.ds-field input:hover{border-color:#555d64}.ds-field input:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}.ds-field input[aria-invalid=true]{border:2px solid var(--red,#c4241d)}.ds-field p{font-size:14px;color:var(--muted,#555d64);margin:7px 0 0}"
+    },
+    {
+      "name": "Navigation links",
+      "kind": "nav",
+      "description": "Quiet text navigation alongside a product disclosure control.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigation specimen\"><button aria-expanded=\"false\">Products <svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></button><a href=\"#services\">Services</a><a href=\"#support\">Support</a><a href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-nav{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;display:flex;align-items:center;gap:24px;font-size:15px;color:var(--ink,#23272c);flex-wrap:wrap}.ds-nav a{text-decoration:none;color:inherit;text-underline-offset:5px}.ds-nav button{font:inherit;font-weight:500;display:flex;align-items:center;gap:8px;border:0;background:none;color:inherit;padding:13px 0;cursor:pointer}.ds-nav a:hover{text-decoration:underline;text-decoration-thickness:2px}.ds-nav a:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}.ds-nav button:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Active filter chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "A removable filter label with a full border and compact corners.",
+      "html": "<button class=\"ds-filter\" aria-label=\"Remove Servers filter\">Servers <svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></button>",
+      "css": ".ds-filter{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;font-size:14px;min-height:44px;display:inline-flex;gap:10px;align-items:center;border:1px solid #9ba0a3;border-radius:3px;padding:7px 12px;background:none;color:var(--ink,#23272c);cursor:pointer}.ds-filter:hover{background:var(--stone,#eae5dc)}.ds-filter:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Product information region",
+      "kind": "card",
+      "description": "The actual information region of a product card. The catalogue supplies the separate licensed image plate.",
+      "html": "<article class=\"ds-product\"><p class=\"ds-meta\">ASUS · Displays</p><h3><a href=\"#product\">VA27EHF Eye Care Monitor</a></h3><p class=\"ds-spec\">27 inch · IPS</p><button class=\"ds-add\">Add to quote</button></article>",
+      "css": ".ds-product{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;background:var(--paper,#fffdfa);color:var(--ink,#23272c);border-bottom:1px solid var(--line,#d4d5d3);padding:20px 0 22px}.ds-meta{font-size:14px;color:var(--muted,#555d64);margin:0}.ds-product h3{font-family:var(--display,Schibsted,Manrope,sans-serif);font-size:21px;font-weight:600;line-height:1.08;letter-spacing:-.025em;margin:5px 0 12px}.ds-product h3 a{color:inherit;text-decoration:none}.ds-product h3 a:hover{text-decoration:underline;text-underline-offset:5px}.ds-spec{font-size:14px;color:var(--muted,#555d64);line-height:1.7;margin:0 0 20px}.ds-add{font:inherit;font-size:14px;font-weight:600;min-height:44px;border:1px solid var(--ink,#23272c);border-radius:5px;padding:9px 15px;background:transparent;color:inherit;cursor:pointer;transition:background .16s,color .16s}.ds-add:hover{background:var(--ink,#23272c);color:white}.ds-add:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}.ds-product a:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Capability disclosure",
+      "kind": "custom",
+      "description": "Native disclosure used to keep service capabilities compact and accessible.",
+      "html": "<details class=\"ds-disclosure\"><summary>Networking &amp; infrastructure</summary><p>Structured cabling, wired and wireless networking, configuration and troubleshooting.</p><a href=\"#enquiry\">Discuss networking &amp; infrastructure</a></details>",
+      "css": ".ds-disclosure{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;color:var(--ink,#23272c);border-block:1px solid var(--line,#d4d5d3)}.ds-disclosure summary{font-family:var(--display,Schibsted,Manrope,sans-serif);font-size:24px;font-weight:500;line-height:1.3;letter-spacing:-.025em;min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer}.ds-disclosure summary::after{content:\"+\";font-size:27px;font-weight:300}.ds-disclosure[open] summary::after{content:\"−\"}.ds-disclosure summary:hover{color:var(--red,#c4241d)}.ds-disclosure summary:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}.ds-disclosure p{color:var(--muted,#555d64);margin:0 0 18px;max-width:66ch}.ds-disclosure a{display:inline-block;color:inherit;text-underline-offset:5px;margin-bottom:28px;min-height:44px}.ds-disclosure a:hover{text-decoration-thickness:2px}.ds-disclosure a:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    },
+    {
+      "name": "Result-layout selector",
+      "kind": "custom",
+      "description": "Card/table selection uses an understated lower rule and programmatic selected state.",
+      "html": "<div class=\"ds-segmented\" role=\"group\" aria-label=\"Result layout\"><button aria-pressed=\"true\">Cards</button><button aria-pressed=\"false\">Table</button></div>",
+      "css": ".ds-segmented{font-family:var(--body,Public,Arial,sans-serif);font-size:16px;display:flex;gap:2px;border-bottom:1px solid var(--line,#d4d5d3);width:fit-content}.ds-segmented button{font:inherit;font-size:14px;min-height:44px;padding:10px 16px;background:none;border:0;border-bottom:2px solid transparent;color:var(--ink,#23272c);cursor:pointer}.ds-segmented [aria-pressed=true]{border-bottom-color:var(--red,#c4241d);font-weight:600}.ds-segmented button:hover{background:var(--stone,#eae5dc)}.ds-segmented button:focus-visible{outline:3px solid var(--red,#c4241d);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Premium technology retail and enterprise engineering",
+    "overview": "This records the system actually implemented in the isolated Phase A/B laboratory. It is an experimental recommendation for client selection, not an approved replacement for the production design system. The production [DESIGN.md](../DESIGN.md) remains authoritative for the current website.\n\nThe work uses desirable physical equipment, restrained grotesk typography and clear commercial actions. Product browsing carries useful information density; service and campaign passages use more room for imagery and explanation. Light surfaces keep specifications and forms readable in ordinary daylight and on small screens.",
+    "keyCharacteristics": [
+      "Real equipment imagery with legible product names and specifications.",
+      "A light material palette, graphite text and deliberate red actions.",
+      "Two visible commercial pathways: equipment supply and technical expertise.",
+      "Native controls, explicit selection states and visible keyboard focus."
+    ],
+    "rules": [
+      {
+        "name": "The Purposeful Red Rule",
+        "body": "Red identifies an action, a selected relationship or a problem to correct; it is not scattered as decorative status.",
+        "section": "colors"
+      },
+      {
+        "name": "The Role Before Scale Rule",
+        "body": "Procurement and form text stays readable; campaign scale is not copied into operational controls.",
+        "section": "typography"
+      },
+      {
+        "name": "The Direct Reading Rule",
+        "body": "The model, specification, quantity and next action remain near each other; visual composition does not require visitors to remember context from another region.",
+        "section": "layout"
+      },
+      {
+        "name": "The Content Ground Rule",
+        "body": "Product information stays on a stable surface; elevation communicates a temporary layer or image location.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** preserve the supplied logo and genuine commercial imagery.",
+      "**Do** give equipment and technical services equally clear discovery and enquiry paths.",
+      "**Do** keep model identifiers, specification tables and quantity controls readable at small widths.",
+      "**Do** show historical status, missing evidence and illustrative imagery honestly.",
+      "**Do** retain visible focus, semantic selection and a static reduced-motion presentation."
+    ],
+    "donts": [
+      "**Don't** turn the light identity into a dark-theme conversion.",
+      "**Don't** replace product discovery with decorative widgets or repetitive generic benefit cards.",
+      "**Don't** use invented stock, prices, warranties, partnerships or response-time claims.",
+      "**Don't** make every control a pill or add decorative eyebrow badges.",
+      "**Don't** treat this experimental document as approval to change production."
+    ]
+  }
+}

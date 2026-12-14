@@ -1,0 +1,12 @@
+### Result
+{"out":[{"id":"services","width":1440,"overflow":false,"broken":[]},{"id":"support","width":1440,"overflow":false,"broken":[]},{"id":"contact","width":1440,"overflow":false,"broken":[]},{"id":"enquiry","width":1440,"overflow":false,"broken":[]},{"id":"home","width":1440,"overflow":false,"broken":[]},{"id":"services","width":390,"overflow":false,"broken":[]},{"id":"support","width":390,"overflow":false,"broken":[]},{"id":"contact","width":390,"overflow":false,"broken":[]},{"id":"enquiry","width":390,"overflow":false,"broken":[]},{"id":"home","width":390,"overflow":false,"broken":[]}],"errors":[]}
+### Ran Playwright code
+```js
+await (async page=>{const out=[],errors=[];page.on('pageerror',e=>errors.push(e.message));for(const width of [1440,390]){await page.setViewportSize({width,height:900});for(const [id,path] of [['services','/services'],['support','/support'],['contact','/contact'],['enquiry','/enquiry'],['home','/']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'networkidle'});await page.locator('main h1').waitFor();await page.evaluate(async()=>{await document.fonts.ready;document.querySelectorAll('img').forEach(i=>i.loading='eager');await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/phase-e-${id}-${width}.jpg`,fullPage:true,type:'jpeg',quality:82});out.push({id,width,overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),broken:await page.locator('img').evaluateAll(imgs=>imgs.filter(i=>!i.complete||!i.naturalWidth).map(i=>i.currentSrc||i.src))})}}return{out,errors}}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:5173/
+- Page Title: Scantop IT Solutions — IT equipment and technical support, Harare
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L6-L20

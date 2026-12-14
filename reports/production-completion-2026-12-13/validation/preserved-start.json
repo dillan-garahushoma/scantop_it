@@ -1,0 +1,10 @@
+{
+  "src/components/home/CategoryGrid.jsx": "7d307526cfff743a887937f553f42cc4bd0873dec4ecd9f0908429c81d7986f8",
+  "src/components/home/ServicesGrid.jsx": "a8b7b60d2493efb9626cbde81506a0fcabd6c3bc3c9dff8b1ab11c16cdc75cd7",
+  "src/styles/phase-two.css": "2d94d4b64e18c5038e88501b85c80cd9c0923234df3bf27d3947ae6ea900f188",
+  "src/components/home/workplace/ConnectedWorkplace.jsx": "f02ef64e5e2195353b43eb62c4c7369f5f95175a3050de9504276f5f626cb254",
+  "src/components/home/workplace/capabilities.js": "eb13f9db768083dfb46c11355b639a633b9e754c808e882bc1602764f9b56317",
+  "src/components/home/workplace/WorkplaceMap.jsx": "a1b91d1910bab67216be57e2fed419c45865411b609dc43cccf8a4a5f6f1d5b2",
+  "src/components/home/workplace/WorkplaceDetails.jsx": "38b0b0e784cc0a555a3b16369f32f7178d1087870f8e1c192132df4926748e24",
+  "src/components/home/workplace/workplace.css": "ad8f5c1883922fc07b651865f9ef501bfbda1a72b9a5637a8ac04ad5bfc8e35e"
+}

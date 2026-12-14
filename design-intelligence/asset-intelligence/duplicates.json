@@ -1,0 +1,11 @@
+{
+  "exact": [],
+  "nearCandidates": [
+    {
+      "a": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+      "b": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+      "distance": 0,
+      "status": "Visual review required; coarse 8x8 average hash can produce false positives"
+    }
+  ]
+}

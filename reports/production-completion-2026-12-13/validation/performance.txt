@@ -1,0 +1,21 @@
+### Result
+{"conditions":"Built Vite preview on loopback; Edge, cold HTTP cache, 4x CPU slowdown, 4Mbps download / 1Mbps upload, 150ms simulated latency; one run per page and width. Event durations are lab observations, not field INP.","rows":[{"id":"home","width":1440,"lcp":2772,"cls":0.001546226804966135,"events":[528,528,528,528,528,528,192,80,192,80],"resources":1162163,"domReady":857.8000000119209},{"id":"catalogue","width":1440,"lcp":1860,"cls":0.001546226804966135,"events":[184,184,184,184,184,184,160,72,160,72],"resources":456204,"domReady":1008.7999999821186},{"id":"support","width":1440,"lcp":1724,"cls":0.001546226804966135,"events":[176,176,176,176,176,176,152,56,152,56],"resources":380580,"domReady":852.0999999940395},{"id":"home","width":390,"lcp":2504,"cls":0,"events":[184,184,184,184,184,184,160,72,160,72],"resources":995753,"domReady":939.2000000178814},{"id":"catalogue","width":390,"lcp":1732,"cls":0,"events":[176,176,176,176,176,176,120,48,120,48],"resources":475592,"domReady":965.6999999880791},{"id":"support","width":390,"lcp":1688,"cls":0,"events":[160,160,160,160,160,160,120,48,120,48],"resources":380580,"domReady":953.3000000119209}]}
+### Ran Playwright code
+```js
+await (async page=>{
+ const rows=[];await page.addInitScript(()=>{window.reviewMetrics={lcp:0,cls:0,events:[]};new PerformanceObserver(list=>{for(const e of list.getEntries())window.reviewMetrics.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.reviewMetrics.cls+=e.value}).observe({type:'layout-shift',buffered:true});try{new PerformanceObserver(list=>{for(const e of list.getEntries())if(e.interactionId)window.reviewMetrics.events.push(e.duration)}).observe({type:'event',buffered:true,durationThreshold:16})}catch{}});
+ const cdp=await page.context().newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.setCacheDisabled',{cacheDisabled:true});await cdp.send('Emulation.setCPUThrottlingRate',{rate:4});await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:150,downloadThroughput:4*1024*1024/8,uploadThroughput:1024*1024/8});
+ try{for(const width of [1440,390]){await page.setViewportSize({width,height:width===390?844:900});for(const [id,path] of [['home','/'],['catalogue','/products'],['support','/support']]){await page.goto('http://127.0.0.1:5183'+path,{waitUntil:'networkidle'});await page.waitForTimeout(1800);await page.locator('.header-quote-list').click();await page.waitForTimeout(300);await page.keyboard.press('Escape');await page.waitForTimeout(200);const values=await page.evaluate(()=>({...window.reviewMetrics,resources:performance.getEntriesByType('resource').reduce((total,r)=>total+r.transferSize,0),domReady:performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd}));rows.push({id,width,...values});}}
+ }finally{await cdp.send('Emulation.setCPUThrottlingRate',{rate:1});await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});await cdp.send('Network.setCacheDisabled',{cacheDisabled:false});await cdp.detach()}
+ return {conditions:'Built Vite preview on loopback; Edge, cold HTTP cache, 4x CPU slowdown, 4Mbps download / 1Mbps upload, 150ms simulated latency; one run per page and width. Event durations are lab observations, not field INP.',rows};
+}
+)(page);
+```
+### Open tabs
+- 0: (current) [Technical support & fault reports — Scantop IT Solutions](http://127.0.0.1:5183/support)
+- 1: [Downloads](edge://downloads-hub/)
+### Page
+- Page URL: http://127.0.0.1:5183/support
+- Page Title: Technical support & fault reports — Scantop IT Solutions
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L188-L192

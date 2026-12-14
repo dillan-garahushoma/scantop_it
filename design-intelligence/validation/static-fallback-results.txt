@@ -1,0 +1,14 @@
+### Result
+[{"width":1440,"height":900,"overflow":false,"scripts":0,"capabilities":7,"imagesOK":true},{"width":768,"height":1024,"overflow":false,"scripts":0,"capabilities":7,"imagesOK":true},{"width":390,"height":844,"overflow":false,"scripts":0,"capabilities":7,"imagesOK":true},{"width":375,"height":812,"overflow":false,"scripts":0,"capabilities":7,"imagesOK":true},{"width":320,"height":812,"overflow":false,"scripts":0,"capabilities":7,"imagesOK":true}]
+### Ran Playwright code
+```js
+await (async page => {
+ const results=[];await page.emulateMedia({reducedMotion:'reduce'});for(const [width,height] of [[1440,900],[768,1024],[390,844],[375,812],[320,812]]){await page.setViewportSize({width,height});await page.goto('http://127.0.0.1:4178/workplace-static.html',{waitUntil:'networkidle'});await page.evaluate(()=>document.fonts.ready);await page.screenshot({path:'design-intelligence/validation/captures/static-workplace-'+width+'.jpg',fullPage:true,type:'jpeg',quality:80});results.push({width,height,...await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,scripts:document.scripts.length,capabilities:document.querySelectorAll('.review-list section').length,imagesOK:[...document.images].every(i=>i.naturalWidth>0)}))})}return results;
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:4178/workplace-static.html
+- Page Title: Scantop — Static workplace relationships
+### Events
+- New console entries: .playwright-cli\console-2026-12-12T21-25-06-340Z.log#L11

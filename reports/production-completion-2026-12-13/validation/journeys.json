@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "name": "Header search reaches exact model and shareable URL",
+      "pass": true
+    },
+    {
+      "name": "URL state survives back / forward and combined filters",
+      "pass": true
+    },
+    {
+      "name": "No-result search and reset recover all records",
+      "pass": true
+    },
+    {
+      "name": "Legacy quote requirement survives migration without guessing product",
+      "pass": true
+    },
+    {
+      "name": "Product detail lightbox traps focus and Escape restores trigger",
+      "pass": true
+    },
+    {
+      "name": "Exact product quantity persists through reload and quote drawer",
+      "pass": true
+    },
+    {
+      "name": "Enquiry has editable exact equipment and canonical unsent summary",
+      "pass": true
+    },
+    {
+      "name": "Support validates useful details, adds conditional guidance, retains fields",
+      "pass": true
+    },
+    {
+      "name": "Contact form uses accessible errors and explicit unsent review",
+      "pass": true
+    },
+    {
+      "name": "Service deep links expand the correct capability",
+      "pass": true
+    },
+    {
+      "name": "Mobile navigation opens, traps focus and closes on Escape",
+      "pass": true
+    },
+    {
+      "name": "Mobile filters retain focus and restore trigger",
+      "pass": true
+    },
+    {
+      "name": "Mobile category and service links navigate from real menu",
+      "pass": false,
+      "error": "category destination"
+    },
+    {
+      "name": "Invalid product and category routes produce honest not-found",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "passed": 13,
+  "total": 14
+}

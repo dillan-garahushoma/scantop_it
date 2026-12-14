@@ -1,0 +1,137 @@
+{
+  "out": [
+    {
+      "id": "sc-asus-va27ehf",
+      "h1": "VA27EHF Eye Care Monitor",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-samsung-27-fhd",
+      "h1": "27 inch Full HD Monitor",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-dell-p2417h",
+      "h1": "P2417H 24 inch Monitor",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-lenovo-st50-v2",
+      "h1": "ThinkSystem ST50 V2",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-lenovo-st250-v2",
+      "h1": "ThinkSystem ST250 V2",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-ubiquiti-u7-pro",
+      "h1": "UniFi U7-Pro Access Point",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-cudy-wr3000",
+      "h1": "WR3000 Wi-Fi 6 Router",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-cudy-r700",
+      "h1": "R700 Multi-WAN VPN Router",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-cudy-m1200-kit",
+      "h1": "AC1200 Mesh Wi-Fi Kit",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-seagate-barracuda-1tb",
+      "h1": "BarraCuda Laptop Drive",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-seagate-barracuda-2tb",
+      "h1": "BarraCuda Desktop Drive",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-seagate-exos-12tb",
+      "h1": "Exos Enterprise Drive",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-seagate-skyhawk-8tb",
+      "h1": "SkyHawk Surveillance Drive",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-microsoft-365",
+      "h1": "Microsoft 365 Subscriptions",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-eset-internet-security",
+      "h1": "Internet Security Subscriptions",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-absolute-protection",
+      "h1": "Device Protection Subscriptions",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-windows-server-2019",
+      "h1": "Windows Server 2019",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-apc-surge",
+      "h1": "Surge Protectors",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-apc-ups-range",
+      "h1": "UPS Systems",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-toshiba-external",
+      "h1": "External Hard Drives",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-ram-range",
+      "h1": "Laptop, Desktop & Server RAM",
+      "matches": true,
+      "titleCount": 1
+    },
+    {
+      "id": "sc-generic-toners",
+      "h1": "Compatible Toner Cartridges",
+      "matches": true,
+      "titleCount": 1
+    }
+  ],
+  "errors": []
+}

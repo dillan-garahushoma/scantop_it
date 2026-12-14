@@ -1,0 +1,5 @@
+async page=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));const out=[];page.setDefaultTimeout(6000);
+ for(const [width,height] of [[1440,900],[390,844]]){await page.setViewportSize({width,height});for(const [id,path] of [['catalogue','/products'],['monitor','/products/computers-laptops/asus-va27ehf'],['server','/products/servers-storage/lenovo-st50-v2'],['empty-category','/products/cctv-surveillance']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'networkidle'});await page.locator('main h1').waitFor();await page.evaluate(async()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager');await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/phase-c-${id}-${width}.jpg`,fullPage:true,type:'jpeg',quality:82});out.push({id,width,title:await page.title(),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)})}}
+ return{out,errors};
+}

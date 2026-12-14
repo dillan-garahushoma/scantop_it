@@ -1,0 +1,50 @@
+{
+  "focusBefore": {
+    "tag": "BUTTON",
+    "html": "<button class=\"icon-button\" data-close-dialog=\"\" aria-label=\"Close navigation\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"></path></svg></button>"
+  },
+  "focusAfter": {
+    "tag": "BODY",
+    "html": "<body style=\"overflow: hidden;\"><a class=\"skip\" href=\"#main\">Skip to content</a><div class=\"review-bar\"><a href=\"index.html\">Creative review</a><span>Local experiment \u00b7 enquiries are previews</span><a href=\"type.html\">Typography studies</a></div><header id=\"header\"><div class=\"site-header\"><a class=\"brand\" href=\"prototype.html?view=home-a\" aria-label=\"Scantop home\"><img src=\"assets/logo.png\" width"
+  },
+  "focusForward": {
+    "tag": "BUTTON",
+    "html": "<button class=\"icon-button\" data-close-dialog=\"\" aria-label=\"Close navigation\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M18 6 6 18\"></path></svg></button>"
+  },
+  "paths": [
+    {
+      "display": "none",
+      "offset": "1800px",
+      "animation": "signal-path",
+      "play": "running",
+      "animations": []
+    },
+    {
+      "display": "block",
+      "offset": "0px",
+      "animation": "signal-path",
+      "play": "running",
+      "animations": [
+        {
+          "state": "finished",
+          "current": 1800,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "linear",
+            "endDelay": 0,
+            "fill": "both",
+            "iterationStart": 0,
+            "iterations": 1,
+            "activeDuration": 1800,
+            "currentIteration": 0,
+            "endTime": 1800,
+            "localTime": 1800,
+            "progress": 1
+          }
+        }
+      ]
+    }
+  ]
+}

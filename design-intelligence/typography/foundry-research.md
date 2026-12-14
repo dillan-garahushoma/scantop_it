@@ -1,0 +1,10 @@
+# Bounded typography survey
+21 plausible families were surveyed across primary foundry pages, Fontshare and upstream Google Fonts metadata. See [candidate-registry.json](candidate-registry.json) for sources, retrieved axes/subsets/weight metadata and explicit missing facts. This is not exhaustive coverage.
+
+Söhne, Neue Montreal, ABC Diatype and Suisse Int’l are commercial candidates. Primary pages were reached for three; Neue Montreal returned HTTP 429 and was not retried. No commercial trial was acquired, no fallback is presented as a commercial specimen, and no current client webfont quote is verified. A foundry’s cart, domain/traffic conditions and the client’s ownership must be checked before any purchase; third-party price summaries were not treated as authoritative.
+
+Switzer, General Sans, Satoshi and Cabinet Grotesk were investigated through Fontshare. Their dynamic page responses did not yield a usable specimen/title in the HTML survey. Fontshare’s free-font EULA is a separate licence family; these were not assumed OFL and no files were acquired. They remain discovery candidates, not licensed render evidence.
+
+Thirteen open-source candidates have upstream metadata and OFL notice evidence. Variable axes are recorded from METADATA.pb; static “400” metadata does not mean a variable family has only one weight. The six rendered families use actual downloaded Latin WOFF2 files: Manrope, Schibsted Grotesk, Public Sans, Instrument Sans, Bricolage Grotesque and IBM Plex Sans. New Google CSS requests explicitly cover wght 400–700. Additional upstream width/optical axes are not necessarily included or activated in this subset. No italic specimen is claimed.
+
+Latin subset coverage includes the tested English labels, model identifiers, digits, currency/technical punctuation shown in the specimens. English rendering does not verify complete Shona or Ndebele glyph coverage. Direct WOFF2 binary axis parsing was unavailable because Python’s Brotli extension is missing; upstream metadata, Google CSS ranges and real browser FontFace loading are the evidence used. No dependency was installed to hide that limit.

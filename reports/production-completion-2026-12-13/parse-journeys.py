@@ -1,0 +1,4 @@
+from pathlib import Path
+import json
+p=Path('reports/production-completion-2026-12-13/validation/journeys.txt');data=json.loads(p.read_text(encoding='utf-8-sig').split('### Result\n')[1].split('\n###')[0]);print(json.dumps({'failed':[x for x in data['checks'] if not x['pass']],'errors':data['errors'],'passed':data['passed'],'total':data['total']},indent=2));Path('reports/production-completion-2026-12-13/validation/journeys.json').write_text(json.dumps(data,indent=2),encoding='utf-8')
+p=Path('reports/production-completion-2026-12-13/journeys.js');s=p.read_text(encoding='utf-8-sig').replace("await page.reload();const state=await page.evaluate", "await page.reload();await page.waitForFunction(()=>!!localStorage.getItem('scantop-quote-v2'));const state=await page.evaluate").replace("dialog.getByLabel('Quantity of VA27EHF Eye Care Monitor')","dialog.getByLabel('Quantity of VA27EHF Eye Care Monitor',{exact:true})");p.write_text(s,encoding='utf-8')

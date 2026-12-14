@@ -1,0 +1,95 @@
+### Open tabs
+- 0: (current) [Scantop production review](http://127.0.0.1:5173/reports/production-completion-2026-12-13/review.html)
+- 1: [Downloads](edge://downloads-hub/)
+### Page
+- Page URL: http://127.0.0.1:5173/reports/production-completion-2026-12-13/review.html
+- Page Title: Scantop production review
+- Console: 1 errors, 0 warnings
+### Snapshot
+```yaml
+- main [ref=f196e2]:
+  - heading "Scantop production review." [level=1] [ref=f196e3]
+  - paragraph [ref=f196e4]: Campaign A in the production application. Compare the rendered pages, inspect the working journeys and review the evidence from 13 December 2026.
+  - navigation "Review resources" [ref=f196e5]:
+    - link "Open live application" [ref=f196e6] [cursor=pointer]:
+      - /url: /
+    - link "Read the complete review" [ref=f196e7] [cursor=pointer]:
+      - /url: REVIEW.md
+    - link "Independent verdict" [ref=f196e8] [cursor=pointer]:
+      - /url: validation/independent-verdict.md
+    - link "Catalogue inventory" [ref=f196e9] [cursor=pointer]:
+      - /url: catalogue-inventory.json
+  - paragraph [ref=f196e11]:
+    - strong [ref=f196e12]: Local review only.
+    - text: Connected workplace and enquiry delivery remain deferred by the client. Existing workplace files are unchanged. Forms prepare explicitly unsent summaries. Public deployment is not approved.
+  - region "Capture comparison" [ref=f196e13]:
+    - generic [ref=f196e14]:
+      - generic [ref=f196e15]:
+        - text: Page
+        - combobox "Page" [ref=f196e16]:
+          - option "Homepage" [selected]
+          - option "Catalogue"
+          - option "Servers & storage"
+          - option "Product detail"
+          - option "Services"
+          - option "Support"
+          - option "Contact"
+          - option "Enquiry"
+          - option "Privacy"
+      - generic [ref=f196e17]:
+        - text: Capture width
+        - combobox "Capture width" [ref=f196e18]:
+          - option "1440"
+          - option "1366"
+          - option "1024"
+          - option "850"
+          - option "768"
+          - option "600"
+          - option "390" [selected]
+          - option "360"
+      - generic [ref=f196e19]:
+        - checkbox "Compare previous implementation" [checked] [ref=f196e20]
+        - text: Compare previous implementation
+      - generic [ref=f196e21]:
+        - checkbox "Show full pages" [ref=f196e22]
+        - text: Show full pages
+      - link "Open this live page" [ref=f196e23] [cursor=pointer]:
+        - /url: /
+    - status [ref=f196e24]: Homepage, 390 CSS pixels. First viewport. Previous implementation shown where available.
+    - generic [ref=f196e25]:
+      - figure "Before Â· Homepage Â· 390px" [ref=f196e26]:
+        - link [ref=f196e29] [cursor=pointer]:
+          - /url: captures/before-home-390.jpg
+          - img "Homepage, previous production implementation at 390 CSS pixels" [ref=f196e30]
+      - figure "After Â· Homepage Â· 390px" [ref=f196e31]:
+        - link [ref=f196e34] [cursor=pointer]:
+          - /url: captures/viewport-home-390.png
+          - img "Homepage, implemented production page at 390 CSS pixels" [ref=f196e35]
+  - region "Verification evidence" [ref=f196e36]:
+    - generic [ref=f196e37]:
+      - heading "Implemented and exercised." [level=2] [ref=f196e38]
+      - list [ref=f196e39]:
+        - listitem [ref=f196e40]: 22 historical records; 18 usable product photographs.
+        - listitem [ref=f196e41]: 17 unit checks and 14 complete browser journeys pass.
+        - listitem [ref=f196e42]: 22 direct product detail URLs checked.
+        - listitem [ref=f196e43]: 72 route/width combinations without overflow or broken images.
+        - listitem [ref=f196e44]: All 70 legacy originals and protected source files preserved.
+    - generic [ref=f196e45]:
+      - heading "Review and release boundaries." [level=2] [ref=f196e46]
+      - paragraph [ref=f196e47]: The independent reviewer scored all three finish corrections resolved. This verdict covers those corrections. Delivery, workplace revamp, image rights, unresolved catalogue facts and hosting/domain approval remain separate release decisions.
+      - paragraph [ref=f196e48]: "Final local LCP samples: homepage 2.28s desktop / 1.81s mobile. Two observed interaction durations exceed 200ms under 4Ã— CPU slowdown. See the complete report for conditions and limitations."
+  - region "Honest enquiry review states." [ref=f196e49]:
+    - heading "Honest enquiry review states." [level=2] [ref=f196e50]
+    - generic [ref=f196e51]:
+      - figure "Editable quotation context and an explicitly unsent summary." [ref=f196e52]:
+        - link [ref=f196e53] [cursor=pointer]:
+          - /url: captures/enquiry-review-1440.jpg
+          - img "Rendered quotation review showing selected equipment, quantities and an unsent status" [ref=f196e54]
+      - figure "Useful fault details retained for review, copy or save." [ref=f196e56]:
+        - link [ref=f196e57] [cursor=pointer]:
+          - /url: captures/support-review-1440.jpg
+          - img "Rendered fault report review with symptoms, contact method and an unsent status" [ref=f196e58]
+  - generic [ref=f196e60]: Click a capture to inspect its original file. First-viewport mode crops the top of a full-page capture where a dedicated viewport file is unavailable. Fixed quote controls may appear at their viewport-bottom position within full-page captures. No screenshot is a delivery receipt or publication approval.
+```
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-31-30-986Z.log#L257-L258

@@ -1,0 +1,4 @@
+from pathlib import Path
+import json,hashlib
+r=Path('.');report=r/'reports/production-completion-2026-12-13';before=json.loads((report/'validation/preserved-start.json').read_text(encoding='utf-8-sig'));preserved={p:hashlib.sha256((r/p).read_bytes()).hexdigest()==sha for p,sha in before.items()};legacy=json.loads((r/'design-intelligence/asset-intelligence/legacy-asset-manifest.json').read_text(encoding='utf-8-sig'));changed=[x['path'] for x in legacy if hashlib.sha256((r.resolve().parent/'old-site-assets'/x['path']).read_bytes()).hexdigest()!=x['sha256']];data={'preservedComponents':preserved,'legacyOriginalCount':len(legacy),'legacyChanged':changed};(report/'validation/preservation.json').write_text(json.dumps(data,indent=2),encoding='utf-8');print(json.dumps(data,indent=2))
+p=r/'package.json';data=json.loads(p.read_text(encoding='utf-8-sig'));data['scripts']['test']='node --test tests/*.test.js';p.write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8')

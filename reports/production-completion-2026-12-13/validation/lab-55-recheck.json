@@ -1,0 +1,228 @@
+{
+  "results": [
+    {
+      "name": "Desktop mega menu opens",
+      "passed": true
+    },
+    {
+      "name": "Escape closes mega menu and restores focus",
+      "passed": true
+    },
+    {
+      "name": "Outside click dismisses mega menu",
+      "passed": true
+    },
+    {
+      "name": "Header search reaches exact-model catalogue result",
+      "passed": true
+    },
+    {
+      "name": "Search empty state offers reset and sourcing",
+      "passed": true
+    },
+    {
+      "name": "Reset restores 22 historical entries",
+      "passed": true
+    },
+    {
+      "name": "Category filter returns two servers",
+      "passed": true
+    },
+    {
+      "name": "Category-specific memory filter narrows result",
+      "passed": true
+    },
+    {
+      "name": "Compact table view renders same filtered record",
+      "passed": true
+    },
+    {
+      "name": "Detail add gives immediate feedback",
+      "passed": true
+    },
+    {
+      "name": "Quote stores exact product ID and quantity",
+      "passed": true
+    },
+    {
+      "name": "Escape closes quote drawer",
+      "passed": true
+    },
+    {
+      "name": "Quote quantities and notes persist on reload",
+      "passed": true
+    },
+    {
+      "name": "Enquiry carries product ID, quantity and notes",
+      "passed": true
+    },
+    {
+      "name": "Gallery closer crop is explicitly same source",
+      "passed": true
+    },
+    {
+      "name": "Image modal opens",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection workstations",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection connectivity",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection storage",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection power",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection printing",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection security",
+      "passed": true
+    },
+    {
+      "name": "Workplace selection support",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: IT support & consulting",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Managed IT support",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Networking & infrastructure",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: CCTV & surveillance",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Backup & data recovery",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Computer repairs & upgrades",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Cybersecurity",
+      "passed": true
+    },
+    {
+      "name": "Service capability accessible: Software & licensing",
+      "passed": true
+    },
+    {
+      "name": "Mobile filter drawer opens",
+      "passed": true
+    },
+    {
+      "name": "Mobile category filter updates result count",
+      "passed": true
+    },
+    {
+      "name": "Mobile filter Escape and focus restoration",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu opens",
+      "passed": true
+    },
+    {
+      "name": "Native modal contains keyboard focus",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu Escape restores trigger focus",
+      "passed": true
+    },
+    {
+      "name": "Quote removal yields empty state",
+      "passed": true
+    },
+    {
+      "name": "Support invalid first step exposes inline errors",
+      "passed": true
+    },
+    {
+      "name": "Support progresses to contact details",
+      "passed": true
+    },
+    {
+      "name": "Back preserves fault description",
+      "passed": true
+    },
+    {
+      "name": "Invalid support email rejected",
+      "passed": true
+    },
+    {
+      "name": "Support success is explicit unsent preview",
+      "passed": true
+    },
+    {
+      "name": "Support sends no POST requests",
+      "passed": true
+    },
+    {
+      "name": "Enquiry validation exposes named/contact/message errors",
+      "passed": true
+    },
+    {
+      "name": "Phone-only enquiry can reach preview",
+      "passed": true
+    },
+    {
+      "name": "Enquiry sends no POST requests",
+      "passed": true
+    },
+    {
+      "name": "Contact form has accessible validation summary",
+      "passed": true
+    },
+    {
+      "name": "Contact success is explicit preview",
+      "passed": true
+    },
+    {
+      "name": "Contact sends no POST requests",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion keeps signal path static",
+      "passed": true
+    },
+    {
+      "name": "Authored process animation settles",
+      "passed": true
+    },
+    {
+      "name": "All six specimen families are actually loaded",
+      "passed": true
+    },
+    {
+      "name": "Typeface filter shows chosen specimen",
+      "passed": true
+    },
+    {
+      "name": "Display/body comparison changes body family",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": 55,
+  "total": 55,
+  "notes": "Local preview only. No real enquiry, email or WhatsApp message submitted. Keyboard and click paths tested; mobile clicks are touch-equivalent, not a real handset or AT audit."
+}

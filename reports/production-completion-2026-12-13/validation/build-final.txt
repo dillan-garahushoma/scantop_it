@@ -1,0 +1,40 @@
+
+> scantop-it-solutions@0.1.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1854 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/robots.txt                                                0.03 kB │ gzip:   0.05 kB
+dist/index.html                                                0.77 kB │ gzip:   0.39 kB
+dist/assets/_site-CTr2ZPV8.css                                 6.63 kB │ gzip:   1.83 kB
+dist/assets/index-BwOFz1qn.css                               119.25 kB │ gzip:  22.02 kB
+dist/assets/products._categorySlug-B4vcliiU.js                 0.07 kB │ gzip:   0.09 kB
+dist/assets/chevron-down-XhLOsTOW.js                           0.31 kB │ gzip:   0.25 kB
+dist/assets/EnquiryForm-h_-oktFT.js                            0.33 kB │ gzip:   0.23 kB
+dist/assets/search-DsPpITSh.js                                 0.35 kB │ gzip:   0.28 kB
+dist/assets/products.index-DpuwJf_I.js                         0.35 kB │ gzip:   0.25 kB
+dist/assets/products._categorySlug.index-DuBtwx3-.js           0.40 kB │ gzip:   0.28 kB
+dist/assets/DirectContacts-DGTx4fQA.js                         1.15 kB │ gzip:   0.54 kB
+dist/assets/plus-DPdx0siM.js                                   1.16 kB │ gzip:   0.38 kB
+dist/assets/phone-DetHQrf3.js                                  1.19 kB │ gzip:   0.52 kB
+dist/assets/quote-model-3PyFmdmt.js                            1.46 kB │ gzip:   0.69 kB
+dist/assets/createLucideIcon-BCh5AQmw.js                       1.58 kB │ gzip:   0.66 kB
+dist/assets/ProductCard-D37Q8tDc.js                            1.58 kB │ gzip:   0.76 kB
+dist/assets/QuoteContext-C-TT9rpP.js                           1.61 kB │ gzip:   0.80 kB
+dist/assets/privacy-DVSoAU-Y.js                                2.33 kB │ gzip:   1.02 kB
+dist/assets/contact-CA9o--es.js                                2.38 kB │ gzip:   0.97 kB
+dist/assets/support-DfUxgvNp.js                                2.68 kB │ gzip:   1.19 kB
+dist/assets/ContactBand-4Wfq7mve.js                            2.86 kB │ gzip:   1.16 kB
+dist/assets/enquiry-CAO9ajNh.js                                3.13 kB │ gzip:   1.31 kB
+dist/assets/services-G95ULAvS.js                               3.76 kB │ gzip:   1.58 kB
+dist/assets/products._categorySlug._productSlug-KYEJdWg3.js    4.01 kB │ gzip:   1.53 kB
+dist/assets/Catalogue-B_KMELBV.js                              8.22 kB │ gzip:   2.85 kB
+dist/assets/RequestForm-BCm-1ed4.js                            8.62 kB │ gzip:   3.57 kB
+dist/assets/_site-CqdapLqX.js                                 18.91 kB │ gzip:   5.96 kB
+dist/assets/_site-BiH5dYvE.js                                 21.43 kB │ gzip:   6.01 kB
+dist/assets/x-CdXNDhlO.js                                     40.82 kB │ gzip:  13.90 kB
+dist/assets/index-kWnpfVLl.js                                419.39 kB │ gzip: 130.24 kB
+✓ built in 22.64s

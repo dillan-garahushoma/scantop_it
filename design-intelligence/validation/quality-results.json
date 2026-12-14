@@ -1,0 +1,178 @@
+{
+  "checks": [
+    {
+      "path": "prototype.html?view=home-a",
+      "h1": "Technology.Put to work.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=home-b",
+      "h1": "The right IT.Working together.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=catalogue",
+      "h1": "Find the right equipment.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=detail&id=sc-asus-va27ehf",
+      "h1": "VA27EHF Eye Care Monitor",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=detail&id=sc-lenovo-st50-v2",
+      "h1": "ThinkSystem ST50 V2",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=workplace",
+      "h1": "Everything worksbetter together.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=exploded",
+      "h1": "Everything worksbetter together.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": [
+        "assets/71G4oiAPpxL.webp",
+        "assets/printing-scanning.png",
+        "assets/Lenovo-ThinkSystem-ST50-v2.webp",
+        "assets/CD-WR3000_b-600x600-1.webp",
+        "assets/apc.webp",
+        "assets/cctv-surveillance.png"
+      ]
+    },
+    {
+      "path": "prototype.html?view=process",
+      "h1": "From first messageto approval.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=services",
+      "h1": "Technical expertise.Applied to your IT.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=support",
+      "h1": "Somethingnot working?",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=contact",
+      "h1": "A conversationstarts here.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "prototype.html?view=enquiry",
+      "h1": "Turn your requirements into a quotation.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "type.html",
+      "h1": "Find Scantop\u2019s voice.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Manrope",
+        "Schibsted",
+        "Instrument",
+        "Public",
+        "Bricolage",
+        "Plex"
+      ],
+      "svgImages": []
+    },
+    {
+      "path": "index.html",
+      "h1": "Technology.Considered differently.",
+      "imagesOK": true,
+      "loadedFonts": [
+        "Schibsted",
+        "Public"
+      ],
+      "svgImages": []
+    }
+  ],
+  "consoleErrors": [],
+  "runtimeErrors": [],
+  "httpFailures": [],
+  "attachment": {
+    "rejectsOver10MB": true,
+    "rejectsUnsupportedType": true,
+    "acceptsAllowedSmallFile": true
+  },
+  "quoteKeyboardBoundary": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "conditions": "Edge158, localhost, no network/CPU throttling. Files exist only in memory; no uploads or submissions."
+}

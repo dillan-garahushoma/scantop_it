@@ -1,0 +1,5 @@
+async page => {
+ const out=[];await page.emulateMedia({reducedMotion:'reduce'});
+ for(const [width,height] of [[1440,900],[390,844]]){await page.setViewportSize({width,height});for(const [id,path] of [['home','/'],['products','/products'],['category','/products/servers-storage'],['services','/services'],['support','/support'],['contact','/contact'],['enquiry','/enquiry']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'domcontentloaded'});await page.locator('main h1').waitFor({timeout:10000});await page.evaluate(async()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager');await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/before-${id}-${width}.jpg`,fullPage:true,type:'jpeg',quality:80});if(id==='home'){for(const section of ['.hardware-discovery','.expertise-section'])await page.locator(section).screenshot({path:`reports/production-completion-2026-12-13/captures/before-${section.slice(1)}-${width}.jpg`,type:'jpeg',quality:84});}out.push({id,width,path});}}
+ return out;
+}

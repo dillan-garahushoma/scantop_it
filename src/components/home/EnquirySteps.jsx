@@ -1,27 +1,14 @@
-import { PROCESS } from "@/lib/site-data";
-
+import { useState } from 'react';
+const STEPS = [['Enquiry', 'Share a product, procurement list or technical problem.'], ['Requirements review', 'Discuss specifications, context and any missing details.'], ['Quotation', 'Confirm equipment, availability, price and scope in writing.'], ['Approval', 'Agree the quotation and next steps before work proceeds.']];
+// Original approved laboratory geometry, retained as scalable vector artwork.
+function ProcessObject({
+  type,
+  x = 0,
+  y = 0
+}) {
+  return <g transform={`translate(${x} ${y})`}><rect width="180" height="130" rx="9" fill="#fffdfa" stroke="#8b949b" strokeWidth="2" /><path d="M180 0l18 13v130l-18-13z" fill="#c3ccd1" stroke="#8b949b" strokeWidth="1.5" /><path d="M0 130h180l18 13H18z" fill="#dce1e4" stroke="#8b949b" strokeWidth="1.5" />{type === 0 ? <><path d="m25 37 65 45 65-45M25 95l40-30M155 95l-40-30" fill="none" stroke="#23272c" strokeWidth="2.5" /><rect x="25" y="30" width="130" height="72" rx="3" fill="none" stroke="#23272c" strokeWidth="2.5" /></> : type === 3 ? <><circle cx="88" cy="65" r="33" fill="#c4241d" /><path d="m70 65 12 13 24-26" stroke="white" fill="none" strokeWidth="4" /></> : <><path d="M48 34h85M48 60h85M48 86h60" stroke="#23272c" strokeWidth="3" />{type === 1 ? <path d="m20 32 7 7 12-15m-19 34 7 7 12-15m-19 34 7 7 12-15" fill="none" stroke="#c4241d" strokeWidth="2.5" /> : <path d="M30 17v94" stroke="#c4241d" strokeWidth="3" />}</>}</g>;
+}
 export default function EnquirySteps() {
-  return (
-    <section aria-labelledby="process-title" className="border-b border-line bg-soft">
-      <div className="shell py-14 lg:py-20">
-        <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div>
-            <p className="eyebrow">How enquiries work</p>
-            <h2 id="process-title" className="h-section mt-3 max-w-[18ch]">
-              From first message to approval.
-            </h2>
-          </div>
-          <ol className="grid gap-5 sm:grid-cols-2">
-            {PROCESS.map((step, i) => (
-              <li key={step.title} className="rounded-xl border border-line bg-surface p-5">
-                <span className="text-[13px] font-semibold text-ink-soft">Step {i + 1}</span>
-                <h3 className="mt-2 font-heading text-[16.5px] font-semibold leading-snug text-ink">{step.title}</h3>
-                <p className="mt-1.5 text-[13.5px] leading-relaxed text-ink-soft">{step.body}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </div>
-    </section>
-  );
+  const [replay, setReplay] = useState(0);
+  return <section className="approved-process" aria-labelledby="process-title"><div className="approved-process-heading"><h2 id="process-title">From first message<br />to approval.</h2><p>A clear conversation connects what you need with the equipment and scope you agree.</p></div><div className="approved-process-art" key={replay}><svg className="approved-process-desktop" viewBox="0 0 1240 240" aria-hidden="true"><path className={replay ? 'approved-process-path replaying' : 'approved-process-path'} d="M55 180H180q60 0 60-55V85q0-35 50-35h110q45 0 45 45v80q0 30 45 30h150q45 0 45-45v-75q0-35 45-35h130q45 0 45 35v80q0 30 45 30h140" fill="none" stroke="#c4241d" strokeWidth="5" strokeLinecap="round" />{STEPS.map((_, n) => <ProcessObject key={n} type={n} x={50 + n * 310} y={50} />)}</svg><ol className="approved-process-copy">{STEPS.map(([title, body], n) => <li key={title}><svg viewBox="0 0 210 165" aria-hidden="true"><ProcessObject type={n} x={5} y={5} /></svg><div><h3>{title}</h3><p>{body}</p></div></li>)}</ol></div><button type="button" className="plain-action approved-replay" onClick={() => setReplay(n => n + 1)}>Replay the connection</button><span className="sr-only" role="status">{replay ? 'Connection replayed. Enquiry, requirements review, quotation, then approval.' : ''}</span></section>;
 }

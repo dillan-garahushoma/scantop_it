@@ -1,0 +1,434 @@
+[
+  {
+    "file": "public/assets/products/asus-va27ehf-320.webp",
+    "source": "products/71G4oiAPpxL.jpg",
+    "sha256": "9b5992390a9360d665caafd18f8c63322d459ceb13adabd43fec3165b396fecd",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/asus-va27ehf-640.webp",
+    "source": "products/71G4oiAPpxL.jpg",
+    "sha256": "0072d087755ced3a3af5265a1c5959b46d42400e44697b5ae495c1afaa1a39a5",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/asus-va27ehf-1000.webp",
+    "source": "products/71G4oiAPpxL.jpg",
+    "sha256": "6ce3cf31ed61473dc8015e416b983d0e5b001f4ce6b0ccf6940cf9126dfc63ee",
+    "width": 1000,
+    "height": 1000,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/samsung-27-fhd-320.webp",
+    "source": "products/LD0006028466_0006028636.jpg",
+    "sha256": "2e014bee5b45094f857dde75bb87063871aba976872f2280d12554c620a45b6f",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/samsung-27-fhd-640.webp",
+    "source": "products/LD0006028466_0006028636.jpg",
+    "sha256": "5965623fd5d37846f8ac3d5f69aaf6fbb98fde7fdc0d0814f9ff9e22886b3b12",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/samsung-27-fhd-1000.webp",
+    "source": "products/LD0006028466_0006028636.jpg",
+    "sha256": "179f5b5b9a760579d60977e460c0fe5e0cf0126c7084328a53fbddf9a7f1b6be",
+    "width": 1000,
+    "height": 1000,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st50-v2-320.webp",
+    "source": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "sha256": "f272cc75f8cc2613f96391d783173461329e3d33f2126d57759401b0711d8dc2",
+    "width": 300,
+    "height": 300,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st50-v2-640.webp",
+    "source": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "sha256": "f272cc75f8cc2613f96391d783173461329e3d33f2126d57759401b0711d8dc2",
+    "width": 300,
+    "height": 300,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st50-v2-1000.webp",
+    "source": "products/Lenovo-ThinkSystem-ST50-v2.jpg",
+    "sha256": "f272cc75f8cc2613f96391d783173461329e3d33f2126d57759401b0711d8dc2",
+    "width": 300,
+    "height": 300,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st250-v2-320.webp",
+    "source": "products/LN16617380.jpg",
+    "sha256": "2c71c5d8344c59221ce76bad7129aecf2e1faad731aca9b4a1bcd9c9a7fe254b",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st250-v2-640.webp",
+    "source": "products/LN16617380.jpg",
+    "sha256": "2c71c5d8344c59221ce76bad7129aecf2e1faad731aca9b4a1bcd9c9a7fe254b",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/lenovo-st250-v2-1000.webp",
+    "source": "products/LN16617380.jpg",
+    "sha256": "2c71c5d8344c59221ce76bad7129aecf2e1faad731aca9b4a1bcd9c9a7fe254b",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-wr3000-320.webp",
+    "source": "products/CD-WR3000_b-600x600-1.png",
+    "sha256": "84320125b04efc4ee181ca996e51b6266330271c653abc6f82b9d2abcd4a3f33",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-wr3000-640.webp",
+    "source": "products/CD-WR3000_b-600x600-1.png",
+    "sha256": "4b2b098b9b3701ddede9e2aed7f887311c3a99fe0bdf89df5c1865a744c425b7",
+    "width": 600,
+    "height": 600,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-wr3000-1000.webp",
+    "source": "products/CD-WR3000_b-600x600-1.png",
+    "sha256": "4b2b098b9b3701ddede9e2aed7f887311c3a99fe0bdf89df5c1865a744c425b7",
+    "width": 600,
+    "height": 600,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-r700-320.webp",
+    "source": "products/CDY.jpg",
+    "sha256": "aff95e026a873fd2b6b3b610497e839ea5c625a8d652211d4d1da4db04dcebd8",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-r700-640.webp",
+    "source": "products/CDY.jpg",
+    "sha256": "2108a5e11594b4adef2857e3ff5d071ebd9ff51771fd5902f3754be7e82e8d49",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-r700-1000.webp",
+    "source": "products/CDY.jpg",
+    "sha256": "16191670f9aedb180293fd12f62f06b7abb7d2981a2dbafb1b3216da41a4f027",
+    "width": 1000,
+    "height": 1000,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-m1200-kit-320.webp",
+    "source": "products/M1200-3PACK_wr_01a.jpg",
+    "sha256": "07214e77ff046db07cf570b7ad614f628e920c8f411a30e28c3ec3e4bb783c9a",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-m1200-kit-640.webp",
+    "source": "products/M1200-3PACK_wr_01a.jpg",
+    "sha256": "33dce99bff1ed000f8b7212b4a884dc2c37d3650923db5ee3dc2391f798435a3",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/cudy-m1200-kit-1000.webp",
+    "source": "products/M1200-3PACK_wr_01a.jpg",
+    "sha256": "c43b24a025f7477a30e440ce183979d533eb794caa6bee95af34de1e28e5c1ae",
+    "width": 800,
+    "height": 800,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-1tb-320.webp",
+    "source": "products/laptop-1tb.jpg",
+    "sha256": "c7f404b14fb48d658c3cbd2c7a30676c84a0d4ebc174ce06547eba510872ee2c",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-1tb-640.webp",
+    "source": "products/laptop-1tb.jpg",
+    "sha256": "0f4c2f1815143eb240628b75008010db9358dd1f9adfd03da5d0ba1c0e3fdea0",
+    "width": 355,
+    "height": 355,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-1tb-1000.webp",
+    "source": "products/laptop-1tb.jpg",
+    "sha256": "0f4c2f1815143eb240628b75008010db9358dd1f9adfd03da5d0ba1c0e3fdea0",
+    "width": 355,
+    "height": 355,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-2tb-320.webp",
+    "source": "products/Desktop-2TB.jpg",
+    "sha256": "cca6e4c23bf919ed805ac7f86e11d5d2e1410ada4173bc0dc4d129e3d7448e1a",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-2tb-640.webp",
+    "source": "products/Desktop-2TB.jpg",
+    "sha256": "48ceadc6904dff7c2ee7199b1dde2475da6a1b1ac69b240a660e4053583c7c2d",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-barracuda-2tb-1000.webp",
+    "source": "products/Desktop-2TB.jpg",
+    "sha256": "7195f0ada0e397b529c5bf51b43754106b29510356942abc28ad698cacbd4a72",
+    "width": 1000,
+    "height": 1000,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-exos-12tb-320.webp",
+    "source": "products/EXS.jpg",
+    "sha256": "c85cc8ba61bc8c414e9a63143f324bc4ee8f552f5acd146672081ddcbfac251f",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-exos-12tb-640.webp",
+    "source": "products/EXS.jpg",
+    "sha256": "c85cc8ba61bc8c414e9a63143f324bc4ee8f552f5acd146672081ddcbfac251f",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/seagate-exos-12tb-1000.webp",
+    "source": "products/EXS.jpg",
+    "sha256": "c85cc8ba61bc8c414e9a63143f324bc4ee8f552f5acd146672081ddcbfac251f",
+    "width": 250,
+    "height": 250,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/microsoft-365-320.webp",
+    "source": "products/365.jpg",
+    "sha256": "3d649935905ec2c8dfe77c80eef2f02971a181f0b9e757e3ae73d43ec30ecad9",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/microsoft-365-640.webp",
+    "source": "products/365.jpg",
+    "sha256": "d5c59adce9acc94bc4fefc97f42e37f456c06aa7efb1109d231e089fa8808a40",
+    "width": 572,
+    "height": 572,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/microsoft-365-1000.webp",
+    "source": "products/365.jpg",
+    "sha256": "d5c59adce9acc94bc4fefc97f42e37f456c06aa7efb1109d231e089fa8808a40",
+    "width": 572,
+    "height": 572,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/eset-internet-security-320.webp",
+    "source": "products/eset.jpg",
+    "sha256": "60d1c50bbfdb3c76f3ada6700611e4d9918736424dc997df4a0ecf390e963ec0",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/eset-internet-security-640.webp",
+    "source": "products/eset.jpg",
+    "sha256": "80763bec44daa7f42fb7de8bb33e23294fda613693c3fca57ac53fc2891ee198",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/eset-internet-security-1000.webp",
+    "source": "products/eset.jpg",
+    "sha256": "cc933739c34091573233feb2673b2fe369b2a77236ddb9985996f552c269c017",
+    "width": 1000,
+    "height": 1000,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/absolute-protection-320.webp",
+    "source": "products/absolute-hm.jpg",
+    "sha256": "9395070234890a23c8b34760b4f320dfc65ba47748bf1acde14a81c9b093d5bf",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/absolute-protection-640.webp",
+    "source": "products/absolute-hm.jpg",
+    "sha256": "223a99678ae6cedb8a216fa2692293c12ac7cf25224690af11eaa9d1430e887c",
+    "width": 550,
+    "height": 550,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/absolute-protection-1000.webp",
+    "source": "products/absolute-hm.jpg",
+    "sha256": "223a99678ae6cedb8a216fa2692293c12ac7cf25224690af11eaa9d1430e887c",
+    "width": 550,
+    "height": 550,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/windows-server-2019-320.webp",
+    "source": "products/win-server.jpg",
+    "sha256": "fe311dbfa06d462bbfa0b4bd4f4082650ce5094adb6f0c6c485387b5d0ad988e",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/windows-server-2019-640.webp",
+    "source": "products/win-server.jpg",
+    "sha256": "051ef8777acff3855ad4bb15f468f37537043a58be5de8a3fb9a4b0d64f3d98d",
+    "width": 600,
+    "height": 600,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/windows-server-2019-1000.webp",
+    "source": "products/win-server.jpg",
+    "sha256": "051ef8777acff3855ad4bb15f468f37537043a58be5de8a3fb9a4b0d64f3d98d",
+    "width": 600,
+    "height": 600,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/apc-surge-320.webp",
+    "source": "products/apc.jpg",
+    "sha256": "eca56a213b19330b257949b22c1179f44e5bc5f1185ecd9b7edf502d9a1bd321",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/apc-surge-640.webp",
+    "source": "products/apc.jpg",
+    "sha256": "75830261ea37a9edf1e9e18742c448dc9d00d6ff08d572a47ed5f3757d5f859f",
+    "width": 500,
+    "height": 500,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/apc-surge-1000.webp",
+    "source": "products/apc.jpg",
+    "sha256": "75830261ea37a9edf1e9e18742c448dc9d00d6ff08d572a47ed5f3757d5f859f",
+    "width": 500,
+    "height": 500,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/toshiba-external-320.webp",
+    "source": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "sha256": "c690278c4522918f34a9f56def299aded948f5b784618f0f1450f41e9cc1323f",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/toshiba-external-640.webp",
+    "source": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "sha256": "7be517b532fef5d011317ec242e4bca1d392195b41a140cf8828d771ddf0b54a",
+    "width": 458,
+    "height": 458,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/toshiba-external-1000.webp",
+    "source": "products/external-hdd-toshiba-canvio-500gb-usb-30.jpg",
+    "sha256": "7be517b532fef5d011317ec242e4bca1d392195b41a140cf8828d771ddf0b54a",
+    "width": 458,
+    "height": 458,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/ram-range-320.webp",
+    "source": "products/a-data_DRAM_DDR3_4GB.jpg",
+    "sha256": "0afa60887ee3a3dfc09f069210139b73a63334f88ad067dc3c94efafe7228d4b",
+    "width": 320,
+    "height": 296,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/ram-range-640.webp",
+    "source": "products/a-data_DRAM_DDR3_4GB.jpg",
+    "sha256": "2003a527a468459bff64738a865739bde66b7add28b140c3160672134249edb7",
+    "width": 640,
+    "height": 592,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/ram-range-1000.webp",
+    "source": "products/a-data_DRAM_DDR3_4GB.jpg",
+    "sha256": "bc4747bd953eaa5d2b7776a12c56b913d6e98db8a72d5e6e5d9164f9773121e4",
+    "width": 1000,
+    "height": 926,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/generic-toners-320.webp",
+    "source": "products/AFRI.jpg",
+    "sha256": "eb54a1d73f21cda5fae4f8f668c434573de9c8a12d14afc6abae256e2f275f64",
+    "width": 320,
+    "height": 320,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/generic-toners-640.webp",
+    "source": "products/AFRI.jpg",
+    "sha256": "f180a4b80a88de9f80c7b3ff1e5e4a661e6ce94b489dbfb3ace6c333208e1267",
+    "width": 640,
+    "height": 640,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  },
+  {
+    "file": "public/assets/products/generic-toners-1000.webp",
+    "source": "products/AFRI.jpg",
+    "sha256": "6503081519bd793586cee2ece16261eb642ba3143e1d7c581ff48c4c6d65c154",
+    "width": 730,
+    "height": 730,
+    "rights": "Client-supplied historical image; publication rights require owner approval"
+  }
+]

@@ -1,0 +1,16 @@
+### Result
+{"out":[{"id":"catalogue","width":1440,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"monitor","width":1440,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"server","width":1440,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"empty-category","width":1440,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"catalogue","width":390,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"monitor","width":390,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"server","width":390,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false},{"id":"empty-category","width":390,"title":"Scantop IT Solutions — IT equipment and technical support, Harare","overflow":false}],"errors":[]}
+### Ran Playwright code
+```js
+await (async page=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));const out=[];page.setDefaultTimeout(6000);
+ for(const [width,height] of [[1440,900],[390,844]]){await page.setViewportSize({width,height});for(const [id,path] of [['catalogue','/products'],['monitor','/products/computers-laptops/asus-va27ehf'],['server','/products/servers-storage/lenovo-st50-v2'],['empty-category','/products/cctv-surveillance']]){await page.goto('http://127.0.0.1:5173'+path,{waitUntil:'networkidle'});await page.locator('main h1').waitFor();await page.evaluate(async()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager');await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))});await page.screenshot({path:`reports/production-completion-2026-12-13/captures/phase-c-${id}-${width}.jpg`,fullPage:true,type:'jpeg',quality:82});out.push({id,width,title:await page.title(),overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)})}}
+ return{out,errors};
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:5173/products/cctv-surveillance
+- Page Title: Scantop IT Solutions — IT equipment and technical support, Harare
+### Events
+- New console entries: .playwright-cli\console-2026-12-13T17-15-28-127Z.log#L25-L70

@@ -1,0 +1,1457 @@
+{
+  "date": "2026-12-12",
+  "methodology": {
+    "repository": "https://github.com/dillan-garahushoma/fibrehoodmastered/tree/main/design-intelligence",
+    "inspected": [
+      "README.md",
+      "HANDOVER.md",
+      "research-log.md",
+      "source-registry.json",
+      "design-systems/composition.md",
+      "design-systems/interaction.md",
+      "component-library/README.md",
+      "motion-library/README.md",
+      "experiments/README.md"
+    ],
+    "transfer": "Evidence/status distinctions, per-reference limitations, source licensing, isolated source vs adapted-pattern status. No FibreHood identity or acquired code reused.",
+    "limitation": "Its exact-source renderer is documented as unrendered. Prior acquired components remain unapproved."
+  },
+  "references": [
+    {
+      "id": "apple",
+      "url": "https://www.apple.com/mac/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Category strip and product lineup on generous light fields; SF-style hierarchy.",
+      "typographyObserved": [
+        "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+        "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+      ],
+      "transferablePrinciple": "Compact category navigation keeps model discovery close to campaign imagery.",
+      "scantopApplication": "Use model/category shortcuts and direct catalogue access.",
+      "limitations": "Only lineup/category browsing inspected; no checkout or comparisons completed.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-apple-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-apple-390.jpg"
+      ]
+    },
+    {
+      "id": "bh",
+      "url": "https://www.bhphotovideo.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-bh-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-bh-390.jpg"
+      ]
+    },
+    {
+      "id": "dell",
+      "url": "https://www.dell.com/en-us/shop/servers-storage-and-networking/sf/poweredge",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "\"Times New Roman\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-dell-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-dell-390.jpg"
+      ]
+    },
+    {
+      "id": "bo",
+      "url": "https://www.bang-olufsen.com/en/us",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.bang-olufsen.com/en/us\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "apple-support",
+      "url": "https://support.apple.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://support.apple.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "govuk-contact",
+      "url": "https://www.gov.uk/contact",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Plain headings, named service destinations and restrained link hierarchy, with consistent mobile reading order.",
+      "typographyObserved": [
+        "\"GDS Transport\", arial, sans-serif"
+      ],
+      "transferablePrinciple": "Route a person by their need before asking for a long message.",
+      "scantopApplication": "Separate fault, product quotation and general contact paths.",
+      "limitations": "Cookie banner remained visible; no public-service form was submitted.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-govuk-contact-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-govuk-contact-390.jpg"
+      ]
+    },
+    {
+      "id": "stripe-contact",
+      "url": "https://stripe.com/contact/sales",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "A compact staged form maintains email/country context while most artwork moves outside the task on mobile.",
+      "typographyObserved": [
+        "sohne-var, \"SF Pro Display\", sans-serif"
+      ],
+      "transferablePrinciple": "Progressive disclosure should reduce the number of simultaneous questions.",
+      "scantopApplication": "Support asks about the fault before personal contact details.",
+      "limitations": "No valid lead data submitted; no actual sales contact or endpoint inspection.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-stripe-contact-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-stripe-contact-390.jpg"
+      ]
+    },
+    {
+      "id": "teenage",
+      "url": "https://teenage.engineering/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Object-led precision, compact typographic navigation and materially varied product presentation.",
+      "typographyObserved": [
+        "te-20, Unicode, sans-serif"
+      ],
+      "transferablePrinciple": "Hardware can carry visual identity when the image and scale are deliberate.",
+      "scantopApplication": "An original precision-vector enquiry sequence rather than generic benefit cards.",
+      "limitations": "Holiday campaign content and very compact typography are not copied.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-teenage-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-teenage-390.jpg"
+      ]
+    },
+    {
+      "id": "awwwards",
+      "url": "https://www.awwwards.com/websites/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "See component assessment.",
+      "typographyObserved": [
+        "\"Inter Tight\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-awwwards-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-awwwards-390.jpg"
+      ]
+    },
+    {
+      "id": "recent",
+      "url": "https://www.recent.design/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.recent.design/\nCall log:\n\u001b[2m  - navigating to \"https://www.recent.design/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "landbook",
+      "url": "https://land-book.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-landbook-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-landbook-390.jpg"
+      ]
+    },
+    {
+      "id": "lapa",
+      "url": "https://www.lapa.ninja/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-lapa-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-lapa-390.jpg"
+      ]
+    },
+    {
+      "id": "21st",
+      "url": "https://21st.dev/community/components/accordion",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "\"Averia Serif Libre\", \"Averia Serif Libre Fallback\", Georgia, serif",
+        "\"General Sans\", system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif, \"General Sans\", Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-21st-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-21st-390.jpg"
+      ]
+    },
+    {
+      "id": "magic-beam",
+      "url": "https://magicui.design/docs/components/animated-beam",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "See component assessment.",
+      "typographyObserved": [
+        "Geist, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-magic-beam-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-magic-beam-390.jpg"
+      ]
+    },
+    {
+      "id": "reactbits",
+      "url": "https://reactbits.dev/text-animations/split-text",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "See component assessment.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-reactbits-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-reactbits-390.jpg"
+      ]
+    },
+    {
+      "id": "legacy",
+      "url": "https://www.scantop.co.zw/?page_id=1086",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.scantop.co.zw/?page_id=1086\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "muuto",
+      "url": "https://www.muuto.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Architectural/product photography, typographic restraint and clear product taxonomy.",
+      "typographyObserved": [
+        "EuclidFlex, Helvetica, Arial, sans-serif",
+        "Spectral, serif"
+      ],
+      "transferablePrinciple": "Material context can add desirability without extra interface chrome.",
+      "scantopApplication": "Architectural hero as an alternative to a hardware pile; deliberate image crops.",
+      "limitations": "Furniture references material/composition only, not Scantop capabilities.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-muuto-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-muuto-390.jpg"
+      ]
+    },
+    {
+      "id": "vitra",
+      "url": "https://www.vitra.com/en-us/home",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-vitra-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-vitra-390.jpg"
+      ]
+    },
+    {
+      "id": "usm",
+      "url": "https://www.usm.com/en-us/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "helvetica-neue-roman, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-usm-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-usm-390.jpg"
+      ]
+    },
+    {
+      "id": "synology",
+      "url": "https://www.synology.com/en-global",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.screenshot: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "ubiquiti",
+      "url": "https://ui.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://ui.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "backblaze",
+      "url": "https://www.backblaze.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.backblaze.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "nhs",
+      "url": "https://www.nhs.uk/contact-us/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.nhs.uk/contact-us/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "asus-uk",
+      "url": "https://www.asus.com/uk/displays-desktops/monitors/eye-care/va27ehf/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.asus.com/uk/displays-desktops/monitors/eye-care/va27ehf/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "baymard",
+      "url": "https://baymard.com/blog/ecommerce-search-results",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-baymard-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-baymard-390.jpg"
+      ]
+    },
+    {
+      "id": "braun",
+      "url": "https://us.braun.com/en-us",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Equipment-led retail navigation, purposeful images and ordinary product/service routes.",
+      "typographyObserved": [
+        "\"Braun Linear\", sans-serif"
+      ],
+      "transferablePrinciple": "A familiar task flow can coexist with careful industrial art direction.",
+      "scantopApplication": "Practical specification/detail controls with an expressive campaign above.",
+      "limitations": "Consumer checkout and promotional claims are excluded.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-braun-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-braun-390.jpg"
+      ]
+    },
+    {
+      "id": "bo-global",
+      "url": "https://www.bang-olufsen.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.bang-olufsen.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "supermicro",
+      "url": "https://www.supermicro.com/en/products/tower",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "\"Source Sans Pro\", Helvetica, Arial, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-supermicro-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-supermicro-390.jpg"
+      ]
+    },
+    {
+      "id": "fairphone",
+      "url": "https://www.fairphone.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.fairphone.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "sonos",
+      "url": "https://www.sonos.com/en-us/home",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "Geist, -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Helvetica Neue\", Arial, sans-serif",
+        "\"Geist Mono\", SFMono-Regular, Consolas, \"Liberation Mono\", Menlo, monospace"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-sonos-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-sonos-390.jpg"
+      ]
+    },
+    {
+      "id": "dyson",
+      "url": "https://www.dyson.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, \"Helvetica Neue\", Arial, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-dyson-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-dyson-390.jpg"
+      ]
+    },
+    {
+      "id": "qnap",
+      "url": "https://www.qnap.com/en/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.qnap.com/en/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "nothing",
+      "url": "https://nothing.tech/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Monochrome campaign photography and deliberately different display/body voices; country selection overlays the mobile view.",
+      "typographyObserved": [
+        "NType82-Regular, sans-serif",
+        "Ndot-Bold, sans-serif",
+        "\"Geist Variable\", sans-serif",
+        "\"Geist Mono Variable\", monospace",
+        "LatteraMonoLL, sans-serif"
+      ],
+      "transferablePrinciple": "One focal product and a recognisable type relationship can carry identity.",
+      "scantopApplication": "Keep a distinct display voice but avoid dot-matrix styling and region/promotion clutter.",
+      "limitations": "Mobile location overlay was observed, not accepted; loaded media remained soft in capture.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-nothing-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-nothing-390.jpg"
+      ]
+    },
+    {
+      "id": "cisco",
+      "url": "https://www.cisco.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Compact utility navigation above a large infrastructure campaign; headline/action remain legible on mobile.",
+      "typographyObserved": [
+        "Inter, \"Noto Sans\", CiscoSans, CiscoSansTT, -apple-system, BlinkMacSystemFont, sans-serif"
+      ],
+      "transferablePrinciple": "Enterprise depth needs clear support and product routes at the top.",
+      "scantopApplication": "Expose technical services alongside equipment and retain urgent-support access.",
+      "limitations": "Hero video frames were dark in the captures; no claim about full video choreography.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-cisco-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-cisco-390.jpg"
+      ]
+    },
+    {
+      "id": "lenovo",
+      "url": "https://www.lenovo.com/us/en/servers-storage/servers/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Server family campaign combines infrastructure photography, a product hierarchy and practical navigation.",
+      "typographyObserved": [
+        "Lato, Helvetica, Arial, sans-serif"
+      ],
+      "transferablePrinciple": "Use workload context without concealing model-specific facts.",
+      "scantopApplication": "Model identifiers and historical configuration should precede quote actions on detail.",
+      "limitations": "No current Lenovo commercial terms copied; US catalogue is not Zimbabwe availability evidence.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-lenovo-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-lenovo-390.jpg"
+      ]
+    },
+    {
+      "id": "framework",
+      "url": "https://frame.work/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "\"Times New Roman\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-framework-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-framework-390.jpg"
+      ]
+    },
+    {
+      "id": "netgear",
+      "url": "https://www.netgear.com/business/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Business networking hierarchy exposes equipment families and business intent.",
+      "typographyObserved": [
+        "Outfit, sans-serif"
+      ],
+      "transferablePrinciple": "Make the technical range legible before asking customers to know a SKU.",
+      "scantopApplication": "Networking filters and sourcing guidance coexist with exact-model search.",
+      "limitations": "Business product families are a design reference, not verified Scantop inventory.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-netgear-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-netgear-390.jpg"
+      ]
+    },
+    {
+      "id": "arista",
+      "url": "https://www.arista.com/en/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-arista-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-arista-390.jpg"
+      ]
+    },
+    {
+      "id": "ibm",
+      "url": "https://www.ibm.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.screenshot: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "nvidia",
+      "url": "https://www.nvidia.com/en-us/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.nvidia.com/en-us/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    },
+    {
+      "id": "casa-momo",
+      "url": "https://www.casamomo.at/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Large cream wordmark and compact navigation observed on a dark field; apartment content and some images loaded below. Hero video did not become usable.",
+      "typographyObserved": [
+        "sans-serif",
+        "Inter, \"Inter Placeholder\", sans-serif",
+        "\"EL PACRE Regular\", \"EL PACRE Regular Placeholder\", sans-serif",
+        "\"Lay Grotesk Regular\", \"Lay Grotesk Regular Placeholder\", sans-serif"
+      ],
+      "transferablePrinciple": "An identity-led opening should hand off to scannable specifics.",
+      "scantopApplication": "Retail campaign followed by real equipment records; contact has a sense of place.",
+      "limitations": "Hospitality booking and motion are not imported; captured scroll only. Settled recapture after six seconds still showed hero video readyState0; do not infer its photographic or motion quality from this session.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-casa-momo-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-casa-momo-390.jpg"
+      ]
+    },
+    {
+      "id": "pda",
+      "url": "https://pda.archi/en",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Sparse navigation and large editorial text observed; some architectural images loaded below. The hero media field remained incomplete in desktop capture.",
+      "typographyObserved": [
+        "SequelSans, sans-serif"
+      ],
+      "transferablePrinciple": "Let one large environment image carry the story before adding controls.",
+      "scantopApplication": "Workplace cutaway stays the focal point with contextual links below.",
+      "limitations": "Custom scrolling and studio-scale typography are not adopted. Settled desktop/mobile recapture confirms readable text but not a fully loaded opening architectural film. Some video elements became ready only on mobile.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-pda-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-pda-390.jpg"
+      ]
+    },
+    {
+      "id": "polpharma",
+      "url": "https://www.polpharmabiologics.com/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Technical subject matter is presented through a controlled corporate narrative and distinct section hierarchy.",
+      "typographyObserved": [
+        "Seasonsans, Arial, sans-serif",
+        "Concrettem, Arial, sans-serif"
+      ],
+      "transferablePrinciple": "Make a complex technical offering intelligible without dashboard decoration.",
+      "scantopApplication": "Services distinguish engagement models, then compact capability disclosures.",
+      "limitations": "No biotech claims or corporate proof transfer; menu timing not tested.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-polpharma-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-polpharma-390.jpg"
+      ]
+    },
+    {
+      "id": "monument",
+      "url": "https://monument.tv/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize",
+        "Scroll state captured"
+      ],
+      "composition": "Current body incomplete; prior methodology observations are secondary evidence only.",
+      "typographyObserved": [
+        "neue-haas-grotesk-text, sans-serif"
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": "No visual identity transfer; excluded from successful original-site count.",
+      "limitations": "Film, navigation system, type treatment and entire composition remain proprietary reference only.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-monument-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-monument-390.jpg"
+      ]
+    },
+    {
+      "id": "eaton",
+      "url": "https://www.eaton.com/us/en-us.html",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [
+        "\"Times New Roman\""
+      ],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "Security/blank/404 state; excluded from successful original-site count.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-eaton-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-eaton-390.jpg"
+      ]
+    },
+    {
+      "id": "schneider",
+      "url": "https://www.se.com/ww/en/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Engineering photography with concise headline and a clear product/solutions distinction.",
+      "typographyObserved": [
+        "\"Arial Rounded MT for SE\", \"Arial Rounded MT Fallback\", \"Arial Fallback\", Arial, system-ui, -apple-system, sans-serif",
+        "\"Arial Rounded MT for SE\", \"Arial Rounded MT for SE Fallback\", Arial, system-ui, -apple-system, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "system-ui, -apple-system, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      ],
+      "transferablePrinciple": "Connect physical equipment to the environment it enables.",
+      "scantopApplication": "Architectural campaign and equipment-to-service workplace connections.",
+      "limitations": "Corporate scale, partnerships and claims do not transfer to Scantop.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-schneider-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-schneider-390.jpg"
+      ]
+    },
+    {
+      "id": "logitech",
+      "url": "https://www.logitech.com/en-us",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "status": "Inspected live",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "Product/category images, compact retail navigation and high-contrast promotional surfaces.",
+      "typographyObserved": [
+        "Brown, Roboto, \"Helvetica Neue\", \"Arial Nova\", \"Nimbus Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+      ],
+      "transferablePrinciple": "Small equipment images can make category navigation more useful than long selectors.",
+      "scantopApplication": "Direct category shortcuts and image-led genuine product cards.",
+      "limitations": "Seasonal promotion and delivery terms are irrelevant to quotation-led Scantop.",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": [
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-logitech-1440.jpg",
+        "C:/Users/garah/.codex/visualizations/2026/12/12/01a26bf6-d09d-7461-b69b-484cf4456bf9/scantop-logitech-390.jpg"
+      ]
+    },
+    {
+      "id": "asus",
+      "url": "https://www.asus.com/displays-desktops/monitors/eye-care/va27ehf/",
+      "date": "2026-12-12",
+      "timezone": "Africa/Harare",
+      "viewports": [],
+      "status": "Blocked, incomplete or wrong route",
+      "observedInteractions": [
+        "Direct navigation",
+        "Desktop/mobile resize"
+      ],
+      "composition": "No transferable visual conclusion drawn from the failure page.",
+      "typographyObserved": [],
+      "transferablePrinciple": null,
+      "scantopApplication": null,
+      "limitations": "page.goto: Timeout 14000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.asus.com/displays-desktops/monitors/eye-care/va27ehf/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "reuse": "Reference only. No third-party source, media, complete composition or proprietary font copied. Captures and DOM excerpts are private and untracked.",
+      "localEvidence": []
+    }
+  ],
+  "supplementaryEvidence": [
+    {
+      "id": "21st-image-accordion",
+      "url": "https://21st.dev/@minhxthanh/components/interactive-image-accordion",
+      "preview": "https://cdn.21st.dev/minhxthanh/interactive-image-accordion/default/bundle.1788797504559-62bd40d7-a17f-42ed-8d25-fbea892998fc.html",
+      "date": "2026-12-12",
+      "viewports": [
+        "1440x900",
+        "390x844"
+      ],
+      "status": "Live listing and preview inspected; source not acquired; licence unverified",
+      "application": "Declined; prefer direct browsing and native controls",
+      "limitations": "No keyboard-compliance claim; zero native preview panel buttons in inspected DOM",
+      "licensing": "No source/media copied"
+    },
+    {
+      "id": "baymard-public-autocomplete",
+      "url": "https://baymard.com/research-articles/autocomplete-design",
+      "date": "2026-12-12",
+      "viewport": "Text extraction, not a visual reference capture",
+      "status": "Accessible public sections read",
+      "application": "Compact suggestions and explicit category scope if autocomplete is later added; lab uses submitted search",
+      "limitations": "No paid findings or benchmark statistics used; not counted among original live visual references"
+    },
+    {
+      "id": "magic-source",
+      "url": "https://github.com/magicuidesign/magicui/blob/main/apps/www/registry/magicui/animated-beam.tsx",
+      "blobSha": "3b2e9cb5363398f63a529ae5c2d8a2c1ecf4a55f",
+      "licenseUrl": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md",
+      "licenseBlobSha": "30efc351ba9c469535dc012930ba6ee30c23f957",
+      "date": "2026-12-12",
+      "status": "Source/licence inspected; source not acquired",
+      "application": "Original CSS/SVG chosen instead",
+      "limits": "Blob hash is not a release version; no local source integration claimed"
+    },
+    {
+      "id": "editorial-media-settled",
+      "date": "2026-12-12",
+      "status": "Casa Momo and PDA recaptured after bounded six-second wait; their remaining media limitations are explicit",
+      "evidence": "validation/research-editorial-settled.txt (private/ignored)"
+    }
+  ]
+}

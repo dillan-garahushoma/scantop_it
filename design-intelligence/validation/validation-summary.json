@@ -1,0 +1,46 @@
+{
+  "baselineCases": 75,
+  "labCases": 75,
+  "finalAffectedRecaptures": 25,
+  "staticFallbackCases": 5,
+  "interactionPasses": 55,
+  "interactionTotal": 55,
+  "labOverflow": 0,
+  "labMissingImages": 0,
+  "consoleErrors": [],
+  "runtimeErrors": [],
+  "httpFailures": [],
+  "attachments": {
+    "rejectsOver10MB": true,
+    "rejectsUnsupportedType": true,
+    "acceptsAllowedSmallFile": true
+  },
+  "metrics": {
+    "fcp": {
+      "min": 76,
+      "median": 156,
+      "max": 1144
+    },
+    "lcp": {
+      "min": 132,
+      "median": 344,
+      "max": 2328
+    },
+    "cls": {
+      "min": 8.941786024305556e-05,
+      "median": 0.0020468948966174995,
+      "max": 0.1379665174779781
+    },
+    "domReady": {
+      "min": 41.099999994039536,
+      "median": 135.60000000149012,
+      "max": 1181.2999999970198
+    },
+    "resourceBytes": {
+      "min": 111754,
+      "median": 295923,
+      "max": 771015
+    }
+  },
+  "conditions": "Microsoft Edge158, Windows, localhost static server, unthrottled network/CPU, warm browser cache across samples, reduced motion for settled captures. Loading observations from development capture passes, final affected geometry rechecked. Not Lighthouse or field data."
+}

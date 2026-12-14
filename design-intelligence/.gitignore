@@ -1,0 +1,6 @@
+# Restricted research captures are outside this checkout. Browser state is not deliverable.
+.private/
+asset-intelligence/legacy-contact-sheet.jpg
+validation/research-batch-*.txt
+validation/reference-browser-evidence.json
+validation/research-*.txt

@@ -1,0 +1,27 @@
+# Research log — 12 December 2026
+## Source and boundary
+Read the 170-line creative mandate in full, workspace AGENTS.md, business requirements, agency playbook, DESIGN.md, package manifest, routes, forms, site data, quote persistence and reports/redevelopment-phases-01-03/. Inspected historical desktop/mobile/interaction evidence, then independently recaptured the running baseline at five sizes. Starting tree had an unrelated deletion of NEW-CHAT-KICKOFF-PROMPT.md; it is preserved.
+
+## Reconciliation
+The playbook’s TypeScript/Tailwind4/Lenis/Motion/GSAP stack was stale. Actual installed app: React19.3.1, Vite6.4.6, Tailwind3.4.19, TanStack Router1.170.46, Radix dialog1.3.1; JSX source. No new production dependencies installed. Business requirements retain equal supply/service priority. Historical shop numbers13/23 and hours08:00–17:00 vs08:00–16:30 conflict; the lab omits shop number and uses the current requirements’ weekday hours. The old catalogue is historical, not current stock.
+
+## Workflow and blockers
+Impeccable context launcher produced no usable context; followed its documented direct-context fallback and read new-work, world, mode, craft-floor, critique rubric, reviewer/documenter references. User’s explicit autonomous A/B mandate superseded intermediate direction/comp approval rounds; final approval remains mandatory. Sites’ local-only path applies: no registration, source synchronization or deployment. Playwright CLI0.1.25 with Microsoft Edge 158 was used. modern-web-guidance fetch produced no output beyond30s and was stopped; no silent retries. Initial sandbox Edge launch failed; the browser and isolated localhost server needed approved outside-sandbox launch. Existing production server5173 was reused; lab4178 remained separate.
+
+## Evidence recovery
+Inventory70 legacy files/68 images, SHA-256, dimensions, transparency, exact and coarse perceptual duplicate checks. No exact duplicates; one near-duplicate candidate needs human review. Visual contact sheet inspected.22 historical catalogue entries mapped; two uncertain image mappings quarantined. ASUS core monitor specs cross-checked against manufacturer specifications. Lenovo processor/platform cross-check does not approve a current sellable configuration. The live legacy catalogue timed out in both research and browser tools; the dated client export is the catalogue evidence.
+
+## External intelligence
+15 original live references independently captured at 1440 and390, including technology retail, enterprise engineering, editorial and contact UX. See the per-reference registry and actual limitations. Many requested sources were blocked; they are excluded from success counts. Galleries: Awwwards reached, Recent timed out, Land-book and Lapa blocked. Casa Momo/PDA/Polpharma/Monument originals were independently revisited from the methodology registry. Targeted component investigation favored original/native code; no source acquired merely to fill a component quota. Baymard’s attempted page was incomplete in the browser; no inaccessible paid findings or numerical claims used.
+
+## Typography and prototypes
+21-family bounded survey,6 actual OFL specimens, identical content at five sizes and single/paired comparison. Neue Montreal returned429; no retry, price or trial claimed. Commercial and Fontshare candidates remain unrendered. Built a dependency-free lab with2 complete campaign sequences,22-entry catalogue, monitor/server detail, exact-ID quotes,2 workplace treatments, original process art,8 services, support/contact/enquiry previews and type specimen controls. Original architecture generated with built-in Imagegen; original and optimized derivatives retained with exact prompt/provenance.
+
+## Critique and iteration
+Rejected initial clipped mobile hardware crop; switched to the existing square artwork for a complete equipment group. Corrected capture readiness after detecting65 baseline shots before React mounted; all 75 were replaced. Replaced a lazy-image decode wait with eager/decode readiness. Independent finish reviewer returned6 material fixes: workplace relationships/intents, campaign image seam, B action placement, exploded mobile legibility, process extrusion geometry and attached mobile labels. Applied one correction batch and returned recaptures for scoring. A required keyboard check exposed native dialog boundary focus escaping to body; an explicit Tab wrap was added. Animation probe showed the visible mobile path finishes correctly; the original assertion incorrectly sampled the display:none desktop path.
+
+## Status discipline
+Actual rendered/tested evidence is in validation/. Performance is local unthrottled observation, not fabricated Lighthouse scoring. Full WCAG compliance, real handset/assistive-technology testing, live form delivery, current catalogue approval and public asset rights remain outside this prototype result. Phase C–F are not authorized.
+
+## Late evidence completion
+The actual21st catalogue and image-accordion preview were reached after the initial guessed404. Magic UI’s current Animated Beam source and MIT notice were inspected at recorded blob hashes; neither component was acquired. Baymard’s public autocomplete article was available as extracted text and informed future search-scope guidance, without claiming an implemented autocomplete. Monument’s incomplete initial body is excluded from the 15 successful original-site count.

@@ -1,0 +1,15 @@
+### Result
+{"out":[],"error":"locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /Add to quote/i }).first()\u001b[22m\n"}
+### Ran Playwright code
+```js
+await (async page => {
+ const out=[];page.setDefaultTimeout(6000);await page.goto('http://127.0.0.1:5173/products/servers-storage',{waitUntil:'networkidle'});await page.locator('main h1').waitFor();const previous=await page.evaluate(()=>localStorage.getItem('scantop-quote-v1'));
+ try{for(const [width,height] of [[1440,900],[375,812]]){await page.setViewportSize({width,height});if(width===1440)await page.getByRole('button',{name:/Add to quote/i}).first().click();await page.getByRole('button',{name:/Quote list/i}).first().click();await page.getByRole('dialog').waitFor();await page.screenshot({path:'design-intelligence/validation/baseline/quote-'+width+'.jpg',type:'jpeg',quality:82});out.push({width,dialog:await page.getByRole('dialog').innerText()});await page.keyboard.press('Escape');}return {out};}catch(e){return {out,error:e.message};}finally{await page.evaluate(prev=>{if(prev===null)localStorage.removeItem('scantop-quote-v1');else localStorage.setItem('scantop-quote-v1',prev)},previous)}
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:5173/products/servers-storage
+- Page Title: Scantop IT Solutions — IT equipment and technical support, Harare
+### Events
+- New console entries: .playwright-cli\console-2026-12-12T21-09-24-200Z.log#L100

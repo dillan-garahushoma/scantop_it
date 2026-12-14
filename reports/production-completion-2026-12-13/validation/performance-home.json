@@ -1,0 +1,391 @@
+{
+  "conditions": "Built Vite preview on loopback; Edge, cold HTTP cache, 4x CPU slowdown, 4Mbps download / 1Mbps upload, 150ms simulated latency; one run per page and width. Event durations are lab observations, not field INP.",
+  "rows": [
+    {
+      "id": "home",
+      "width": 1440,
+      "lcp": 2812,
+      "cls": 0.0023193402074492024,
+      "events": [
+        264,
+        264,
+        264,
+        264,
+        264,
+        264,
+        264,
+        264,
+        264,
+        184,
+        72,
+        184,
+        72,
+        184,
+        72
+      ],
+      "lcpElement": "IMG approved-campaign-art",
+      "resources": 1162163,
+      "requests": [
+        {
+          "name": "schibsted-grotesk.woff2",
+          "bytes": 47052,
+          "start": 307,
+          "duration": 422.5
+        },
+        {
+          "name": "public-sans.woff2",
+          "bytes": 27132,
+          "start": 307.7000000178814,
+          "duration": 372.39999997615814
+        },
+        {
+          "name": "index-6FDk4xzv.js",
+          "bytes": 130524,
+          "start": 307.90000000596046,
+          "duration": 607
+        },
+        {
+          "name": "index-3M3aTbcF.css",
+          "bytes": 22241,
+          "start": 308.09999999403954,
+          "duration": 354.2000000178814
+        },
+        {
+          "name": "_site-D4eBWbjq.js",
+          "bytes": 6322,
+          "start": 948.5999999940395,
+          "duration": 192.30000001192093
+        },
+        {
+          "name": "x-Cw3W00MX.js",
+          "bytes": 14202,
+          "start": 949.0999999940395,
+          "duration": 226.2000000178814
+        },
+        {
+          "name": "createLucideIcon-D5BSCBVT.js",
+          "bytes": 960,
+          "start": 949.8000000119209,
+          "duration": 180.40000000596046
+        },
+        {
+          "name": "QuoteContext-BtWoMdzU.js",
+          "bytes": 1104,
+          "start": 950.2000000178814,
+          "duration": 186.7999999821186
+        },
+        {
+          "name": "quote-model-3PyFmdmt.js",
+          "bytes": 989,
+          "start": 950.8000000119209,
+          "duration": 186.59999999403954
+        },
+        {
+          "name": "search-BnfKTf7G.js",
+          "bytes": 651,
+          "start": 951.5,
+          "duration": 193
+        },
+        {
+          "name": "plus-BE93I4Za.js",
+          "bytes": 676,
+          "start": 952,
+          "duration": 346.5
+        },
+        {
+          "name": "phone-B-Jy_gu5.js",
+          "bytes": 816,
+          "start": 952.5,
+          "duration": 354
+        },
+        {
+          "name": "_site-D0GJM0Pc.js",
+          "bytes": 6269,
+          "start": 954.5999999940395,
+          "duration": 371.7000000178814
+        },
+        {
+          "name": "ContactBand-Gz_bglaS.js",
+          "bytes": 1461,
+          "start": 955.4000000059605,
+          "duration": 355.40000000596046
+        },
+        {
+          "name": "_site-CTr2ZPV8.css",
+          "bytes": 2134,
+          "start": 956.2000000178814,
+          "duration": 341.09999999403954
+        },
+        {
+          "name": "favicon.png",
+          "bytes": 9630,
+          "start": 965.3000000119209,
+          "duration": 381.19999998807907
+        },
+        {
+          "name": "scantop-logo.png",
+          "bytes": 112054,
+          "start": 1739.0999999940395,
+          "duration": 1030.6000000238419
+        },
+        {
+          "name": "hero-hardware-alt.webp",
+          "bytes": 100138,
+          "start": 1739.300000011921,
+          "duration": 1019.5999999940395
+        },
+        {
+          "name": "computers-laptops.png",
+          "bytes": 58148,
+          "start": 1758.300000011921,
+          "duration": 801.4000000059605
+        },
+        {
+          "name": "servers-storage.png",
+          "bytes": 73136,
+          "start": 1758.7000000178814,
+          "duration": 882.6999999880791
+        },
+        {
+          "name": "networking.png",
+          "bytes": 43713,
+          "start": 1758.9000000059605,
+          "duration": 673.4000000059605
+        },
+        {
+          "name": "printing-scanning.png",
+          "bytes": 55722,
+          "start": 1760,
+          "duration": 786
+        },
+        {
+          "name": "cctv-surveillance.png",
+          "bytes": 48593,
+          "start": 1765.0999999940395,
+          "duration": 1127.300000011921
+        },
+        {
+          "name": "power-protection.png",
+          "bytes": 76900,
+          "start": 1766.5,
+          "duration": 1561.5
+        },
+        {
+          "name": "software-licensing.png",
+          "bytes": 54046,
+          "start": 1766.800000011921,
+          "duration": 1658.5
+        },
+        {
+          "name": "accessories-peripherals.png",
+          "bytes": 77532,
+          "start": 1767.4000000059605,
+          "duration": 1791.699999988079
+        },
+        {
+          "name": "components-upgrades.png",
+          "bytes": 76878,
+          "start": 1768.0999999940395,
+          "duration": 1791.5
+        },
+        {
+          "name": "support.png",
+          "bytes": 113140,
+          "start": 1768.4000000059605,
+          "duration": 1873.5999999940395
+        }
+      ],
+      "domReady": 939.3000000119209
+    },
+    {
+      "id": "home",
+      "width": 390,
+      "lcp": 2408,
+      "cls": 0,
+      "events": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        152,
+        72,
+        152,
+        72,
+        152,
+        72
+      ],
+      "lcpElement": "IMG approved-campaign-art",
+      "resources": 995753,
+      "requests": [
+        {
+          "name": "schibsted-grotesk.woff2",
+          "bytes": 47052,
+          "start": 191.5,
+          "duration": 448.19999998807907
+        },
+        {
+          "name": "public-sans.woff2",
+          "bytes": 27132,
+          "start": 192,
+          "duration": 379.59999999403954
+        },
+        {
+          "name": "index-6FDk4xzv.js",
+          "bytes": 130524,
+          "start": 192.19999998807907,
+          "duration": 631.3000000119209
+        },
+        {
+          "name": "index-3M3aTbcF.css",
+          "bytes": 22241,
+          "start": 192.30000001192093,
+          "duration": 346.69999998807907
+        },
+        {
+          "name": "_site-D4eBWbjq.js",
+          "bytes": 6322,
+          "start": 847.3000000119209,
+          "duration": 176.19999998807907
+        },
+        {
+          "name": "x-Cw3W00MX.js",
+          "bytes": 14202,
+          "start": 847.6999999880791,
+          "duration": 224.5
+        },
+        {
+          "name": "createLucideIcon-D5BSCBVT.js",
+          "bytes": 960,
+          "start": 847.9000000059605,
+          "duration": 177.69999998807907
+        },
+        {
+          "name": "QuoteContext-BtWoMdzU.js",
+          "bytes": 1104,
+          "start": 848.3000000119209,
+          "duration": 192.2999999821186
+        },
+        {
+          "name": "quote-model-3PyFmdmt.js",
+          "bytes": 989,
+          "start": 851.1999999880791,
+          "duration": 179.10000002384186
+        },
+        {
+          "name": "search-BnfKTf7G.js",
+          "bytes": 651,
+          "start": 851.5999999940395,
+          "duration": 187.90000000596046
+        },
+        {
+          "name": "plus-BE93I4Za.js",
+          "bytes": 676,
+          "start": 851.8000000119209,
+          "duration": 353.69999998807907
+        },
+        {
+          "name": "phone-B-Jy_gu5.js",
+          "bytes": 816,
+          "start": 852.1999999880791,
+          "duration": 353.80000001192093
+        },
+        {
+          "name": "_site-D0GJM0Pc.js",
+          "bytes": 6269,
+          "start": 852.5999999940395,
+          "duration": 386.7000000178814
+        },
+        {
+          "name": "ContactBand-Gz_bglaS.js",
+          "bytes": 1461,
+          "start": 852.9000000059605,
+          "duration": 376
+        },
+        {
+          "name": "_site-CTr2ZPV8.css",
+          "bytes": 2134,
+          "start": 853.8000000119209,
+          "duration": 352.59999999403954
+        },
+        {
+          "name": "favicon.png",
+          "bytes": 9630,
+          "start": 863.4000000059605,
+          "duration": 391.59999999403954
+        },
+        {
+          "name": "scantop-logo.png",
+          "bytes": 112054,
+          "start": 1712.5999999940395,
+          "duration": 1146.2000000178814
+        },
+        {
+          "name": "hero-main.png",
+          "bytes": 46868,
+          "start": 1712.800000011921,
+          "duration": 663.7999999821186
+        },
+        {
+          "name": "computers-laptops.png",
+          "bytes": 58148,
+          "start": 1723.4000000059605,
+          "duration": 768.4000000059605
+        },
+        {
+          "name": "servers-storage.png",
+          "bytes": 73136,
+          "start": 1723.5999999940395,
+          "duration": 836.9000000059605
+        },
+        {
+          "name": "networking.png",
+          "bytes": 43713,
+          "start": 1723.800000011921,
+          "duration": 673.6999999880791
+        },
+        {
+          "name": "printing-scanning.png",
+          "bytes": 55722,
+          "start": 1723.9000000059605,
+          "duration": 766.6999999880791
+        },
+        {
+          "name": "cctv-surveillance.png",
+          "bytes": 48593,
+          "start": 1724,
+          "duration": 1231
+        },
+        {
+          "name": "power-protection.png",
+          "bytes": 76900,
+          "start": 1724.0999999940395,
+          "duration": 1465.4000000059605
+        },
+        {
+          "name": "software-licensing.png",
+          "bytes": 54046,
+          "start": 1724.300000011921,
+          "duration": 1429.5999999940395
+        },
+        {
+          "name": "accessories-peripherals.png",
+          "bytes": 77532,
+          "start": 1724.4000000059605,
+          "duration": 1529.7999999821186
+        },
+        {
+          "name": "components-upgrades.png",
+          "bytes": 76878,
+          "start": 1724.5,
+          "duration": 1540.199999988079
+        }
+      ],
+      "domReady": 844.1999999880791
+    }
+  ]
+}
