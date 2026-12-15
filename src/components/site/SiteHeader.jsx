@@ -51,7 +51,7 @@ export default function SiteHeader() {
   return (
     <Dialog.Root open={mobileOpen} onOpenChange={setMobileOpen}>
     <div ref={headerRef}
-      className="site-header sticky top-0 z-50 bg-surface"
+      className="site-header sticky top-0 z-50"
       onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setMenu(null); }}
     >
       <header className="shell header-inner v2-header-inner flex items-center justify-between gap-6">

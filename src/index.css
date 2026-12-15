@@ -49,7 +49,7 @@
     --color-signal: #e5322a;
     --color-action: #c4241d;
     --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
-    --site-header-height: 88px;
+    --site-header-height: 80px;
 
     --sidebar-background: 40 100% 99%;
     --sidebar-foreground: 213 11% 15%;
@@ -201,7 +201,13 @@
 }
 
 /* Phase 01: a shared light stage, with the supplied hardware carrying the depth. */
-.site-header { border-bottom: 1px solid var(--color-stone); }
+.site-header {
+  border-bottom: 1px solid color-mix(in srgb, var(--color-stone) 72%, transparent);
+  background-color: color-mix(in srgb, var(--color-ivory) 88%, transparent);
+  box-shadow: 0 1px 16px rgb(35 39 44 / 5%);
+  -webkit-backdrop-filter: blur(14px) saturate(128%);
+  backdrop-filter: blur(14px) saturate(128%);
+}
 .header-inner { height: var(--site-header-height); }
 .header-quote-list { min-width: 44px; min-height: 44px; padding: 0 12px; justify-content: center; }
 .header-inner > a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -276,8 +282,8 @@
   .product-entry .btn-secondary { flex-shrink: 0; }
 }
 @media (max-width: 767px) {
-  :root { --site-header-height: 72px; }
-  .header-inner { height: 72px; gap: 10px; }
+  :root { --site-header-height: 64px; }
+  .header-inner { height: 64px; gap: 10px; }
   .header-quote-list { padding: 0 8px; }
   .hero-layout { min-height: calc(416px + 65vw); padding-top: 42px; padding-bottom: 94px; }
   .hero-copy { max-width: none; }
