@@ -35,6 +35,7 @@ export default function RequestForm({
   onActivateIntake
 }) {
   const prefix = useId().replace(/:/g, '');
+  const contactPage = sourcePage === 'contact' && intent === 'general';
   const [form, setForm] = useState({
     name: '',
     organisation: '',
@@ -68,6 +69,18 @@ export default function RequestForm({
       ...previous,
       [key]: value
     }));
+    if (contactPage) {
+      setErrors(previous => {
+        if (key === 'preferred') {
+          const { email, phone, ...remaining } = previous;
+          return email || phone ? remaining : previous;
+        }
+        if (!previous[key]) return previous;
+        const remaining = { ...previous };
+        delete remaining[key];
+        return remaining;
+      });
+    }
     setReview(false);
     setCopyStatus('');
   };
@@ -78,7 +91,8 @@ export default function RequestForm({
     hint = '',
     required = false,
     options,
-    autoComplete
+    autoComplete,
+    placeholder
   } = {}) => {
     const id = prefix + '-' + key;
     const props = {
@@ -86,6 +100,7 @@ export default function RequestForm({
       name: key,
       value: form[key],
       onChange: update(key),
+      placeholder,
       required,
       'aria-invalid': !!errors[key],
       'aria-describedby': [hint && id + '-hint', errors[key] && id + '-error'].filter(Boolean).join(' ') || undefined,
@@ -116,7 +131,21 @@ export default function RequestForm({
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
-  return <div className="request-form" onFocusCapture={() => onActivateIntake?.()}><p className="delivery-status">Online delivery is not connected in this review. You can prepare and save your details here; nothing will be sent.</p><form noValidate onSubmit={submit}>
+  const replyFields = <>
+    {field('email', 'Email address', {
+      type: 'email',
+      autoComplete: 'email',
+      required: form.preferred === 'email',
+      placeholder: contactPage ? 'name@example.com' : undefined
+    })}
+    {field('phone', contactPage && form.preferred === 'whatsapp' ? 'WhatsApp number' : 'Phone / WhatsApp', {
+      type: 'tel',
+      autoComplete: 'tel',
+      required: form.preferred !== 'email',
+      hint: 'Include your country code.'
+    })}
+  </>;
+  return <div className="request-form" onFocusCapture={() => onActivateIntake?.()}>{!contactPage && <p className="delivery-status">Online delivery is not connected in this review. You can prepare and save your details here; nothing will be sent.</p>}<form noValidate onSubmit={submit}>
     {Object.keys(errors).length > 0 && <div className="form-error-summary" role="alert" tabIndex={-1} ref={summary}><h3>Check these details</h3><ul>{Object.entries(errors).map(([key, message]) => <li key={key}><a href={'#' + prefix + '-' + key} onClick={e => {
               e.preventDefault();
               document.getElementById(prefix + '-' + key)?.focus();
@@ -128,31 +157,35 @@ export default function RequestForm({
     {intent === 'managed' && <fieldset><legend>Your environment</legend><div className="request-field-pair">{field('teamSize', 'Team or device count', {
             hint: 'An estimate is fine.'
           })}{field('locations', 'Sites or locations')}</div></fieldset>}
-    <fieldset><legend>{intent === 'support' ? 'How to reach you' : 'Your details'}</legend><div className="request-field-pair">{field('name', 'Your name', {
+    <fieldset><legend className={contactPage ? 'sr-only' : undefined}>{intent === 'support' ? 'How to reach you' : 'Your details'}</legend><div className="request-field-pair">{field('name', 'Your name', {
             required: true,
             autoComplete: 'name'
           })}{field('organisation', 'Organisation', {
             autoComplete: 'organization'
-          })}{field('email', 'Email', {
-            type: 'email',
-            autoComplete: 'email',
-            required: form.preferred === 'email',
-            hint: 'Provide email or a phone number.'
-          })}{field('phone', 'Phone / WhatsApp', {
-            type: 'tel',
-            autoComplete: 'tel',
-            required: form.preferred !== 'email',
-            hint: 'Include your country code.'
-          })}</div>{intent === 'support' ? <div className="visual-option-group"><span className="visual-option-label" id={prefix + '-preferred-label'}>Preferred reply method <span>(required)</span></span><div className="visual-card-grid" role="radiogroup" aria-labelledby={prefix + '-preferred-label'}>{REPLY_OPTIONS.map(({ value, label, note, Icon }) => <button key={value} type="button" role="radio" aria-checked={form.preferred === value} className={'visual-choice-card' + (form.preferred === value ? ' is-selected' : '')} onClick={() => setFieldValue('preferred', value)}><Icon size={18} strokeWidth={1.75} aria-hidden="true" /><span><strong>{label}</strong><small>{note}</small></span></button>)}</div></div> : field('preferred', 'Preferred reply method', {
+          })}{!contactPage && replyFields}</div>{contactPage ? <>
+            <fieldset className="contact-methods">
+              <legend>Preferred reply method</legend>
+              <div className="contact-method-options">
+                {REPLY_OPTIONS.map(({ value, label, Icon }) => (
+                  <label key={value} className="contact-method-option">
+                    <input type="radio" name="preferred" value={value} checked={form.preferred === value} onChange={update('preferred')} required />
+                    <Icon size={18} strokeWidth={1.65} aria-hidden="true" />
+                    <span>{label}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+            <div className="request-field-pair">{replyFields}</div>
+          </> : intent === 'support' ? <div className="visual-option-group"><span className="visual-option-label" id={prefix + '-preferred-label'}>Preferred reply method <span>(required)</span></span><div className="visual-card-grid" role="radiogroup" aria-labelledby={prefix + '-preferred-label'}>{REPLY_OPTIONS.map(({ value, label, note, Icon }) => <button key={value} type="button" role="radio" aria-checked={form.preferred === value} className={'visual-choice-card' + (form.preferred === value ? ' is-selected' : '')} onClick={() => setFieldValue('preferred', value)}><Icon size={18} strokeWidth={1.75} aria-hidden="true" /><span><strong>{label}</strong><small>{note}</small></span></button>)}</div></div> : field('preferred', 'Preferred reply method', {
           required: true,
           options: [['email', 'Email'], ['phone', 'Phone call'], ['whatsapp', 'WhatsApp']]
         })}</fieldset>
     {field('message', intent === 'support' ? 'What is happening?' : 'What would you like to discuss?', {
         type: 'textarea',
         required: !(intent === 'quotation' && items.length > 0),
-        hint: intent === 'support' ? 'Describe the symptoms, exact error and anything that changed. Do not include passwords.' : intent === 'quotation' && items.length ? 'Your selected equipment is included. Add compatibility, delivery location or other requirements.' : 'Include the equipment, intended use or technical requirement. At least 10 characters.'
+        hint: contactPage ? 'Include enough detail to explain what you need. Use at least 10 characters.' : intent === 'support' ? 'Describe the symptoms, exact error and anything that changed. Do not include passwords.' : intent === 'quotation' && items.length ? 'Your selected equipment is included. Add compatibility, delivery location or other requirements.' : 'Include the equipment, intended use or technical requirement. At least 10 characters.'
       })}
-    <p className="field-hint">Only the quote list and quote notes are saved in this browser. Form contact details are held on this page until you leave. <Link to="/privacy">Read the privacy notice</Link>.</p>
+    <p className="field-hint">{contactPage ? 'Your details stay on this page until you leave.' : 'Only the quote list and quote notes are saved in this browser. Form contact details are held on this page until you leave.'} <Link to="/privacy">Read the privacy notice</Link>.</p>
     <button className="v2-pill v2-primary" type="submit">{intent === 'support' ? 'Review fault report' : 'Review enquiry'}</button>
   </form>{review && <section className="request-review" aria-labelledby={prefix + '-review'}><h3 id={prefix + '-review'} ref={reviewHeading} tabIndex={-1}>Review your {intent === 'support' ? 'fault report' : 'enquiry'} — unsent</h3><p>Check the details before using an approved contact method. Saving or copying this summary does not send it to Scantop.</p><pre>{text}</pre><div className="v2-actions"><button type="button" className="btn-secondary" onClick={download}>Save text summary</button><button type="button" className="btn-secondary" onClick={async () => {
           setCopyStatus('Copying…');

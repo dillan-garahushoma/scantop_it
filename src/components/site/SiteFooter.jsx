@@ -2,7 +2,9 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Mail, Clock, ArrowUpRight } from "lucide-react";
 import Wordmark from "@/components/site/Wordmark";
+import SocialLinks from "@/components/site/SocialLinks";
 import { CONTACT, PRODUCT_CATEGORIES, SERVICES } from "@/lib/site-data";
+import { serviceDetailsLink } from "@/lib/service-presentation";
 
 export default function SiteFooter() {
   return (
@@ -22,6 +24,14 @@ export default function SiteFooter() {
               <a href={CONTACT.landlineHref} className="rounded-lg border border-white/20 px-3.5 py-2 text-[13.5px] font-medium text-white transition-colors hover:border-white/50">
                 {CONTACT.landline}
               </a>
+            </div>
+            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <span className="text-[12.5px] font-medium text-white/55">Follow</span>
+              <SocialLinks
+                showHandle
+                className="flex flex-wrap items-center gap-x-4 gap-y-2"
+                linkClassName="inline-flex min-h-[36px] items-center gap-2 text-[13.5px] font-medium text-white/75 transition-colors hover:text-white"
+              />
             </div>
           </div>
 
@@ -47,7 +57,7 @@ export default function SiteFooter() {
             <ul className="mt-4 space-y-2 text-[14px]">
               {SERVICES.map((s) => (
                 <li key={s.id}>
-                  <Link to="/services" hash={s.id} className="text-white/70 transition-colors hover:text-white">
+                  <Link {...serviceDetailsLink(s.id)} className="text-white/70 transition-colors hover:text-white">
                     {s.name}
                   </Link>
                 </li>

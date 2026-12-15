@@ -12,5 +12,11 @@ export const Route = createFileRoute('/_site/products/$categorySlug/')({
       content: getCategory(params.categorySlug)?.summary || 'Equipment supplied by quotation.'
     }]
   }),
-  component: () => <Catalogue category={getCategory(Route.useParams().categorySlug)} search={Route.useSearch()} />
+  component: CategoryCatalogue
 });
+
+function CategoryCatalogue() {
+  const { categorySlug } = Route.useParams();
+  const search = Route.useSearch();
+  return <Catalogue category={getCategory(categorySlug)} search={search} />;
+}

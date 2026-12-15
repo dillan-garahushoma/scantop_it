@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Plus, Minus } from "lucide-react";
 import { SERVICES } from "@/lib/site-data";
-import { SERVICE_PRESENTATION, serviceEnquiry } from "@/lib/service-presentation";
+import { SERVICE_PRESENTATION, SERVICE_STORIES, serviceDetailsLink, serviceEnquiry } from "@/lib/service-presentation";
 import { useExplorerSelection } from "@/lib/useExplorerSelection";
 
 export default function ServicesGrid() {
@@ -57,16 +57,17 @@ export default function ServicesGrid() {
 
 function ServiceFeature({ service }) {
   const presentation = SERVICE_PRESENTATION[service.id];
+  const { crop } = SERVICE_STORIES[service.id];
   return <>
     <figure>
-      <div className="service-feature-image"><img key={service.id} src={service.image} alt={presentation.alt} width="1024" height="1024" loading="lazy" className="selection-image" /></div>
+      <div className="service-feature-image"><img key={service.id} src={service.image} alt={presentation.alt} width={service.imageWidth ?? 1024} height={service.imageHeight ?? 1024} loading="lazy" className="selection-image" style={crop ? { objectPosition: crop } : undefined} /></div>
       <figcaption>Illustrative service scenario</figcaption>
     </figure>
     <div className="service-feature-copy">
       <h3>{service.name}</h3><p>{service.summary}</p>
       <div className="service-feature-actions">
         <Link to="/enquiry" search={serviceEnquiry(service)} className="text-action accent-action">{presentation.action} <ArrowRight size={17} aria-hidden="true" /></Link>
-        <Link to="/services" hash={service.id} className="text-action">Service details <ArrowUpRight size={16} aria-hidden="true" /></Link>
+        <Link {...serviceDetailsLink(service.id)} className="text-action">Service details <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </div>
     </div>
   </>;

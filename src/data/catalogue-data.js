@@ -551,11 +551,15 @@ export const catalogueData = [
     "category": "power-protection",
     "subcategory": "Protection",
     "manufacturer": "APC",
-    "model": null,
-    "name": "Surge Protectors",
-    "description": "Surge protection",
+    "model": "PM5-UK",
+    "name": "Essential SurgeArrest PM5-UK",
+    "description": "5 outlets · 918 Joules · 1.8 m cord",
     "specifications": {
-      "Type": "Surge protection"
+      "Type": "Surge protection",
+      "Model": "PM5-UK",
+      "Outlets": "5 (UK)",
+      "Surge rating": "918 Joules",
+      "Cord length": "1.8 m"
     },
     "images": [
       {
@@ -563,15 +567,15 @@ export const catalogueData = [
         "srcSet": "/assets/products/apc-surge-320.webp 320w, /assets/products/apc-surge-640.webp 500w",
         "width": 500,
         "height": 500,
-        "alt": "Surge Protectors — historical catalogue photograph"
+        "alt": "Essential SurgeArrest PM5-UK — historical catalogue photograph"
       }
     ],
     "provenance": {
       "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
-      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.2; client manifest mapping",
-      "verification": "Historical range listing",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.2; visual inspection of products/apc.jpg",
+      "verification": "Model PM5-UK, 5 outlets, 918 Joules and 1.8 m cord length read directly from legacy packaging photograph",
       "issues": [
-        "Model and electrical rating missing; not a UPS."
+        "Surge protector only (not a UPS); confirm current availability on enquiry."
       ]
     },
     "availability": "confirm-on-enquiry",
@@ -692,6 +696,470 @@ export const catalogueData = [
       "verification": "Historical range listing",
       "issues": [
         "Printer compatibility must be checked; no invented yields."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-tplink-tl-wr840n",
+    "slug": "tplink-tl-wr840n",
+    "category": "networking",
+    "subcategory": "Routers & wireless",
+    "manufacturer": "TP-Link",
+    "model": "TL-WR840N",
+    "name": "TL-WR840N 300Mbps Wireless N Router",
+    "description": "300 Mbps · 2.4 GHz · Wireless N",
+    "specifications": {
+      "Wireless": "300 Mbps · 2.4 GHz (802.11n)",
+      "Features": "Guest Network, WPS, IP QoS, WDS"
+    },
+    "images": [
+      {
+        "src": "/assets/products/tplink-tl-wr840n-1000.webp",
+        "srcSet": "/assets/products/tplink-tl-wr840n-320.webp 320w, /assets/products/tplink-tl-wr840n-640.webp 640w, /assets/products/tplink-tl-wr840n-1000.webp 832w",
+        "width": 832,
+        "height": 691,
+        "alt": "TL-WR840N 300Mbps Wireless N Router — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=670",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §10 (/?page_id=670); visual inspection of products/300Mbps-Router.jpeg",
+      "verification": "Model TL-WR840N and wireless features read directly from legacy product packaging photograph",
+      "issues": [
+        "Hardware revision not recorded; confirm current availability on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-seagate-ironwolf-pro-8tb",
+    "slug": "seagate-ironwolf-pro-8tb",
+    "category": "servers-storage",
+    "subcategory": "Drives",
+    "manufacturer": "Seagate",
+    "model": "ST8000NE0021",
+    "name": "IronWolf Pro 8 TB NAS Drive",
+    "description": "8 TB · NAS · 3.5 inch",
+    "specifications": {
+      "Capacity": "8 TB",
+      "Series": "IronWolf Pro NAS",
+      "Model": "ST8000NE0021"
+    },
+    "images": [
+      {
+        "src": "/assets/products/seagate-ironwolf-pro-8tb-1000.webp",
+        "srcSet": "/assets/products/seagate-ironwolf-pro-8tb-320.webp 320w, /assets/products/seagate-ironwolf-pro-8tb-640.webp 640w, /assets/products/seagate-ironwolf-pro-8tb-1000.webp 825w",
+        "width": 825,
+        "height": 825,
+        "alt": "IronWolf Pro 8 TB NAS Drive — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.2; visual inspection of products/IRON.jpg",
+      "verification": "Capacity, IronWolf Pro series and model ST8000NE0021 read directly from drive label photograph",
+      "issues": [
+        "Legacy sales page paired this IronWolf Pro image with a SkyHawk listing; confirm exact Seagate series required on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-ubiquiti-uap-ac-pro",
+    "slug": "ubiquiti-uap-ac-pro",
+    "category": "networking",
+    "subcategory": "Routers & wireless",
+    "manufacturer": "Ubiquiti",
+    "model": "UAP-AC-PRO",
+    "name": "UniFi UAP-AC-PRO Access Point",
+    "description": "UniFi ceiling-mount access point",
+    "specifications": {
+      "Model": "UAP-AC-PRO",
+      "Mounting": "Ceiling / wall mount"
+    },
+    "images": [
+      {
+        "src": "/assets/products/ubiquiti-uap-ac-pro-1000.webp",
+        "srcSet": "/assets/products/ubiquiti-uap-ac-pro-320.webp 320w, /assets/products/ubiquiti-uap-ac-pro-640.webp 640w, /assets/products/ubiquiti-uap-ac-pro-1000.webp 700w",
+        "width": 700,
+        "height": 700,
+        "alt": "UniFi UAP-AC-PRO Access Point — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.2; visual inspection of products/uap-ac-pro-.jpg",
+      "verification": "Access point form factor verified visually; model UAP-AC-PRO from legacy export filename",
+      "issues": [
+        "Legacy sales page paired this UAP-AC-PRO image with a U7-Pro listing; confirm exact UniFi AP generation and PoE requirements on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-eset-smart-security-premium",
+    "slug": "eset-smart-security-premium",
+    "category": "software-licensing",
+    "subcategory": "Licences",
+    "manufacturer": "ESET",
+    "model": "Smart Security Premium",
+    "name": "ESET Smart Security Premium",
+    "description": "Security suite · VPN · Folder Guard · Secure Data",
+    "specifications": {
+      "Edition": "Smart Security Premium",
+      "Included features": "VPN, Folder Guard, Secure Data, Network Inspector, Safe Banking & Browsing"
+    },
+    "images": [
+      {
+        "src": "/assets/products/eset-smart-security-premium-1000.webp",
+        "srcSet": "/assets/products/eset-smart-security-premium-320.webp 320w, /assets/products/eset-smart-security-premium-640.webp 600w",
+        "width": 600,
+        "height": 412,
+        "alt": "ESET Smart Security Premium — historical catalogue graphic"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.1–6.2; visual inspection of products/csm_protection-plans-essp.png",
+      "verification": "Product name and included modules read directly from legacy product interface graphic",
+      "issues": [
+        "Seat count, device platform and subscription term must be specified on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-ce285a-compatible-toner",
+    "slug": "ce285a-compatible-toner",
+    "category": "printing-scanning",
+    "subcategory": "Consumables",
+    "manufacturer": "Generic",
+    "model": "CE285A (85A)",
+    "name": "CE285A (85A) Compatible Toner Cartridge",
+    "description": "Black compatible laser toner · 85A",
+    "specifications": {
+      "Reference": "CE285A / 85A",
+      "Type": "Compatible laser toner cartridge"
+    },
+    "images": [
+      {
+        "src": "/assets/products/ce285a-compatible-toner-1000.webp",
+        "srcSet": "/assets/products/ce285a-compatible-toner-320.webp 320w, /assets/products/ce285a-compatible-toner-640.webp 500w",
+        "width": 500,
+        "height": 500,
+        "alt": "CE285A (85A) Compatible Toner Cartridge — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=661",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §10 (/?page_id=661); visual inspection of products/TH-CE285A-5.jpg",
+      "verification": "Compatible laser toner cartridge verified visually; reference CE285A from filename and legacy export notes",
+      "issues": [
+        "Confirm compatible printer model before quotation; page yield not recorded."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-laptop-spares-components",
+    "slug": "laptop-spares-components",
+    "category": "components-upgrades",
+    "subcategory": "Replacement parts",
+    "manufacturer": "Multi-brand",
+    "model": null,
+    "name": "Laptop Replacement Spares & Components",
+    "description": "Screens · batteries · keyboards · fans · drives",
+    "specifications": {
+      "Range": "Screens, batteries, keyboards, cooling fans and internal assemblies",
+      "Scope": "Laptop and desktop replacement parts"
+    },
+    "images": [
+      {
+        "src": "/assets/products/laptop-spares-components-1000.webp",
+        "srcSet": "/assets/products/laptop-spares-components-320.webp 286w, /assets/products/laptop-spares-components-640.webp 572w, /assets/products/laptop-spares-components-1000.webp 893w",
+        "width": 893,
+        "height": 1000,
+        "alt": "Laptop Replacement Spares & Components — historical catalogue illustration"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=664",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §10 (/?page_id=664); visual inspection of products/laptop.jpg",
+      "verification": "Exploded laptop replacement components diagram verified visually",
+      "issues": [
+        "Illustrative spares range; exact laptop brand, model and part number must be confirmed on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-synology-rs1221-plus",
+    "slug": "synology-rs1221-plus",
+    "category": "servers-storage",
+    "subcategory": "NAS appliances",
+    "manufacturer": "Synology",
+    "model": "RS1221+",
+    "name": "RackStation RS1221+ NAS",
+    "description": "8-bay · 2U rackmount NAS",
+    "specifications": {
+      "Drive bays": "8-bay",
+      "Form factor": "2U rackmount"
+    },
+    "images": [
+      {
+        "src": "/assets/products/synology-rs1221-plus-1000.webp",
+        "srcSet": "/assets/products/synology-rs1221-plus-320.webp 320w, /assets/products/synology-rs1221-plus-640.webp 640w, /assets/products/synology-rs1221-plus-1000.webp 1000w",
+        "width": 1000,
+        "height": 204,
+        "alt": "RackStation RS1221+ NAS — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 6); visual inspection of site/heading.png",
+      "verification": "Synology branding and model RS1221+ read directly from chassis front panel photograph",
+      "issues": [
+        "Drive population, memory configuration and power supply variant require confirmation on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-lenovo-c20-aio",
+    "slug": "lenovo-c20-aio",
+    "category": "computers-laptops",
+    "subcategory": "Desktops",
+    "manufacturer": "Lenovo",
+    "model": "C20",
+    "name": "C20 All-in-One Desktop",
+    "description": "All-in-One · non-touch · keyboard & mouse",
+    "specifications": {
+      "Form factor": "All-in-One desktop",
+      "Display": "Non-touch",
+      "Included peripherals": "Keyboard and mouse"
+    },
+    "images": [
+      {
+        "src": "/assets/products/lenovo-c20-aio-1000.webp",
+        "srcSet": "/assets/products/lenovo-c20-aio-320.webp 310w, /assets/products/lenovo-c20-aio-640.webp 621w, /assets/products/lenovo-c20-aio-1000.webp 970w",
+        "width": 970,
+        "height": 1000,
+        "alt": "C20 All-in-One Desktop — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.3; visual inspection of site/c20_black_non-touch.jpg",
+      "verification": "Lenovo branding and All-in-One desktop with keyboard and mouse verified visually; C20 model from legacy filename",
+      "issues": [
+        "Legacy platform; confirm current all-in-one desktop equivalent, processor, RAM and storage specification on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-lenovo-thinksystem-range",
+    "slug": "lenovo-thinksystem-range",
+    "category": "servers-storage",
+    "subcategory": "Tower & rack servers",
+    "manufacturer": "Lenovo",
+    "model": "ThinkSystem",
+    "name": "ThinkSystem Tower & Rack Servers",
+    "description": "Tower and rackmount enterprise servers",
+    "specifications": {
+      "Series": "Lenovo ThinkSystem",
+      "Form factors": "Tower and rackmount"
+    },
+    "images": [
+      {
+        "src": "/assets/products/lenovo-thinksystem-range-1000.webp",
+        "srcSet": "/assets/products/lenovo-thinksystem-range-320.webp 320w, /assets/products/lenovo-thinksystem-range-640.webp 640w, /assets/products/lenovo-thinksystem-range-1000.webp 1000w",
+        "width": 1000,
+        "height": 667,
+        "alt": "ThinkSystem Tower & Rack Servers — historical catalogue graphic"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 1); visual inspection of site/image_2020_12_04T13_44_48_784Z.png",
+      "verification": "Lenovo ThinkSystem tower and rackmount server lineup verified visually",
+      "issues": [
+        "Representative lineup graphic; confirm exact server model, processor, memory and drive bays on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-enterprise-storage-drives",
+    "slug": "enterprise-storage-drives",
+    "category": "servers-storage",
+    "subcategory": "Drives",
+    "manufacturer": "Multi-brand",
+    "model": null,
+    "name": "Enterprise HDD & SSD Storage Drives",
+    "description": "Enterprise HDDs · SAS drives · high-performance SSDs",
+    "specifications": {
+      "Drive types": "Enterprise HDD, SAS, SSD",
+      "Use": "Tower servers, rack servers and NAS systems"
+    },
+    "images": [
+      {
+        "src": "/assets/products/enterprise-storage-drives-1000.webp",
+        "srcSet": "/assets/products/enterprise-storage-drives-320.webp 320w, /assets/products/enterprise-storage-drives-640.webp 640w, /assets/products/enterprise-storage-drives-1000.webp 1000w",
+        "width": 1000,
+        "height": 500,
+        "alt": "Enterprise HDD & SSD Storage Drives — historical catalogue graphic"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 7); visual inspection of site/Enterprise-Server-Storage-Drives.png",
+      "verification": "Illustrative enterprise HDD and SSD storage range graphic verified visually",
+      "issues": [
+        "Illustrative range listing; confirm exact brand, interface (SATA/SAS/NVMe), capacity and server compatibility on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-network-switch-cabling-kit",
+    "slug": "network-switch-cabling-kit",
+    "category": "networking",
+    "subcategory": "Switches & cabling",
+    "manufacturer": "Multi-brand",
+    "model": null,
+    "name": "24-Port Network Switches & Cabling",
+    "description": "24-port switches · access points · structured cabling",
+    "specifications": {
+      "Ports": "24-port rackmount Ethernet switch",
+      "Scope": "Switches, access points and Ethernet patch cabling"
+    },
+    "images": [
+      {
+        "src": "/assets/products/network-switch-cabling-kit-1000.webp",
+        "srcSet": "/assets/products/network-switch-cabling-kit-320.webp 320w, /assets/products/network-switch-cabling-kit-640.webp 640w, /assets/products/network-switch-cabling-kit-1000.webp 1000w",
+        "width": 1000,
+        "height": 500,
+        "alt": "24-Port Network Switches & Cabling — historical catalogue graphic"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 3) & §6.4; visual inspection of site/Modern-Network-Switch-with-Blue-Ethernet-Cable.png",
+      "verification": "Illustrative 24-port Ethernet switch, ceiling access point and patch cable graphic verified visually",
+      "issues": [
+        "Illustrative range listing; confirm managed/unmanaged ports, PoE budget and cable category on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-ethernet-patch-cables",
+    "slug": "ethernet-patch-cables",
+    "category": "accessories-peripherals",
+    "subcategory": "Cables & adapters",
+    "manufacturer": "Generic",
+    "model": null,
+    "name": "Ethernet Network Patch Cables",
+    "description": "RJ45 Ethernet patch leads · assorted lengths & colours",
+    "specifications": {
+      "Connector": "RJ45 Ethernet",
+      "Use": "Workstation, switch and structured cabling connections"
+    },
+    "images": [
+      {
+        "src": "/assets/products/ethernet-patch-cables-1000.webp",
+        "srcSet": "/assets/products/ethernet-patch-cables-320.webp 320w, /assets/products/ethernet-patch-cables-640.webp 500w",
+        "width": 500,
+        "height": 500,
+        "alt": "Ethernet Network Patch Cables — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §6.4 & §13; visual inspection of site/network-cables.png",
+      "verification": "RJ45 Ethernet patch cables verified visually from legacy export",
+      "issues": [
+        "Confirm cable category (Cat5e/Cat6) and required length on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-dahua-cctv-cameras",
+    "slug": "dahua-cctv-cameras",
+    "category": "cctv-surveillance",
+    "subcategory": "Cameras",
+    "manufacturer": "Dahua",
+    "model": null,
+    "name": "CCTV Bullet, Dome & PTZ Cameras",
+    "description": "Indoor and outdoor IP & PTZ surveillance cameras",
+    "specifications": {
+      "Camera types": "Bullet, dome/turret, PTZ",
+      "Use": "Commercial and residential surveillance"
+    },
+    "images": [
+      {
+        "src": "/assets/products/dahua-cctv-cameras-1000.webp",
+        "srcSet": "/assets/products/dahua-cctv-cameras-320.webp 320w, /assets/products/dahua-cctv-cameras-640.webp 640w, /assets/products/dahua-cctv-cameras-1000.webp 709w",
+        "width": 709,
+        "height": 309,
+        "alt": "CCTV Bullet, Dome & PTZ Cameras — historical catalogue photograph"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 8) & §4.3; visual inspection of partners/Dahua-surveillance.png",
+      "verification": "Dahua branding and bullet, dome and PTZ camera types verified visually",
+      "issues": [
+        "Exact camera models, resolution, NVR channels and storage must be confirmed on enquiry."
+      ]
+    },
+    "availability": "confirm-on-enquiry",
+    "historical": true
+  },
+  {
+    "id": "sc-eset-endpoint-security",
+    "slug": "eset-endpoint-security",
+    "category": "software-licensing",
+    "subcategory": "Licences",
+    "manufacturer": "ESET",
+    "model": "Endpoint Security",
+    "name": "ESET Endpoint Security",
+    "description": "Business endpoint protection · centralised management",
+    "specifications": {
+      "Edition": "ESET Endpoint Security",
+      "Features": "Antivirus & Antimalware, Ransomware Protection, Firewall, Web Protection, Centralised Management"
+    },
+    "images": [
+      {
+        "src": "/assets/products/eset-endpoint-security-1000.webp",
+        "srcSet": "/assets/products/eset-endpoint-security-320.webp 320w, /assets/products/eset-endpoint-security-640.webp 640w, /assets/products/eset-endpoint-security-1000.webp 1000w",
+        "width": 1000,
+        "height": 667,
+        "alt": "ESET Endpoint Security — historical catalogue graphic"
+      }
+    ],
+    "provenance": {
+      "sourceUrl": "https://www.scantop.co.zw/?page_id=1086",
+      "evidence": "OLD_SCANTOP-WEBSITE-CONTENT.md §4.1 (slide 4) & §6.1; visual inspection of partners/ESET-Endpoint-Security-Shield-and-Box.png",
+      "verification": "Product title and included security features read directly from legacy product box graphic",
+      "issues": [
+        "Endpoint count, operating systems and subscription term must be specified on enquiry."
       ]
     },
     "availability": "confirm-on-enquiry",

@@ -13,6 +13,13 @@ export default {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
+			brand: {
+				porcelain: '#FFFDFA',
+				mineral: '#EAE5DC',
+				graphite: '#23272C',
+				signal: '#E5322A',
+				slate: '#151B22'
+			},
   			surface: '#FFFDFA',
   			soft: '#F7F3EC',
   			mist: '#EFE9E0',

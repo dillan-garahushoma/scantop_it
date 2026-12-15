@@ -1,519 +1,384 @@
-import { useId, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import {
-  AlertTriangle,
-  CheckCircle2,
-  Clock,
-  Copy,
-  Download,
-  Mail,
-  MessageSquare,
-  Monitor,
-  Phone,
-  RotateCcw,
-  Users,
+  ArrowLeft, ArrowRight, BatteryCharging, Check, Copy, Download, Ellipsis, Laptop,
+  Mail, MessageCircle, Phone, Printer, Server, Video, Wifi,
 } from 'lucide-react';
-import Stepper02 from '@/components/ui/stepper-02';
-import { getProduct } from '@/lib/catalogue';
-import { enquiryPayload, enquiryText, validateEnquiry } from '@/lib/enquiry-model';
+import SupportContextPanel from './SupportContextPanel';
+import { supportRequestText, validateSupportRequest } from '@/lib/enquiry-model';
 import { CONTACT } from '@/lib/site-data';
 
-export const SUPPORT_STEPS = [
+const STEPS = [
   {
-    id: 1,
-    value: 'fault',
-    title: 'Fault details',
-    shortTitle: 'Fault',
-    description: 'Device & symptoms',
+    label: 'Equipment',
+    question: 'What needs attention?',
+    description: 'Choose the equipment or system you need help with.',
   },
   {
-    id: 2,
-    value: 'impact',
-    title: 'Timing & impact',
-    shortTitle: 'Impact',
-    description: 'When & severity',
+    label: 'Impact',
+    question: 'How is it affecting you?',
+    description: 'This helps us understand how urgently you need assistance.',
   },
   {
-    id: 3,
-    value: 'contact',
-    title: 'Contact & reply',
-    shortTitle: 'Reply',
-    description: 'How to reach you',
+    label: 'Contact',
+    question: 'How can we reach you?',
+    description: 'Leave your contact details and let our team take it from here.',
   },
 ];
 
-const SUPPORT_STARTED_OPTIONS = [
-  { value: 'Today', label: 'Today' },
-  { value: 'In the last few days', label: 'Last few days' },
-  { value: 'This week', label: 'This week' },
-  { value: 'Longer than a week', label: 'Over a week' },
-  { value: 'It has been intermittent', label: 'Intermittent' },
+const EQUIPMENT = [
+  { label: 'Computer or laptop', Icon: Laptop },
+  { label: 'Internet or network', Icon: Wifi },
+  { label: 'Printer or scanner', Icon: Printer },
+  { label: 'Server or storage', Icon: Server },
+  { label: 'Security or CCTV', Icon: Video },
+  { label: 'Power or UPS', Icon: BatteryCharging },
 ];
 
-const SUPPORT_IMPACT_OPTIONS = [
-  {
-    value: 'One device or person',
-    label: 'One device or person',
-    note: 'Single workstation or user',
-    Icon: Monitor,
-  },
-  {
-    value: 'Several people',
-    label: 'Several people',
-    note: 'Shared network or team workflow',
-    Icon: Users,
-  },
-  {
-    value: 'Work has stopped',
-    label: 'Work has stopped',
-    note: 'Critical disruption — call directly',
-    Icon: AlertTriangle,
-  },
+const IMPACT = [
+  { label: "I can't work at all", description: 'The problem has stopped my work.' },
+  { label: "It's disrupting my work", description: 'Things are working, but not properly.' },
+  { label: 'It needs attention', description: 'I can still work for now.' },
+  { label: "I'm not sure", description: "I'd like someone to take a look." },
 ];
 
-const REPLY_OPTIONS = [
-  { value: 'email', label: 'Email', note: 'Written reply', Icon: Mail },
-  { value: 'phone', label: 'Phone call', note: 'Direct voice call', Icon: Phone },
-  { value: 'whatsapp', label: 'WhatsApp', note: 'Quick message', Icon: MessageSquare },
+const METHODS = [
+  { value: 'whatsapp', label: 'WhatsApp', contactLabel: 'WhatsApp number', Icon: MessageCircle },
+  { value: 'phone', label: 'Phone', contactLabel: 'Phone number', Icon: Phone },
+  { value: 'email', label: 'Email', contactLabel: 'Email address', Icon: Mail },
 ];
 
 const INITIAL_FORM = {
-  name: '',
-  organisation: '',
-  email: '',
-  phone: '',
-  preferred: 'email',
-  device: '',
-  startedAt: '',
-  impact: '',
-  teamSize: '',
-  locations: '',
-  message: '',
+  equipment: '', impact: '', name: '', organisation: '', preferred: 'whatsapp',
+  email: '', phone: '', note: '',
 };
 
-const STEP_FIELDS = {
-  0: ['device', 'message'],
-  1: [],
-  2: ['name', 'organisation', 'email', 'phone', 'preferred'],
-};
-
-function fieldStepIndex(key) {
-  return STEP_FIELDS[0].includes(key) ? 0 : 2;
+function SupportChoice({ label, description, Icon, selected, onSelect, quiet = false }) {
+  return (
+    <button
+      type="button"
+      className={'support-choice' + (quiet ? ' support-choice-quiet' : '')}
+      aria-pressed={selected}
+      onClick={onSelect}
+      onKeyDown={(event) => {
+        if (event.repeat && (event.key === 'Enter' || event.key === ' ')) event.preventDefault();
+      }}
+    >
+      {Icon && <Icon className="support-choice-icon" strokeWidth={1.65} aria-hidden="true" />}
+      <span>
+        <strong>{label}</strong>
+        {description && <small>{description}</small>}
+      </span>
+      {selected ? <Check className="support-choice-mark" size={17} aria-hidden="true" /> :
+        <ArrowRight className="support-choice-mark" size={17} aria-hidden="true" />}
+    </button>
+  );
 }
 
-export default function SupportForm({ onProgressChange }) {
-  const prefix = useId().replace(/:/g, '');
-  const [form, setForm] = useState(INITIAL_FORM);
-  const [activeStep, setActiveStep] = useState(0);
-  const [maxStep, setMaxStep] = useState(0);
-  const [errors, setErrors] = useState({});
-  const [review, setReview] = useState(false);
+function SupportField({ id, name, label, value, onChange, error, type = 'text', required = false, autoComplete, maxLength = 200 }) {
+  const inputProps = {
+    id, name, value, required, autoComplete, maxLength,
+    onChange: (event) => onChange(name, event.target.value),
+    'aria-invalid': error ? true : undefined,
+    'aria-describedby': error ? id + '-error' : undefined,
+    className: 'field',
+  };
+
+  return (
+    <div className="support-field">
+      <label htmlFor={id}>{label}{!required && <span> (optional)</span>}</label>
+      {type === 'textarea' ? <textarea {...inputProps} rows={2} /> : <input {...inputProps} type={type} />}
+      {error && <p id={id + '-error'} className="field-error">{error}</p>}
+    </div>
+  );
+}
+
+function PreparedRequest({ text, headingRef, headingId, onEdit, onReset }) {
   const [copyStatus, setCopyStatus] = useState('');
-  const summaryRef = useRef(null);
-  const reviewHeadingRef = useRef(null);
 
-  const payload = enquiryPayload(form, { intent: 'support', sourcePage: 'support' }, getProduct);
-  const summaryText = enquiryText(payload);
-
-  const notifyProgress = (nextForm, nextStep, nextReview) => {
-    onProgressChange?.({ form: nextForm, activeStep: nextStep, review: nextReview });
-  };
-
-  const setFieldValue = (key, value) => {
-    const nextForm = { ...form, [key]: value };
-    setForm(nextForm);
-    setReview(false);
-    setCopyStatus('');
-    if (errors[key] || (key === 'preferred' && (errors.email || errors.phone))) {
-      setErrors((prev) => {
-        const copy = { ...prev };
-        delete copy[key];
-        if (key === 'preferred') {
-          delete copy.email;
-          delete copy.phone;
-        }
-        return copy;
-      });
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopyStatus('Summary copied.');
+    } catch {
+      setCopyStatus('Copy was unavailable. You can save the text summary instead.');
     }
-    notifyProgress(nextForm, activeStep, false);
   };
 
-  const toggleOption = (key, value) => {
-    setFieldValue(key, form[key] === value ? '' : value);
-  };
-
-  const goToStep = (nextIdx) => {
-    setErrors({});
-    setActiveStep(nextIdx);
-    notifyProgress(form, nextIdx, review);
-  };
-
-  const focusField = (key) => {
-    const targetStep = fieldStepIndex(key);
-    if (targetStep !== activeStep) {
-      setActiveStep(targetStep);
-      notifyProgress(form, targetStep, false);
-    }
-    setTimeout(() => {
-      document.getElementById(`${prefix}-${key}`)?.focus();
-    }, 220);
-  };
-
-  const handleContinue = () => {
-    const allErrors = validateEnquiry(form, 'support');
-    const stepKeys = STEP_FIELDS[activeStep] || [];
-    const stepErrors = {};
-    for (const key of stepKeys) {
-      if (allErrors[key]) stepErrors[key] = allErrors[key];
-    }
-
-    if (Object.keys(stepErrors).length > 0) {
-      setErrors(stepErrors);
-      requestAnimationFrame(() => summaryRef.current?.focus());
-      return;
-    }
-
-    setErrors({});
-    const nextStep = Math.min(activeStep + 1, SUPPORT_STEPS.length - 1);
-    const nextMax = Math.max(maxStep, nextStep);
-    setActiveStep(nextStep);
-    setMaxStep(nextMax);
-    notifyProgress(form, nextStep, false);
-  };
-
-  const handleBack = () => {
-    if (activeStep <= 0) return;
-    const prevStep = activeStep - 1;
-    setErrors({});
-    setActiveStep(prevStep);
-    notifyProgress(form, prevStep, false);
-  };
-
-  const handleSubmit = (event) => {
-    event?.preventDefault?.();
-    if (activeStep < SUPPORT_STEPS.length - 1) {
-      handleContinue();
-      return;
-    }
-
-    const found = validateEnquiry(form, 'support');
-    setErrors(found);
-    if (Object.keys(found).length > 0) {
-      setReview(false);
-      const firstErrorKey = Object.keys(found)[0];
-      const errStep = fieldStepIndex(firstErrorKey);
-      if (errStep !== activeStep) {
-        setActiveStep(errStep);
-      }
-      notifyProgress(form, errStep, false);
-      requestAnimationFrame(() => summaryRef.current?.focus());
-      return;
-    }
-
-    setReview(true);
-    notifyProgress(form, activeStep, true);
-    requestAnimationFrame(() => reviewHeadingRef.current?.focus());
-  };
-
-  const handleDownload = () => {
-    const blob = new Blob([summaryText], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const anchor = document.createElement('a');
-    anchor.href = url;
-    anchor.download = 'scantop-fault-report-unsent.txt';
-    anchor.click();
+  const download = () => {
+    const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'scantop-support-request-unsent.txt';
+    link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
 
-  const handleCopy = async () => {
-    setCopyStatus('Copying summary…');
-    try {
-      await navigator.clipboard.writeText(summaryText);
-      setCopyStatus('Copied. Share it via WhatsApp, email, or phone.');
-    } catch {
-      setCopyStatus('Copy was unavailable. Save the text summary instead.');
-    }
-  };
-
-  const handleReset = () => {
-    setForm(INITIAL_FORM);
-    setErrors({});
-    setActiveStep(0);
-    setMaxStep(0);
-    setReview(false);
-    setCopyStatus('');
-    notifyProgress(INITIAL_FORM, 0, false);
-  };
-
-  const renderField = (key, label, { type = 'text', hint = '', required = false, autoComplete } = {}) => {
-    const id = `${prefix}-${key}`;
-    const describedBy = [hint && `${id}-hint`, errors[key] && `${id}-error`].filter(Boolean).join(' ') || undefined;
-    const sharedProps = {
-      id,
-      name: key,
-      value: form[key],
-      onChange: (event) => setFieldValue(key, event.target.value),
-      required,
-      'aria-invalid': Boolean(errors[key]),
-      'aria-describedby': describedBy,
-      className: 'field',
-    };
-
-    return (
-      <div className={`request-field field-${key}`}>
-        <label htmlFor={id}>
-          {label} <span>{required ? '(required)' : '(optional)'}</span>
-        </label>
-        {type === 'textarea' ? (
-          <textarea {...sharedProps} rows={4} maxLength={5000} />
-        ) : (
-          <input
-            {...sharedProps}
-            type={type}
-            autoComplete={autoComplete}
-            maxLength={key === 'phone' ? 30 : key === 'email' ? 254 : 200}
-          />
-        )}
-        {hint && (
-          <p id={`${id}-hint`} className="field-hint">
-            {hint}
-          </p>
-        )}
-        {errors[key] && (
-          <p id={`${id}-error`} className="field-error">
-            {errors[key]}
-          </p>
-        )}
-      </div>
-    );
-  };
-
-  const errorBanner = Object.keys(errors).length > 0 && (
-    <div className="form-error-summary mb-5" role="alert" tabIndex={-1} ref={summaryRef}>
-      <h3>Check these details</h3>
-      <ul>
-        {Object.entries(errors).map(([key, message]) => (
-          <li key={key}>
-            <a
-              href={`#${prefix}-${key}`}
-              onClick={(e) => {
-                e.preventDefault();
-                focusField(key);
-              }}
-            >
-              {message}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-
-  const renderStepContent = (_step, idx) => {
-    if (idx === 0) {
-      return (
-        <div className="support-step-fields">
-          {errorBanner}
-          <div className="space-y-5">
-            {renderField('device', 'Device or system affected', {
-              required: true,
-              hint: 'For example, the office Wi-Fi, HP laser printer, or your laptop model.',
-            })}
-            {renderField('message', 'What is happening?', {
-              type: 'textarea',
-              required: true,
-              hint: 'Describe the symptoms, exact error wording and anything that changed recently. Do not include passwords.',
-            })}
-          </div>
-        </div>
-      );
-    }
-
-    if (idx === 1) {
-      return (
-        <div className="support-step-fields space-y-6">
-          <div className="visual-option-group mt-0">
-            <span className="visual-option-label" id={`${prefix}-startedAt-label`}>
-              When did it begin? <span>(optional)</span>
-            </span>
-            <div className="visual-chip-grid" role="group" aria-labelledby={`${prefix}-startedAt-label`}>
-              {SUPPORT_STARTED_OPTIONS.map((opt) => (
-                <button
-                  key={opt.value}
-                  type="button"
-                  className={`visual-chip${form.startedAt === opt.value ? ' is-selected' : ''}`}
-                  aria-pressed={form.startedAt === opt.value}
-                  onClick={() => toggleOption('startedAt', opt.value)}
-                >
-                  <Clock size={15} strokeWidth={1.75} aria-hidden="true" />
-                  <span>{opt.label}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div className="visual-option-group mt-0">
-            <span className="visual-option-label" id={`${prefix}-impact-label`}>
-              Effect on work <span>(optional)</span>
-            </span>
-            <div className="visual-card-grid" role="group" aria-labelledby={`${prefix}-impact-label`}>
-              {SUPPORT_IMPACT_OPTIONS.map(({ value, label, note, Icon }) => (
-                <button
-                  key={value}
-                  type="button"
-                  className={`visual-choice-card${form.impact === value ? ' is-selected' : ''}${value === 'Work has stopped' ? ' is-critical' : ''}`}
-                  aria-pressed={form.impact === value}
-                  onClick={() => toggleOption('impact', value)}
-                >
-                  <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
-                  <span>
-                    <strong>{label}</strong>
-                    <small>{note}</small>
-                  </span>
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {form.impact === 'Work has stopped' && (
-            <p className="field-guidance support-critical-note">
-              If work has stopped, call{' '}
-              <a href={CONTACT.landlineHref}>{CONTACT.landline}</a> or message us on{' '}
-              <a href={CONTACT.whatsappHref} target="_blank" rel="noreferrer">
-                WhatsApp
-              </a>{' '}
-              right away rather than waiting on a written report.
-            </p>
-          )}
-        </div>
-      );
-    }
-
-    return (
-      <div className="support-step-fields space-y-5">
-        {errorBanner}
-        <div className="request-field-pair">
-          {renderField('name', 'Your name', { required: true, autoComplete: 'name' })}
-          {renderField('organisation', 'Organisation', { autoComplete: 'organization' })}
-          {renderField('email', 'Email', {
-            type: 'email',
-            autoComplete: 'email',
-            required: form.preferred === 'email',
-            hint: 'Provide email or a phone number.',
-          })}
-          {renderField('phone', 'Phone / WhatsApp', {
-            type: 'tel',
-            autoComplete: 'tel',
-            required: form.preferred !== 'email',
-            hint: 'Include your country code.',
-          })}
-        </div>
-
-        <div className="visual-option-group mt-0">
-          <span className="visual-option-label" id={`${prefix}-preferred-label`}>
-            Preferred reply method <span>(required)</span>
-          </span>
-          <div className="visual-card-grid" role="radiogroup" aria-labelledby={`${prefix}-preferred-label`}>
-            {REPLY_OPTIONS.map(({ value, label, note, Icon }) => (
-              <button
-                key={value}
-                type="button"
-                role="radio"
-                aria-checked={form.preferred === value}
-                className={`visual-choice-card${form.preferred === value ? ' is-selected' : ''}`}
-                onClick={() => setFieldValue('preferred', value)}
-              >
-                <Icon size={18} strokeWidth={1.75} aria-hidden="true" />
-                <span>
-                  <strong>{label}</strong>
-                  <small>{note}</small>
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <p className="field-hint">
-          Form details stay in this page until you leave.{' '}
-          <Link to="/privacy">Read the privacy notice</Link>.
-        </p>
-      </div>
-    );
-  };
-
-  const reviewContent = (
-    <section className="support-review-panel" aria-labelledby={`${prefix}-review`}>
-      <div className="flex items-start gap-3">
-        <CheckCircle2 className="mt-1 size-6 shrink-0 text-[#c4241d]" strokeWidth={2} aria-hidden="true" />
-        <div>
-          <h3 id={`${prefix}-review`} ref={reviewHeadingRef} tabIndex={-1} className="font-heading text-[21px] font-semibold leading-tight text-[#23272c]">
-            Fault report ready — unsent
-          </h3>
-          <p className="mt-2 text-[15px] leading-relaxed text-[#5c6168]">
-            Prepared locally from your details. Copy or save this summary before sharing it with Scantop via WhatsApp, email, or phone.
-          </p>
-        </div>
-      </div>
-
-      <pre className="support-review-pre">{summaryText}</pre>
-
-      <div className="support-review-actions">
-        <button type="button" className="v2-pill v2-primary" onClick={handleCopy}>
-          <Copy size={16} strokeWidth={2} aria-hidden="true" />
-          <span>Copy summary</span>
-        </button>
-        <button type="button" className="v2-pill" onClick={handleDownload}>
-          <Download size={16} strokeWidth={2} aria-hidden="true" />
-          <span>Save text summary</span>
-        </button>
-        <button
-          type="button"
-          className="plain-action"
-          onClick={() => {
-            setReview(false);
-            notifyProgress(form, activeStep, false);
-            requestAnimationFrame(() => document.getElementById(`${prefix}-name`)?.focus());
-          }}
-        >
-          Edit details
-        </button>
-        <button type="button" className="plain-action inline-flex items-center gap-1.5" onClick={handleReset}>
-          <RotateCcw size={14} strokeWidth={2} aria-hidden="true" />
-          <span>New report</span>
-        </button>
-      </div>
-
-      <p role="status" className="mt-3 min-h-[22px] text-sm font-medium text-[#23272c]">
-        {copyStatus}
+  return (
+    <>
+      <h2 id={headingId} ref={headingRef} tabIndex={-1}>Request prepared</h2>
+      <p className="support-step-description support-share-note">
+        Your request is still unsent. Copy or save it, then share it with Scantop by{' '}
+        <a href={CONTACT.whatsappHref} target="_blank" rel="noreferrer">WhatsApp</a> or{' '}
+        <a href={'mailto:' + CONTACT.salesEmail}>email</a>.
       </p>
-    </section>
+      <pre className="support-prepared-text" tabIndex={0} role="region" aria-label="Prepared support summary">{text}</pre>
+      <div className="support-prepared-actions">
+        <button type="button" className="v2-pill v2-primary" onClick={copy}>
+          <Copy size={16} aria-hidden="true" /> Copy summary
+        </button>
+        <button type="button" className="v2-pill" onClick={download}>
+          <Download size={16} aria-hidden="true" /> Save text summary
+        </button>
+      </div>
+      <p className="support-copy-status" role="status">{copyStatus}</p>
+      <div className="support-prepared-actions">
+        <button type="button" className="support-back" onClick={onEdit}>
+          <ArrowLeft size={16} aria-hidden="true" /> Edit details
+        </button>
+        <button type="button" className="support-back" onClick={onReset}>New request</button>
+      </div>
+    </>
   );
+}
+
+export default function SupportForm() {
+  const prefix = useId();
+  const headingId = prefix + '-heading';
+  const [form, setForm] = useState(INITIAL_FORM);
+  const [activeStep, setActiveStep] = useState(0);
+  const [direction, setDirection] = useState('');
+  const [errors, setErrors] = useState({});
+  const [preparedText, setPreparedText] = useState('');
+  const advanceTimer = useRef(null);
+  const headingRef = useRef(null);
+  const formRef = useRef(null);
+  const shouldFocusHeading = useRef(false);
+
+  useEffect(() => () => window.clearTimeout(advanceTimer.current), []);
+
+  useLayoutEffect(() => {
+    if (!shouldFocusHeading.current) return;
+    shouldFocusHeading.current = false;
+    const heading = headingRef.current;
+    heading.focus({ preventScroll: true });
+
+    const intake = formRef.current.parentElement;
+    const topInset = parseFloat(window.getComputedStyle(intake).scrollMarginTop);
+    const bounds = heading.getBoundingClientRect();
+    if (bounds.top < topInset || bounds.bottom > window.innerHeight) {
+      intake.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+  }, [activeStep, preparedText]);
+
+  const goToStep = (next) => {
+    window.clearTimeout(advanceTimer.current);
+    advanceTimer.current = null;
+    shouldFocusHeading.current = true;
+    setDirection(next < activeStep ? 'back' : 'forward');
+    setActiveStep(next);
+    setErrors({});
+    setPreparedText('');
+  };
+
+  const selectAndAdvance = (key, value) => {
+    if (advanceTimer.current !== null) return;
+    setForm((current) => ({ ...current, [key]: value }));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    advanceTimer.current = window.setTimeout(() => goToStep(activeStep + 1), reduceMotion ? 0 : 125);
+  };
+
+  const setField = (key, value) => {
+    setForm((current) => ({ ...current, [key]: value }));
+    setErrors((current) => {
+      if (key === 'preferred') return { ...current, phone: undefined, email: undefined };
+      return current[key] ? { ...current, [key]: undefined } : current;
+    });
+  };
+
+  const submit = (event) => {
+    event.preventDefault();
+    if (activeStep !== 2 || preparedText) return;
+    const validation = validateSupportRequest(form);
+    const contactKey = form.preferred === 'email' ? 'email' : 'phone';
+    setErrors(validation);
+    if (validation.equipment || validation.impact) {
+      goToStep(validation.equipment ? 0 : 1);
+      return;
+    }
+    const invalidField = ['name', contactKey].find((key) => validation[key]);
+    if (invalidField) {
+      requestAnimationFrame(() => document.getElementById(prefix + '-' + invalidField)?.focus());
+      return;
+    }
+    shouldFocusHeading.current = true;
+    setDirection('forward');
+    setPreparedText(supportRequestText(form));
+  };
+
+  const field = (name, label, props = {}) => (
+    <SupportField
+      id={prefix + '-' + name}
+      name={name}
+      label={label}
+      value={form[name]}
+      onChange={setField}
+      error={errors[name]}
+      {...props}
+    />
+  );
+
+  const { question, description } = STEPS[activeStep];
+  const method = METHODS.find(({ value }) => value === form.preferred);
+  const isEmail = form.preferred === 'email';
 
   return (
-    <div className="support-stepper-form">
-      <div className="support-form-intro">
-        <h2>Describe the fault.</h2>
-        <p className="fault-intro">
-          Follow the three steps below. Exact error wording helps our technicians; passwords are never needed.
-        </p>
-      </div>
+    <>
+      <form
+        ref={formRef}
+        className="support-form"
+        aria-labelledby={headingId}
+        noValidate
+        onSubmit={submit}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' && event.target.tagName === 'INPUT') event.preventDefault();
+        }}
+      >
+        <nav className="support-progress" aria-label="Support request progress">
+          <ol>
+            {STEPS.map(({ label }, index) => (
+              <li
+                key={label}
+                aria-current={index === activeStep ? 'step' : undefined}
+                className={index < activeStep ? 'is-complete' : undefined}
+              >
+                {index < activeStep ? (
+                  <button type="button" onClick={() => goToStep(index)}>
+                    <Check size={13} strokeWidth={2.25} aria-hidden="true" /> {label}
+                  </button>
+                ) : <span>{label}</span>}
+              </li>
+            ))}
+          </ol>
+        </nav>
 
-      <form noValidate onSubmit={handleSubmit}>
-        <Stepper02
-          embedded
-          steps={SUPPORT_STEPS}
-          activeStep={activeStep}
-          maxReachableStep={maxStep}
-          onStepChange={goToStep}
-          onNext={handleContinue}
-          onBack={handleBack}
-          onSubmit={handleSubmit}
-          submitLabel="Prepare fault report"
-          renderStep={renderStepContent}
-          isComplete={review}
-          completeContent={reviewContent}
-        />
+        <div className="support-step" key={preparedText ? 'prepared' : activeStep} data-direction={direction}>
+          {preparedText ? (
+            <PreparedRequest
+              text={preparedText}
+              headingRef={headingRef}
+              headingId={headingId}
+              onEdit={() => goToStep(2)}
+              onReset={() => {
+                setForm(INITIAL_FORM);
+                goToStep(0);
+              }}
+            />
+          ) : (
+            <>
+              <h2 id={headingId} ref={headingRef} tabIndex={-1}>{question}</h2>
+              <p className="support-step-description">{description}</p>
+
+              {activeStep === 0 && (
+                <div role="group" aria-labelledby={headingId} className="support-equipment">
+                  {EQUIPMENT.map((option) => (
+                    <SupportChoice
+                      key={option.label}
+                      {...option}
+                      selected={form.equipment === option.label}
+                      onSelect={() => selectAndAdvance('equipment', option.label)}
+                    />
+                  ))}
+                  <SupportChoice
+                    label="Something else"
+                    Icon={Ellipsis}
+                    quiet
+                    selected={form.equipment === 'Something else'}
+                    onSelect={() => selectAndAdvance('equipment', 'Something else')}
+                  />
+                </div>
+              )}
+
+              {activeStep === 1 && (
+                <div role="group" aria-labelledby={headingId} className="support-impact">
+                  {IMPACT.map((option) => (
+                    <SupportChoice
+                      key={option.label}
+                      {...option}
+                      selected={form.impact === option.label}
+                      onSelect={() => selectAndAdvance('impact', option.label)}
+                    />
+                  ))}
+                </div>
+              )}
+
+              {activeStep === 2 && (
+                <div className="support-contact">
+                  <div className="support-contact-names">
+                    {field('name', 'Full name', { required: true, autoComplete: 'name' })}
+                    {field('organisation', 'Company or organisation', { autoComplete: 'organization' })}
+                  </div>
+                  <fieldset className="support-methods">
+                    <legend>Preferred contact method</legend>
+                    <div className="support-method-options">
+                      {METHODS.map(({ value, label, Icon }) => (
+                        <label key={value}>
+                          <input
+                            type="radio"
+                            name="preferred"
+                            value={value}
+                            checked={form.preferred === value}
+                            onChange={() => setField('preferred', value)}
+                          />
+                          <Icon size={16} strokeWidth={1.75} aria-hidden="true" /> {label}
+                        </label>
+                      ))}
+                    </div>
+                  </fieldset>
+                  <div className="support-contact-details">
+                    {field(
+                      isEmail ? 'email' : 'phone',
+                      method.contactLabel,
+                      {
+                        type: isEmail ? 'email' : 'tel',
+                        autoComplete: isEmail ? 'email' : 'tel',
+                        maxLength: isEmail ? 254 : 30,
+                        required: true,
+                      },
+                    )}
+                    {field('note', 'Additional note', { type: 'textarea', maxLength: 5000 })}
+                  </div>
+                  <dl className="support-review" aria-label="Request summary">
+                    <div><dt>Equipment</dt><dd>{form.equipment}</dd></div>
+                    <div><dt>Impact</dt><dd>{form.impact}</dd></div>
+                    <div><dt>Reply via</dt><dd>{method.label}</dd></div>
+                  </dl>
+                </div>
+              )}
+
+              {activeStep > 0 && (
+                <div className="support-step-actions">
+                  <button type="button" className="support-back" onClick={() => goToStep(activeStep - 1)}>
+                    <ArrowLeft size={17} aria-hidden="true" /> Back
+                  </button>
+                  {activeStep === 2 && (
+                    <button type="submit" className="v2-pill v2-primary">
+                      Request technical support <ArrowRight size={16} aria-hidden="true" />
+                    </button>
+                  )}
+                </div>
+              )}
+
+              {activeStep === 2 && (
+                <p className="support-delivery-note">
+                  Prepares a summary for you to share. <Link to="/privacy">Privacy notice</Link>
+                </p>
+              )}
+            </>
+          )}
+        </div>
       </form>
-    </div>
+      <SupportContextPanel activeStep={activeStep} />
+    </>
   );
 }
