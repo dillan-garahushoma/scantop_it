@@ -64,7 +64,7 @@ export default function CategoryGrid() {
             <h3>{category.name}</h3>
             <p>{category.summary}</p>
             <ul className="equipment-types">{category.types.map(type => <li key={type.id}>{type.name}</li>)}</ul>
-            <Link to="/products/$categorySlug" params={{ categorySlug: category.slug }} className="text-action accent-action">
+            <Link to="/products/$categorySlug" params={{ categorySlug: category.slug }} className="v2-pill v2-primary hardware-category-action">
               Explore {SHORT_NAMES[index].toLowerCase()} <ArrowRight aria-hidden="true" size={18} />
             </Link>
           </div>

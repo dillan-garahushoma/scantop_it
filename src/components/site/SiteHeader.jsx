@@ -7,6 +7,7 @@ import Wordmark from "@/components/site/Wordmark";
 import { Image } from "@/components/ui/image";
 import { useQuote } from "@/lib/QuoteContext";
 import { CONTACT, PRODUCT_CATEGORIES, SERVICES } from "@/lib/site-data";
+import { serviceDetailsLink } from "@/lib/service-presentation";
 
 const SIMPLE_NAV = [
   { label: "Support", to: "/support" },
@@ -104,9 +105,6 @@ export default function SiteHeader() {
               </span>
             )}
           </button>
-          <Link to="/enquiry" search={{ intent: "quotation" }} className="header-enquiry hidden sm:inline-flex">
-            Request a quote <ArrowRight aria-hidden="true" size={15} strokeWidth={1.5} />
-          </Link>
           <Dialog.Trigger asChild>
           <button
             type="button"
@@ -193,8 +191,7 @@ function ServicesMenu({ onNavigate }) {
         {SERVICES.map((s) => (
           <Link
             key={s.id}
-            to="/services"
-            hash={s.id}
+            {...serviceDetailsLink(s.id)}
             onClick={onNavigate}
             className="rounded-lg px-3 py-2.5 transition-colors hover:bg-soft"
           >
@@ -250,7 +247,7 @@ function MobileMenu({ onClose, onQuote, count }) {
           <ul className="mt-3 grid gap-1 border-b border-line pb-5">
             {SERVICES.map((s) => (
               <li key={s.id}>
-                <Link to="/services" hash={s.id} onClick={onClose} className="block rounded-lg py-2 text-[15px] text-ink-soft">
+                <Link {...serviceDetailsLink(s.id)} onClick={onClose} className="block rounded-lg py-2 text-[15px] text-ink-soft">
                   {s.name}
                 </Link>
               </li>
@@ -268,9 +265,6 @@ function MobileMenu({ onClose, onQuote, count }) {
 
           <div className="mt-6 grid gap-2.5">
             <button type="button" onClick={onQuote} className="btn-secondary w-full">Quote list ({count})</button>
-            <Link to="/enquiry" search={{ intent: "quotation" }} onClick={onClose} className="btn-primary w-full">
-              Request a quote
-            </Link>
             <a href={CONTACT.whatsappHref} target="_blank" rel="noreferrer" className="btn-secondary w-full">
               <MessageCircle className="h-4 w-4" strokeWidth={1.75} /> WhatsApp Scantop
             </a>

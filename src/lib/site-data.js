@@ -1,6 +1,8 @@
 // FILE LOCATION IN THE SITE: src/lib/site-data.js
 // Grounded strictly in SCANTOP-PRODUCT-REQUIREMENTS.md.
 
+const belvedereSquarePin = encodeURIComponent("-17.8204599,31.0234708");
+
 export const CONTACT = {
   company: "Scantop IT Solutions",
   tagline: "Your IT Sales and Technical Solutions Trusted Partner!",
@@ -16,11 +18,27 @@ export const CONTACT = {
     "Belvedere, Harare, Zimbabwe",
   ],
   mapsHref:
-    "https://www.google.com/maps/search/?api=1&query=Belvedere+Square+Corner+Princess+and+Burton+Roads+Belvedere+Harare",
+    "https://www.google.com/maps/dir/?api=1&destination=" + belvedereSquarePin,
   mapEmbedHref:
-    "https://maps.google.com/maps?q=Belvedere%20Square%20Harare%20Zimbabwe&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "https://maps.google.com/maps?q=" + belvedereSquarePin + "&z=17&output=embed",
   hours: [
     { days: "Monday – Friday", time: "08:00 – 16:30" },
+  ],
+  socials: [
+    {
+      id: "facebook",
+      name: "Facebook",
+      label: "Scantop IT Solutions on Facebook",
+      handle: "Scantop I.T Solutions",
+      href: "https://web.facebook.com/p/Scantop-IT-Solutions-100089207623214/",
+    },
+    {
+      id: "x",
+      name: "X",
+      label: "Scantop IT Solutions (@Scantop_IT) on X",
+      handle: "@Scantop_IT",
+      href: "https://x.com/Scantop_IT",
+    },
   ],
 };
 
@@ -226,6 +244,20 @@ export const PRODUCT_CATEGORIES = [
   },
 ];
 
+/**
+ * @typedef {object} Service
+ * @property {import("./service-presentation.js").ServiceId} id
+ * @property {string} name
+ * @property {string} summary
+ * @property {string} image
+ * @property {string} imageAlt
+ * @property {boolean} recurring
+ * @property {string} challenge
+ * @property {string} response
+ * @property {string[]} outcomes
+ */
+
+/** @type {Service[]} */
 export const SERVICES = [
   {
     id: "support",
@@ -247,8 +279,10 @@ export const SERVICES = [
     id: "managed",
     name: "Managed IT Support",
     summary: "Ongoing IT support for organisations that need dependable day-to-day maintenance without an internal IT team.",
-    image: "/assets/services/managed.png",
-    imageAlt: "Managed IT support for office systems and workstations",
+    image: "/assets/services/service-managed-it-support.webp",
+    imageWidth: 1152,
+    imageHeight: 864,
+    imageAlt: "IT professional in an ivory blouse seated with a laptop in conversation with a colleague in a sunlit office",
     recurring: true,
     challenge: "Relying strictly on emergency call-outs leaves small and growing organisations vulnerable to recurring downtime.",
     response: "Work with Scantop either on a pay-as-you-go basis or through a recurring support arrangement with scope agreed in writing.",
@@ -279,8 +313,10 @@ export const SERVICES = [
     id: "surveillance",
     name: "CCTV & Surveillance",
     summary: "Camera system design, installation, configuration and remote viewing setup.",
-    image: "/assets/services/surveillance.png",
-    imageAlt: "CCTV security cameras for commercial and residential premises",
+    image: "/assets/services/service-cctv-surveillance.webp",
+    imageWidth: 1448,
+    imageHeight: 1086,
+    imageAlt: "Bullet security camera mounted beside a sunlit commercial office entrance",
     recurring: false,
     challenge: "Unplanned camera installations leave blind spots, unreliable recording or inaccessible remote feeds.",
     response: "Scantop designs, installs and configures CCTV systems with recording storage and remote viewing support.",
@@ -311,8 +347,10 @@ export const SERVICES = [
     id: "repair",
     name: "Computer Repairs & Maintenance",
     summary: "Hardware diagnostics, component replacements, SSD/RAM upgrades and software fixes.",
-    image: "/assets/services/repair.png",
-    imageAlt: "Computer hardware diagnostics, upgrades and maintenance",
+    image: "/assets/services/service-computer-repairs.webp",
+    imageWidth: 1152,
+    imageHeight: 864,
+    imageAlt: "Open graphite desktop computer chassis on a stone workbench beside a solid-state drive, memory modules, cooling fan and precision tool kit",
     recurring: false,
     challenge: "Slow workstations, failing drives or damaged components disrupt work unnecessarily when they can often be diagnosed and repaired.",
     response: "Bring affected laptops or desktops for diagnostics, component replacement, performance upgrades and software maintenance.",
@@ -327,8 +365,10 @@ export const SERVICES = [
     id: "cybersecurity",
     name: "Cybersecurity",
     summary: "Endpoint protection, antivirus licensing and network security configuration.",
-    image: "/assets/services/cybersecurity.png",
-    imageAlt: "Enterprise hardware firewall and secure modern office workstation",
+    image: "/assets/services/service-cybersecurity.webp",
+    imageWidth: 1448,
+    imageHeight: 1086,
+    imageAlt: "IT technician holding a tablet while inspecting network switches and cabling in a server rack",
     recurring: false,
     challenge: "Unprotected endpoints and outdated software expose business devices and data to avoidable threats.",
     response: "We supply and configure endpoint protection and network security tools, including ESET and Sophos solutions.",

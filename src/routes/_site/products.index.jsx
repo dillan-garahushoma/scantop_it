@@ -11,5 +11,10 @@ export const Route = createFileRoute('/_site/products/')({
       content: 'Browse historical equipment models, compare specifications and prepare a quotation request with Scantop in Harare.'
     }]
   }),
-  component: () => <Catalogue search={Route.useSearch()} />
+  component: ProductsCatalogue
 });
+
+function ProductsCatalogue() {
+  const search = Route.useSearch();
+  return <Catalogue search={search} />;
+}

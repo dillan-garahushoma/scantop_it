@@ -1,0 +1,308 @@
+#workplace {
+  padding-block: clamp(44px, 7vw, 88px);
+  background: var(--color-ivory);
+  scroll-margin-top: calc(var(--site-header-height) + 12px);
+}
+
+#workplace .shell { container-type: inline-size; }
+
+.workplace-intro {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  margin-block-end: clamp(29px, 4.3vw, 56px);
+  text-align: center;
+}
+
+.workplace-intro h2 {
+  max-width: 27ch;
+  font-size: clamp(2rem, 3.5vw, 3.125rem);
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.workplace-intro p {
+  max-width: 590px;
+  color: #5c6168;
+  font-size: clamp(1rem, 1.45vw, 1.125rem);
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.workplace-layout {
+  --workplace-time: 190ms;
+  --workplace-ease: var(--ease-settle);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: start;
+}
+
+.workplace-options {
+  width: min(100%, 590px);
+  justify-self: center;
+}
+
+.workplace-options h3 {
+  margin: 0 0 15px;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.workplace-options ul { border-block-start: 1px solid var(--color-stone); }
+.workplace-options li { border-block-end: 1px solid var(--color-stone); }
+
+.workplace-choice {
+  width: 100%;
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 12px 12px 10px;
+  text-align: left;
+  color: var(--color-graphite);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.workplace-choice svg { flex: none; }
+.workplace-choice:is(:hover, [data-preview]) { background: #f7f3ec; }
+.workplace-choice[aria-expanded="true"] {
+  background: #f2ece5;
+  color: var(--color-action);
+}
+
+.workplace-choice:focus-visible,
+.workplace-close:focus-visible { outline-offset: -3px; }
+
+#workplace .workplace-enquiry {
+  min-height: 44px;
+  margin-block-start: 12px;
+  display: inline-flex;
+}
+
+.workplace-stage { display: none; }
+
+.workplace-detail {
+  overflow: hidden;
+  margin-block: 4px 12px;
+  scroll-margin-block: calc(var(--site-header-height) + 10px) 14px;
+  border: 1px solid var(--color-stone);
+  border-radius: 8px;
+  background: var(--color-ivory);
+  animation: workplace-reveal var(--workplace-time) var(--workplace-ease) both;
+}
+
+.workplace-detail-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: min(230px, 32svh);
+  overflow: hidden;
+  background: #192127;
+}
+
+.workplace-detail-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.workplace-detail-body { position: relative; padding: 14px 16px 10px; }
+.workplace-detail .workplace-detail-body h3 {
+  padding-inline-end: 32px;
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.workplace-detail-body p {
+  color: #45494e;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+#workplace .workplace-cta {
+  display: inline-flex;
+  min-height: 44px;
+  margin-block-start: 4px;
+  color: var(--color-action);
+}
+
+.workplace-close {
+  position: absolute;
+  inset: 3px 3px auto auto;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  color: var(--color-graphite);
+}
+
+.workplace-close:hover { background: #f7f3ec; }
+
+@keyframes workplace-reveal {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@property --workplace-spot-x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+
+@property --workplace-spot-y {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 50%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  @container (width >= 850px) {
+    .workplace-layout {
+      --workplace-rail: clamp(231px, 26cqw, 296px);
+      --workplace-gap: clamp(25px, 3.4cqw, 42px);
+      --workplace-inset: clamp(14px, 2cqw, 24px);
+      grid-template-columns: var(--workplace-rail) minmax(0, 1fr);
+      align-items: center;
+      gap: var(--workplace-gap);
+    }
+
+    .workplace-options { width: 100%; }
+
+    .workplace-choice {
+      min-height: 57px;
+      font-size: clamp(1.0625rem, 1.6cqw, 1.1875rem);
+    }
+
+    .workplace-stage {
+      display: block;
+      position: relative;
+      aspect-ratio: 2;
+      overflow: hidden;
+      border-radius: 8px;
+      background: #192127;
+      transition: --workplace-spot-x var(--workplace-time) var(--workplace-ease),
+                  --workplace-spot-y var(--workplace-time) var(--workplace-ease);
+    }
+
+    .workplace-scene-layers,
+    .workplace-scene-image,
+    .workplace-spotlight,
+    .workplace-zones {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .workplace-scene-layers {
+      pointer-events: none;
+      transform-origin: var(--workplace-spot-x) var(--workplace-spot-y);
+      transition: transform 280ms var(--workplace-ease);
+    }
+
+    .workplace-scene-image { transition: filter var(--workplace-time) var(--workplace-ease); }
+
+    .workplace-spotlight {
+      background: var(--workplace-scene) center / 100% 100% no-repeat;
+      mask-image: radial-gradient(ellipse 23% 43% at var(--workplace-spot-x) var(--workplace-spot-y),
+        #000 44%, transparent 100%);
+      opacity: 0;
+      transition: opacity var(--workplace-time) var(--workplace-ease);
+    }
+
+    .workplace-stage[data-active] .workplace-scene-image { filter: brightness(.76); }
+    .workplace-stage[data-active] .workplace-spotlight { opacity: 1; }
+    .workplace-stage[data-selected] .workplace-scene-layers { transform: scale(1.05); }
+    .workplace-stage[data-selected] .workplace-scene-image { filter: brightness(.65) blur(1px); }
+
+    .workplace-zones polygon { fill: transparent; cursor: pointer; }
+
+    .workplace-hotspot {
+      position: absolute;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .workplace-hotspot:focus-visible { outline: 2px solid #fffdfa; outline-offset: -4px; }
+
+    .workplace-hotspot-dot {
+      width: 12px;
+      height: 12px;
+      border: 2px solid #fffdfa;
+      border-radius: 50%;
+      background: #23272c;
+      box-shadow: 0 0 0 2px #23272c55;
+      transition: background-color 160ms ease, opacity 160ms ease;
+    }
+
+    .workplace-stage[data-active] .workplace-hotspot:not([data-highlighted]) .workplace-hotspot-dot { opacity: .58; }
+    .workplace-hotspot:is(:hover, :focus-visible, [data-highlighted]) .workplace-hotspot-dot {
+      opacity: 1;
+      background: var(--color-action);
+    }
+
+    .workplace-hotspot-label {
+      position: absolute;
+      bottom: 38px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background: #23272c;
+      color: #fffdfa;
+      font-size: 12px;
+      font-weight: 650;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(3px);
+      transition: opacity 160ms ease, transform 160ms ease;
+    }
+
+    .workplace-hotspot:is(:hover, :focus-visible, [data-highlighted]) .workplace-hotspot-label {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .workplace-detail {
+      position: absolute;
+      top: clamp(18px, 6cqw, 76px);
+      right: var(--workplace-inset);
+      z-index: 2;
+      width: min(295px, calc((100% - var(--workplace-rail) - var(--workplace-gap)) * .44));
+      margin: 0;
+      box-shadow: 0 8px 24px #151b2238;
+    }
+
+    .workplace-detail[data-side="left"] {
+      right: auto;
+      left: calc(var(--workplace-rail) + var(--workplace-gap) + var(--workplace-inset));
+    }
+
+    .workplace-detail-image { display: none; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #workplace :is(.workplace-detail, .workplace-stage, .workplace-scene-layers, .workplace-scene-image, .workplace-spotlight, .workplace-hotspot-dot, .workplace-hotspot-label, .workplace-choice) {
+    animation: none;
+    transition: none;
+  }
+
+  #workplace .workplace-stage[data-selected] .workplace-scene-layers { transform: none; }
+}

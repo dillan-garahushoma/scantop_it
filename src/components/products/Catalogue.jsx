@@ -21,6 +21,7 @@ export default function Catalogue({
   });
   const brands = [...new Set(PRODUCTS.filter(p => !active || p.category === active).map(p => p.manufacturer))].sort();
   const update = patch => navigate({
+    resetScroll: false,
     to: category ? '/products/$categorySlug/' : '/products',
     ...(category ? {
       params: {
@@ -32,6 +33,37 @@ export default function Catalogue({
       ...patch
     })
   });
+  const scrollToRefinements = () => {
+    window.requestAnimationFrame(() => {
+      document.getElementById('equipment-refinements')?.scrollIntoView({
+        block: 'start',
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+      });
+    });
+  };
+  const selectCategory = async slug => {
+    setOpen(false);
+    if (category) {
+      await navigate({
+        to: '/products/$categorySlug/',
+        params: { categorySlug: slug },
+        search: { q: search.q },
+        resetScroll: false
+      });
+    } else {
+      await update({ category: slug, brand: undefined, feature: undefined });
+    }
+    scrollToRefinements();
+  };
+  const selectAllCategories = async () => {
+    setOpen(false);
+    await navigate({
+      to: '/products',
+      search: { q: search.q },
+      resetScroll: false
+    });
+    scrollToRefinements();
+  };
   const reset = () => {
     setTerm('');
     update({
@@ -46,21 +78,21 @@ export default function Catalogue({
         update({
           q: term.trim() || undefined
         });
-      }}><label htmlFor="catalogue-query" className="sr-only">Search brand, model or specification</label><input id="catalogue-query" type="search" value={term} onChange={e => setTerm(e.target.value)} placeholder="Try ASUS, ST50 or 16 GB ECC" /><button className="btn-primary" type="submit"><Search size={18} aria-hidden="true" />Search</button></form></section><div className="shell product-list-layout"><aside className="desktop-filters" aria-label="Product filters"><Filters prefix="desktop" {...{
+      }}><label htmlFor="catalogue-query" className="sr-only">Search brand, model or specification</label><input id="catalogue-query" type="search" value={term} onChange={e => setTerm(e.target.value)} placeholder="Try ASUS, ST50 or 16 GB ECC" /><button className="btn-primary" type="submit"><Search size={18} aria-hidden="true" />Search</button></form></section><div className="shell product-list-layout" id="equipment-refinements"><aside className="desktop-filters" aria-label="Product filters"><Filters prefix="desktop" {...{
           active,
           category,
-          navigate,
           update,
-          setOpen,
+          onSelectCategory: selectCategory,
+          onSelectAllCategories: selectAllCategories,
           search,
           brands,
           reset
         }} /></aside><section className="product-results" aria-label="Equipment results"><div className="product-toolbar"><Dialog.Root open={open} onOpenChange={setOpen}><Dialog.Trigger asChild><button className="btn-secondary filter-trigger"><SlidersHorizontal size={18} aria-hidden="true" />Filters</button></Dialog.Trigger><Dialog.Portal><Dialog.Overlay className="v2-overlay" /><Dialog.Content className="v2-drawer" aria-describedby={undefined}><div className="v2-dialog-heading"><Dialog.Title>Filter equipment</Dialog.Title><Dialog.Close className="icon-control" aria-label="Close filters"><X size={20} /></Dialog.Close></div><Filters prefix="mobile" {...{
                   active,
                   category,
-                  navigate,
                   update,
-                  setOpen,
+                  onSelectCategory: selectCategory,
+                  onSelectAllCategories: selectAllCategories,
                   search,
                   brands,
                   reset
@@ -86,37 +118,14 @@ export default function Catalogue({
 function Filters({
   prefix,
   active,
-  category,
-  navigate,
   update,
-  setOpen,
+  onSelectCategory,
+  onSelectAllCategories,
   search,
   brands,
   reset
 }) {
-  return <div className="product-filters"><h2>Refine equipment</h2><fieldset><legend>Category</legend><label><input type="radio" name={prefix + '-category'} checked={!active} onChange={() => {
-          setOpen(false);
-          navigate({
-            to: '/products',
-            search: {
-              q: search.q
-            }
-          });
-        }} />All equipment</label>{PRODUCT_CATEGORIES.map(c => <label key={c.slug}><input type="radio" name={prefix + '-category'} checked={active === c.slug} onChange={() => {
-          if (category) navigate({
-            to: '/products/$categorySlug/',
-            params: {
-              categorySlug: c.slug
-            },
-            search: {
-              q: search.q
-            }
-          });else update({
-            category: c.slug,
-            brand: undefined,
-            feature: undefined
-          });
-        }} />{c.name}</label>)}</fieldset><label className="filter-select" htmlFor={prefix + '-brand'}>Manufacturer<select id={prefix + '-brand'} value={search.brand || ''} onChange={e => update({
+  return <div className="product-filters"><h2>Refine equipment</h2><fieldset><legend>Category</legend><label><input type="radio" name={prefix + '-category'} checked={!active} onChange={onSelectAllCategories} />All equipment</label>{PRODUCT_CATEGORIES.map(c => <label key={c.slug}><input type="radio" name={prefix + '-category'} checked={active === c.slug} onChange={() => onSelectCategory(c.slug)} />{c.name}</label>)}</fieldset><label className="filter-select" htmlFor={prefix + '-brand'}>Manufacturer<select id={prefix + '-brand'} value={search.brand || ''} onChange={e => update({
         brand: e.target.value || undefined
       })}><option value="">All manufacturers</option>{brands.map(b => <option key={b}>{b}</option>)}</select></label>{specificationOptions(active).length > 0 && <label className="filter-select" htmlFor={prefix + '-feature'}>Specification<select id={prefix + '-feature'} value={search.feature || ''} onChange={e => update({
         feature: e.target.value || undefined

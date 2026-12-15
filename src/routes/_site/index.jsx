@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import Hero from "@/components/home/Hero";
 import CategoryGrid from "@/components/home/CategoryGrid";
 import ServicesGrid from "@/components/home/ServicesGrid";
-import ConnectedWorkplace from "@/components/home/workplace/ConnectedWorkplace";
+import ConnectedWorkplace from "@/components/home/connected-workplace-import/ConnectedWorkplace";
 import EnquirySteps from "@/components/home/EnquirySteps";
 import ContactBand from "@/components/home/ContactBand";
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateEnquiry, enquiryPayload, enquiryText } from '../src/lib/enquiry-model.js';
+import { validateEnquiry, enquiryPayload, enquiryText, supportRequestText, validateSupportRequest } from '../src/lib/enquiry-model.js';
 import { sendEnquiry } from '../src/lib/enquiry-delivery.js';
 import { discoveryAssets } from '../scripts/discovery-assets.js';
 const valid={name:'Test Customer',email:'test@example.com',phone:'',preferred:'email',message:'Please discuss the network requirement.'};
@@ -16,6 +16,20 @@ test('support requires a device and useful symptoms, quotation can use exact sel
  assert.ok(validateEnquiry({...valid,message:'oops'},'support').message);
  assert.deepEqual(validateEnquiry({...valid,device:'Office Wi-Fi'},'support'),{});
  assert.deepEqual(validateEnquiry({...valid,message:''},'quotation',[{productId:'known'}]),{});
+});
+test('guided support keeps optional notes and shares only the selected reply channel', () => {
+ const request = { name: 'Tari Moyo', equipment: 'Printer or scanner', impact: 'It needs attention',
+   preferred: 'whatsapp', phone: '+263 77 123 4567', email: 'invalid inactive email', note: '' };
+ assert.deepEqual(validateSupportRequest(request), {});
+ assert.match(validateSupportRequest({ ...request, phone: '26+3771234567' }).phone, /valid phone/);
+ assert.ok(validateSupportRequest({ ...request, impact: '' }).impact);
+ assert.match(validateSupportRequest({ ...request, preferred: 'email' }).email, /valid email/);
+ const summary = supportRequestText({ ...request, note: 'Please call.' });
+ assert.match(summary, /Technical support request\nUNSENT/);
+ assert.match(summary, /Device \/ system: Printer or scanner/);
+ assert.match(summary, /Phone: \+263 77 123 4567/);
+ assert.match(summary, /Please call\.$/);
+ assert.doesNotMatch(summary, /Email:|Began:/);
 });
 test('payload strips unknown data, caps free text and canonicalizes exact equipment',()=>{
  const p=enquiryPayload({...valid,name:' Test Customer ',message:'x'.repeat(6000),password:'not retained'},{intent:'quotation',items:[{productId:'known',name:'changed',quantity:3}],notes:'Compatibility with existing devices.'},id=>id==='known'?{id,category:'networking',name:'Canonical model',subcategory:'Routers'}:undefined);
@@ -42,4 +56,13 @@ test('discovery stays private without an approved origin; configured sitemap con
  const result=discoveryAssets('https://approved.example');assert.match(result['sitemap.xml'],/https:\/\/approved.example\/products\/computers-laptops\/asus-va27ehf/);
  assert.throws(()=>discoveryAssets('https://example.com/wrong-path'));
  assert.throws(()=>discoveryAssets('http://example.com'));
+});
+
+test('an unanswered reply method requires only the contact field for that method', () => {
+ const missingContact = { ...valid, email: '', phone: '' };
+ assert.deepEqual(Object.keys(validateEnquiry({ ...missingContact, preferred: 'email' })), ['email']);
+ assert.deepEqual(Object.keys(validateEnquiry({ ...missingContact, preferred: 'phone' })), ['phone']);
+ const whatsappErrors = validateEnquiry({ ...missingContact, preferred: 'whatsapp' });
+ assert.deepEqual(Object.keys(whatsappErrors), ['phone']);
+ assert.match(whatsappErrors.phone, /WhatsApp number/);
 });
