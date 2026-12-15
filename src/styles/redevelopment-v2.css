@@ -961,6 +961,10 @@ select,input[type=number],table {
   background: #fffdfa
 }
 
+.approved-campaign-media {
+  display: contents
+}
+
 .approved-campaign-art {
   position: absolute;
   right: -1%;
@@ -1246,27 +1250,21 @@ select,input[type=number],table {
   }
 
   .approved-campaign {
-    display: flex;
-    flex-direction: column;
-    min-height: 0
+    min-height: clamp(640px, 174vw, 820px)
   }
 
   .approved-campaign-art {
-    position: static;
-    order: 2;
-    display: block;
+    right: 0;
+    bottom: 0;
     width: 100%;
-    height: auto;
-    margin-top: 10px;
-    aspect-ratio: 1672 / 941;
-    object-fit: contain;
-    object-position: center;
-    mask-image: none
+    height: 100%;
+    object-fit: cover;
+    object-position: center 78%;
+    mask-image: linear-gradient(180deg, transparent 0%, #000 34%)
   }
 
   .approved-campaign-copy {
-    order: 1;
-    padding: 34px 20px 0;
+    padding: 34px 20px 64px;
     max-width: none
   }
 
@@ -1294,10 +1292,9 @@ select,input[type=number],table {
   }
 
   .approved-campaign-bottom {
-    position: static;
-    order: 3;
-    margin: 8px 20px 14px;
-    font-size: 12px;
+    left: 20px;
+    bottom: 22px;
+    font-size: 13px
   }
 
   .approved-process-copy {

@@ -4,7 +4,7 @@ if (window.location.pathname === '/') {
   preload.rel = 'preload';
   preload.as = 'image';
   preload.href = window.matchMedia('(max-width:600px)').matches
-    ? '/assets/hero/hero-main.png'
+    ? '/assets/hero/hero-hardware-alt-mobile.webp'
     : '/assets/hero/hero-hardware-alt.webp';
   preload.fetchPriority = 'high';
   document.head.appendChild(preload);
