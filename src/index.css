@@ -203,10 +203,10 @@
 /* Phase 01: a shared light stage, with the supplied hardware carrying the depth. */
 .site-header {
   border-bottom: 1px solid color-mix(in srgb, var(--color-stone) 72%, transparent);
-  background-color: color-mix(in srgb, var(--color-ivory) 88%, transparent);
+  background-color: color-mix(in srgb, var(--color-ivory) 84%, transparent);
   box-shadow: 0 1px 16px rgb(35 39 44 / 5%);
-  -webkit-backdrop-filter: blur(14px) saturate(128%);
-  backdrop-filter: blur(14px) saturate(128%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
 }
 .header-inner { height: var(--site-header-height); }
 .header-quote-list { min-width: 44px; min-height: 44px; padding: 0 12px; justify-content: center; }
