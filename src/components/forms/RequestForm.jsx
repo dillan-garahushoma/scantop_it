@@ -57,7 +57,7 @@ export default function RequestForm({
   const [receipt,setReceipt]=useState('');
   const attempt=useRef({});
   async function send(){
-    if(sending)return;
+    if(sending || attempt.current.review!==JSON.stringify(payload))return;
     const token=JSON.stringify(payload);
     if(attempt.current.token!==token)attempt.current={review:token,token,key:crypto.randomUUID()};
     setSending(true);
@@ -65,6 +65,7 @@ export default function RequestForm({
       const result=await request('request',payload,attempt.current.key);
       if(!result.reference)throw Error('Delivery not confirmed. Please try again.');
       setReceipt(result.reference);
+      requestAnimationFrame(()=>reviewHeading.current?.focus());
     }catch(err){setCopyStatus(err.message)}finally{setSending(false)}
   }
   const summary = useRef(null),
@@ -161,7 +162,7 @@ export default function RequestForm({
       hint: 'Include your country code.'
     })}
   </>;
-  if(receipt)return <section className="request-review" role="status"><h3>Thank you, your request is with Scantop.</h3><p>Keep this reference for follow-up.</p><strong style={{overflowWrap:'anywhere'}}>{receipt}</strong></section>;
+  if(receipt)return <section className="request-review" role="status"><h3 tabIndex={-1} ref={reviewHeading}>Thank you, your request is with Scantop.</h3><p>Keep this reference for follow-up.</p><strong style={{overflowWrap:'anywhere'}}>{receipt}</strong></section>;
   return <div className="request-form"  onFocusCapture={() => onActivateIntake?.()}>{!contactPage && <p className="delivery-status">Review your details before sending them to Scantop.</p>}<form noValidate onSubmit={submit} inert={sending}>
     {Object.keys(errors).length > 0 && <div className="form-error-summary" role="alert" tabIndex={-1} ref={summary}><h3>Check these details</h3><ul>{Object.entries(errors).map(([key, message]) => <li key={key}><a href={'#' + prefix + '-' + key} onClick={e => {
               e.preventDefault();
@@ -202,7 +203,7 @@ export default function RequestForm({
         required: !(intent === 'quotation' && items.length > 0),
         hint: contactPage ? 'Include enough detail to explain what you need. Use at least 10 characters.' : intent === 'support' ? 'Describe the symptoms, exact error and anything that changed. Do not include passwords.' : intent === 'quotation' && items.length ? 'Your selected equipment is included. Add compatibility, delivery location or other requirements.' : 'Include the equipment, intended use or technical requirement. At least 10 characters.'
       })}
-    <p className="field-hint">{contactPage ? 'Your details stay on this page until you leave.' : 'Only the quote list and quote notes are saved in this browser. Form contact details are held on this page until you leave.'} <Link to="/privacy">Read the privacy notice</Link>.</p>
+    <p className="field-hint">{contactPage ? 'Review your details before sending them to Scantop.' : 'Your quote list and notes are saved in this browser. Select Send to Scantop to share your request and contact details.'} <Link to="/privacy">Read the privacy notice</Link>.</p>
     <button className="v2-pill v2-primary" type="submit">{intent === 'support' ? 'Review fault report' : 'Review enquiry'}</button>
   </form>{review && attempt.current.review===JSON.stringify(payload) && <section className="request-review" aria-labelledby={prefix + '-review'}><h3 id={prefix + '-review'} ref={reviewHeading} tabIndex={-1}>Review your {intent === 'support' ? 'fault report' : 'enquiry'} — unsent</h3><p>Check the details, then select Send to Scantop. Saving or copying this summary does not send it to Scantop.</p><pre>{text}</pre><div className="v2-actions"><button type="button" disabled={sending} className="v2-pill v2-primary" onClick={send}>{sending?"Sending…":"Send to Scantop"}</button><button type="button" className="btn-secondary" onClick={download}>Save text summary</button><button type="button" className="btn-secondary" onClick={async () => {
           setCopyStatus('Copying…');
@@ -212,7 +213,7 @@ export default function RequestForm({
           } catch {
             setCopyStatus('Copy was unavailable. Save the text summary instead.');
           }
-        }}>Copy summary</button><button type="button" className="plain-action" onClick={() => {
+        }}>Copy summary</button><button type="button" className="plain-action" disabled={sending} onClick={() => {
           setReview(false);
           document.getElementById(prefix + '-name')?.focus();
         }}>Edit details</button></div><p role="status">{copyStatus}</p></section>}</div>;

@@ -52,6 +52,13 @@ export function validateSupportRequest(request) {
   return errors;
 }
 
+export function supportPayload(form) {
+  const payload = enquiryPayload(supportFields(form), { intent: 'support', sourcePage: 'support' });
+  // Send the selected equipment and impact even when the customer skipped the optional note.
+  payload.message = [payload.device, payload.impact, payload.message].filter(Boolean).join(' — ');
+  return payload;
+}
+
 export function supportRequestText(request) {
   const payload = enquiryPayload(supportFields(request), { intent: 'support', sourcePage: 'support' });
   return enquiryText(payload, 'Technical support request');

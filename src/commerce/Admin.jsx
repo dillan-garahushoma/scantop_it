@@ -12,24 +12,33 @@ const logo=<img className="sc-logo" src="/assets/brand/scantop-logo.png" alt="Sc
 const storage='scantop-staff'
 function readSession(){
  const params=new URLSearchParams(location.hash.slice(1))
+ if(params.has('error_description')){
+  history.replaceState(null,'',location.pathname)
+  sessionStorage.setItem('scantop-link-error','This link is invalid or has expired. Request a fresh sign-in link.')
+ }
  const token=params.get('access_token')
  if(token){
   history.replaceState(null,'',location.pathname)
+  sessionStorage.removeItem('scantop-link-error')
   sessionStorage.setItem(storage,token)
  }
  return sessionStorage.getItem(storage)
 }
 function Login(){
+ const [issue,report]=useState(()=>sessionStorage.getItem('scantop-link-error'))
  const [sent,set]=useState(false),[busy,lock]=useState(false),[email,setEmail]=useState('')
  async function login(e){
  e.preventDefault();lock(true)
+ sessionStorage.removeItem('scantop-link-error')
+ report('')
  try{
  await post('/auth/v1/otp?redirect_to='+encodeURIComponent(location.origin+'/admin'),{email:email.trim(),create_user:true})
  set(true)
- }catch(err){toast.error(err.message)}finally{lock(false)}
+ }catch(err){report(err.message)}finally{lock(false)}
  }
  return <section className="sc-login"><div>{logo}<h1>{sent?'Check your email':'Staff sign in'}</h1>
  {sent?<><p>Open the sign-in link sent to <b>{email}</b> on this device. Only approved accounts can access the workspace.</p><button onClick={()=>set(false)}><ArrowLeft/>Use another email</button></>:<form onSubmit={login}><p>Enter your authorised work email to receive a secure sign-in link.</p><label>Email address<input type="email" autoComplete="email" required value={email} onChange={e=>setEmail(e.target.value)}/></label><button className="sc-primary" disabled={busy}>{busy?'Requesting link…':'Send sign-in link'} <ArrowRight/></button></form>}
+ {issue&&<p role="alert">{issue}</p>}
  <a href="/">Back to Scantop</a></div></section>
 }
 export default function Admin(){
@@ -39,12 +48,12 @@ export default function Admin(){
   generation.current++
   sessionStorage.removeItem(storage)
   post('/auth/v1/logout?scope=local',{},session).catch(()=>{})
-  auth(null);set(null);open(null)
+  auth(null);set(null);open(null);fail('');go('')
  }
  function rpc(op,d={}){return post('/rest/v1/rpc/scantop_admin',{op,d},session)}
  async function refresh(){
  const id=++generation.current
- try{const result=await rpc('read');if(id===generation.current){set(result);fail('')}}
+ try{const result=await rpc('read');if(id===generation.current){set(result);fail('');open(previous=>previous?.id && !result.products.some(p=>p.id===previous.id)?null:previous)}}
  catch(e){if(id===generation.current){fail(e.message);set(null)}}
  }
  useEffect(()=>{

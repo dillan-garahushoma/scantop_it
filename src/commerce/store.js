@@ -8,6 +8,7 @@ export async function post(path, body, token, signal=AbortSignal.timeout(22000))
  const response=await fetch(base+path,{method:'POST',headers,body:file?body:JSON.stringify(body),signal})
  const data=await response.json().catch(()=>null)
  if(!response.ok){
+  if(response.status===401 && token) throw Error('Your sign-in has expired. Sign out and request a fresh link.')
   if(data?.code==='23505')throw Error('That SKU, product address or payment reference is already used.')
   if(data?.code==='23514')throw Error('Check required fields, prices and stock totals.')
   throw Error(data?.msg||data?.message||data?.error||'Please retry the request.')
@@ -33,5 +34,7 @@ export function loadProducts(){
 export function loadForRoute({location}){
  let saved=false
  try {saved=['scantop-quote-v1','scantop-quote-v2','scantop-cart'].some(k=>JSON.parse(localStorage.getItem(k)||'null')?.items?.length)}catch{}
- if(saved||/^\/(products|enquiry)(\/|$)/.test(location.pathname))return loadProducts()
+ if(/^\/products(\/|$)/.test(location.pathname))return loadProducts()
+ // A catalogue outage must not prevent access to support, contact or saved requests.
+ if(saved)return loadProducts().catch(()=>{console.warn('Catalogue unavailable. Showing saved descriptions.')})
 }

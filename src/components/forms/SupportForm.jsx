@@ -5,7 +5,8 @@ import {
   Mail, MessageCircle, Phone, Printer, Server, Video, Wifi,
 } from 'lucide-react';
 import SupportContextPanel from './SupportContextPanel';
-import { supportRequestText, validateSupportRequest } from '@/lib/enquiry-model';
+import { request } from '@/commerce/store';
+import { supportPayload, supportRequestText, validateSupportRequest } from '@/lib/enquiry-model';
 import { CONTACT } from '@/lib/site-data';
 
 const STEPS = [
@@ -93,9 +94,17 @@ function SupportField({ id, name, label, value, onChange, error, type = 'text', 
   );
 }
 
-function PreparedRequest({ text, headingRef, headingId, onEdit, onReset }) {
+function PreparedRequest({ send, sending, error, receipt, text, headingRef, headingId, onEdit, onReset }) {
   const [copyStatus, setCopyStatus] = useState('');
 
+  if (receipt) return (
+    <section role="status">
+      <h2 id={headingId} ref={headingRef} tabIndex={-1}>Your request is with Scantop.</h2>
+      <p className="support-step-description">Keep this reference for follow-up.</p>
+      <p style={{overflowWrap: 'anywhere'}}>{receipt}</p>
+      <button type="button" className="support-back" disabled={sending} onClick={onReset}>New request</button>
+    </section>
+  );
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(text);
@@ -118,25 +127,28 @@ function PreparedRequest({ text, headingRef, headingId, onEdit, onReset }) {
     <>
       <h2 id={headingId} ref={headingRef} tabIndex={-1}>Request prepared</h2>
       <p className="support-step-description support-share-note">
-        Your request is still unsent. Copy or save it, then share it with Scantop by{' '}
+        Check the summary and select Send to Scantop. You can also share it by{' '}
         <a href={CONTACT.whatsappHref} target="_blank" rel="noreferrer">WhatsApp</a> or{' '}
         <a href={'mailto:' + CONTACT.salesEmail}>email</a>.
       </p>
       <pre className="support-prepared-text" tabIndex={0} role="region" aria-label="Prepared support summary">{text}</pre>
       <div className="support-prepared-actions">
-        <button type="button" className="v2-pill v2-primary" onClick={copy}>
+        <button type="button" className="v2-pill v2-primary" disabled={sending} onClick={send}>
+          {sending ? 'Sending…' : 'Send to Scantop'} <ArrowRight size={16} aria-hidden="true" />
+        </button>
+        <button type="button" className="v2-pill" onClick={copy}>
           <Copy size={16} aria-hidden="true" /> Copy summary
         </button>
         <button type="button" className="v2-pill" onClick={download}>
           <Download size={16} aria-hidden="true" /> Save text summary
         </button>
       </div>
-      <p className="support-copy-status" role="status">{copyStatus}</p>
+      <p className="support-copy-status" role="status">{error || copyStatus}</p>
       <div className="support-prepared-actions">
-        <button type="button" className="support-back" onClick={onEdit}>
+        <button type="button" className="support-back" disabled={sending} onClick={onEdit}>
           <ArrowLeft size={16} aria-hidden="true" /> Edit details
         </button>
-        <button type="button" className="support-back" onClick={onReset}>New request</button>
+        <button type="button" className="support-back" disabled={sending} onClick={onReset}>New request</button>
       </div>
     </>
   );
@@ -150,6 +162,28 @@ export default function SupportForm() {
   const [direction, setDirection] = useState('');
   const [errors, setErrors] = useState({});
   const [preparedText, setPreparedText] = useState('');
+  const [sending, setSending] = useState(false);
+  const [deliveryError, setDeliveryError] = useState('');
+  const [receipt, setReceipt] = useState('');
+  const attempt = useRef({});
+  async function send() {
+    if (sending || receipt) return;
+    const payload = supportPayload(form);
+    const token = JSON.stringify(payload);
+    if (attempt.current.token !== token) attempt.current = { token, key: crypto.randomUUID() };
+    setSending(true);
+    setDeliveryError('');
+    try {
+      const result = await request('request', payload, attempt.current.key);
+      if (!result?.reference) throw Error('Delivery not confirmed. Try again.');
+      setReceipt(result.reference);
+      requestAnimationFrame(() => headingRef.current?.focus());
+    } catch (err) {
+      setDeliveryError(err.message);
+    } finally {
+      setSending(false);
+    }
+  }
   const advanceTimer = useRef(null);
   const headingRef = useRef(null);
   const formRef = useRef(null);
@@ -179,6 +213,8 @@ export default function SupportForm() {
     setActiveStep(next);
     setErrors({});
     setPreparedText('');
+    setDeliveryError('');
+    setReceipt('');
   };
 
   const selectAndAdvance = (key, value) => {
@@ -253,7 +289,7 @@ export default function SupportForm() {
                 className={index < activeStep ? 'is-complete' : undefined}
               >
                 {index < activeStep ? (
-                  <button type="button" onClick={() => goToStep(index)}>
+                  <button type="button" disabled={sending || !!receipt} onClick={() => goToStep(index)}>
                     <Check size={13} strokeWidth={2.25} aria-hidden="true" /> {label}
                   </button>
                 ) : <span>{label}</span>}
@@ -265,11 +301,16 @@ export default function SupportForm() {
         <div className="support-step" key={preparedText ? 'prepared' : activeStep} data-direction={direction}>
           {preparedText ? (
             <PreparedRequest
+              send={send}
+              sending={sending}
+              error={deliveryError}
+              receipt={receipt}
               text={preparedText}
               headingRef={headingRef}
               headingId={headingId}
               onEdit={() => goToStep(2)}
               onReset={() => {
+                attempt.current = {};
                 setForm(INITIAL_FORM);
                 goToStep(0);
               }}
@@ -363,7 +404,7 @@ export default function SupportForm() {
                   </button>
                   {activeStep === 2 && (
                     <button type="submit" className="v2-pill v2-primary">
-                      Request technical support <ArrowRight size={16} aria-hidden="true" />
+                      Review support request <ArrowRight size={16} aria-hidden="true" />
                     </button>
                   )}
                 </div>
@@ -371,7 +412,7 @@ export default function SupportForm() {
 
               {activeStep === 2 && (
                 <p className="support-delivery-note">
-                  Prepares a summary for you to share. <Link to="/privacy">Privacy notice</Link>
+                  Review your details before sending. <Link to="/privacy">Privacy notice</Link>
                 </p>
               )}
             </>

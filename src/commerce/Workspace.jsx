@@ -74,10 +74,10 @@ export function Editor({selected:p,run,boss,select,session}){
  </div></div></form>
 }
 export function Inbox({data,run}){
- const [stage,filter]=useState('')
+ const [stage,filter]=useState(''),[q,search]=useState('')
  const stages=['New','Contacted','Quoted','Won','Closed']
- const list=data.requests.filter(x=>!stage||stage===x.stage)
- return <div className="sc-stack"><select aria-label="Request status" value={stage} onChange={e=>filter(e.target.value)}><option value="">All stages</option>{stages.map(s=><option key={s}>{s}</option>)}</select>
+ const list=data.requests.filter(x=>(!stage||stage===x.stage)&&[x.id,x.assigned,x.payload.name,x.payload.email,x.payload.phone,x.payload.organisation,x.payload.type].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
+ return <div className="sc-stack"><div className="sc-pair"><input type="search" aria-label="Search enquiries" placeholder="Search by reference, customer or assignee" value={q} onChange={e=>search(e.target.value)}/><select aria-label="Request status" value={stage} onChange={e=>filter(e.target.value)}><option value="">All stages</option>{stages.map(s=><option key={s}>{s}</option>)}</select></div>
  {!list.length&&<div className="sc-panel">No matching enquiries yet.</div>}
  {list.map(q=><details key={q.id+q.revision} className="sc-panel"><summary><span><strong>{q.payload.name} · {q.payload.type}</strong><small>{date(q.created_at)} · {q.assigned||'Unassigned'} {q.follow_up&&' · Due '+q.follow_up}</small></span><Status value={q.stage}/></summary>
  <form className="sc-stack" onSubmit={e=>{e.preventDefault();run('follow',{id:q.id,revision:q.revision,...form(e)})}}>
