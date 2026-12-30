@@ -5,10 +5,11 @@ import QuoteDrawer from "@/components/quote/QuoteDrawer";
 import QuoteMobileBar from "@/components/quote/QuoteMobileBar";
 import { QuoteProvider, useQuote } from "@/lib/QuoteContext";
 
+import {CartProvider} from "@/commerce/Cart";
 export default function SiteLayout({ children }) {
   return (
     <QuoteProvider>
-      <Chrome>{children}</Chrome>
+      <CartProvider><Chrome>{children}</Chrome></CartProvider>
     </QuoteProvider>
   );
 }

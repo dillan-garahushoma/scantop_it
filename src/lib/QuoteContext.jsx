@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { getProduct } from './catalogue.js';
+import { getProduct } from '../commerce/store.js';
 import { loadQuote, quantity, QUOTE_STORAGE_KEY } from './quote-model.js';
 const Context = createContext(null);
 export function QuoteProvider({

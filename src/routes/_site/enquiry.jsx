@@ -3,7 +3,7 @@ import EnquiryForm from '@/components/forms/EnquiryForm';
 import DirectContacts from '@/components/site/DirectContacts';
 import { useQuote } from '@/lib/QuoteContext';
 import { ENQUIRY_INTENTS, getService, getCategory } from '@/lib/site-data';
-import { getProduct } from '@/lib/catalogue';
+import { getProduct } from '@/commerce/store';
 export const Route = createFileRoute('/_site/enquiry')({
   validateSearch: search => ({
     intent: ENQUIRY_INTENTS[search.intent] ? search.intent : undefined,

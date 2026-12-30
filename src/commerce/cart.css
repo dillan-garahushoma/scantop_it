@@ -1,0 +1,15 @@
+.shop-trigger{position:fixed;z-index:39;right:20px;bottom:94px;border-radius:40px;background:#22272c;color:white;padding:14px 22px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 24px #2223}
+.shop-shade{position:fixed;inset:0;background:#15191f66;z-index:150}
+.shop-cart{background:#fffdfa;color:#23272c;position:fixed;inset:0 0 0 auto;width:min(100%,460px);z-index:151;padding:clamp(20px,4vw,40px);overflow:auto;font:15px/1.5 'Public Sans',sans-serif;overflow-wrap:anywhere}
+.shop-cart h2{font:600 30px 'Schibsted Grotesk',sans-serif;letter-spacing:-1px}
+.shop-cart,.shop-cart fieldset,.shop-cart label,.shop-buy{display:flex;flex-direction:column;gap:18px}
+.shop-cart label,.shop-buy{gap:6px}
+.shop-cart input,.shop-cart select{border:1px solid #aaa;border-radius:8px;background:white;padding:11px;width:100%}
+.shop-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #ddd;padding-bottom:14px}
+.shop-row input{width:78px;margin-left:auto;flex:none}
+.shop-cart a,.shop-cart [role=alert]{color:#a91c17}
+.shop-cart button:disabled{opacity:.55}
+.shop-buy{margin:12px 0;align-items:flex-start;font-size:14px}
+.detail-purchase:has(.shop-buy){flex-wrap:wrap}
+.shop-buy button{margin-top:6px}
+.shop-cart fieldset{min-width:0}

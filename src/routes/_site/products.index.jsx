@@ -8,7 +8,7 @@ export const Route = createFileRoute('/_site/products/')({
       title: 'Equipment catalogue — Scantop IT Solutions'
     }, {
       name: 'description',
-      content: 'Browse historical equipment models, compare specifications and prepare a quotation request with Scantop in Harare.'
+      content: 'Browse equipment models, compare specifications and prepare a quotation request with Scantop in Harare.'
     }]
   }),
   component: ProductsCatalogue

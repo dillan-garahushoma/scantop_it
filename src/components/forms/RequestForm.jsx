@@ -1,9 +1,10 @@
 import { useId, useRef, useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { AlertTriangle, Clock, Mail, MessageSquare, Monitor, Phone, Users } from 'lucide-react';
-import { getProduct } from '@/lib/catalogue';
+import { getProduct } from '@/commerce/store';
 import { enquiryPayload, enquiryText, validateEnquiry } from '@/lib/enquiry-model';
 
+import {request} from '@/commerce/store';
 const SUPPORT_STARTED_OPTIONS = [
   { value: 'Today', label: 'Today' },
   { value: 'In the last few days', label: 'Last few days' },
@@ -52,6 +53,20 @@ export default function RequestForm({
   const [errors, setErrors] = useState({});
   const [review, setReview] = useState(false);
   const [copyStatus, setCopyStatus] = useState('');
+  const [sending,setSending]=useState(false);
+  const [receipt,setReceipt]=useState('');
+  const attempt=useRef({});
+  async function send(){
+    if(sending)return;
+    const token=JSON.stringify(payload);
+    if(attempt.current.token!==token)attempt.current={review:token,token,key:crypto.randomUUID()};
+    setSending(true);
+    try{
+      const result=await request('request',payload,attempt.current.key);
+      if(!result.reference)throw Error('Delivery not confirmed. Please try again.');
+      setReceipt(result.reference);
+    }catch(err){setCopyStatus(err.message)}finally{setSending(false)}
+  }
   const summary = useRef(null),
     reviewHeading = useRef(null);
   const payload = enquiryPayload(form, {
@@ -117,6 +132,7 @@ export default function RequestForm({
       requestAnimationFrame(() => summary.current?.focus());
       return;
     }
+    attempt.current.review=JSON.stringify(payload);
     setReview(true);
     requestAnimationFrame(() => reviewHeading.current?.focus());
   };
@@ -145,7 +161,8 @@ export default function RequestForm({
       hint: 'Include your country code.'
     })}
   </>;
-  return <div className="request-form" onFocusCapture={() => onActivateIntake?.()}>{!contactPage && <p className="delivery-status">Online delivery is not connected in this review. You can prepare and save your details here; nothing will be sent.</p>}<form noValidate onSubmit={submit}>
+  if(receipt)return <section className="request-review" role="status"><h3>Thank you, your request is with Scantop.</h3><p>Keep this reference for follow-up.</p><strong style={{overflowWrap:'anywhere'}}>{receipt}</strong></section>;
+  return <div className="request-form"  onFocusCapture={() => onActivateIntake?.()}>{!contactPage && <p className="delivery-status">Review your details before sending them to Scantop.</p>}<form noValidate onSubmit={submit} inert={sending}>
     {Object.keys(errors).length > 0 && <div className="form-error-summary" role="alert" tabIndex={-1} ref={summary}><h3>Check these details</h3><ul>{Object.entries(errors).map(([key, message]) => <li key={key}><a href={'#' + prefix + '-' + key} onClick={e => {
               e.preventDefault();
               document.getElementById(prefix + '-' + key)?.focus();
@@ -187,7 +204,7 @@ export default function RequestForm({
       })}
     <p className="field-hint">{contactPage ? 'Your details stay on this page until you leave.' : 'Only the quote list and quote notes are saved in this browser. Form contact details are held on this page until you leave.'} <Link to="/privacy">Read the privacy notice</Link>.</p>
     <button className="v2-pill v2-primary" type="submit">{intent === 'support' ? 'Review fault report' : 'Review enquiry'}</button>
-  </form>{review && <section className="request-review" aria-labelledby={prefix + '-review'}><h3 id={prefix + '-review'} ref={reviewHeading} tabIndex={-1}>Review your {intent === 'support' ? 'fault report' : 'enquiry'} — unsent</h3><p>Check the details before using an approved contact method. Saving or copying this summary does not send it to Scantop.</p><pre>{text}</pre><div className="v2-actions"><button type="button" className="btn-secondary" onClick={download}>Save text summary</button><button type="button" className="btn-secondary" onClick={async () => {
+  </form>{review && attempt.current.review===JSON.stringify(payload) && <section className="request-review" aria-labelledby={prefix + '-review'}><h3 id={prefix + '-review'} ref={reviewHeading} tabIndex={-1}>Review your {intent === 'support' ? 'fault report' : 'enquiry'} — unsent</h3><p>Check the details, then select Send to Scantop. Saving or copying this summary does not send it to Scantop.</p><pre>{text}</pre><div className="v2-actions"><button type="button" disabled={sending} className="v2-pill v2-primary" onClick={send}>{sending?"Sending…":"Send to Scantop"}</button><button type="button" className="btn-secondary" onClick={download}>Save text summary</button><button type="button" className="btn-secondary" onClick={async () => {
           setCopyStatus('Copying…');
           try {
             await navigator.clipboard.writeText(text);

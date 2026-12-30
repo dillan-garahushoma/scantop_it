@@ -1,6 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { toast } from 'sonner';
 import { useQuote } from '@/lib/QuoteContext';
+import {Buy} from "@/commerce/Cart";
 export function ProductImage({
   product,
   priority = false
@@ -19,7 +20,7 @@ export function AddProduct({
     setOpen
   } = useQuote();
   const selected = has(product.id);
-  return <button type="button" className={className} onClick={() => {
+  return <><Buy product={product} amount={amount}/><button type="button" className={product.sell?"btn-secondary":className} onClick={() => {
     addProduct(product, amount);
     toast(product.name + ' added to quote list', {
       id: 'quote-added',
@@ -29,7 +30,7 @@ export function AddProduct({
         onClick: () => setOpen(true)
       }
     });
-  }} aria-label={'Add ' + product.name + ' to quote list'}>{selected ? 'Add another' : 'Add to quote'}</button>;
+  }} aria-label={'Add ' + product.name + ' to quote list'}>{selected ? 'Add another' : 'Add to quote'}</button></>;
 }
 export default function ProductCard({
   product
