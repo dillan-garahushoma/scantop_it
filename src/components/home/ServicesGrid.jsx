@@ -15,8 +15,8 @@ export default function ServicesGrid() {
       <div className="shell">
         <div className="section-heading">
           <div>
-            <h2 id="services-title" className="h-section">Beyond the hardware.</h2>
-            <p>The expertise to install, maintain, protect and support your technology.</p>
+            <h2 id="services-title" className="h-section">Technical services.</h2>
+            <p>Choose the task you need help with to see what our technicians can do.</p>
           </div>
           <Link to="/services" className="text-action">All technical services <ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>

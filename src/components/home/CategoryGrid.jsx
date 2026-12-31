@@ -31,8 +31,8 @@ export default function CategoryGrid() {
       <div className="shell">
         <div className="section-heading">
           <div>
-            <h2 id="categories-title" tabIndex={-1} className="h-section">Find your next piece<br className="hidden sm:block" /> of technology.</h2>
-            <p>Equipment for the way you live and work.</p>
+            <h2 id="categories-title" tabIndex={-1} className="h-section">Explore equipment.</h2>
+            <p>Choose a category to compare equipment and prepare a quote.</p>
           </div>
           <Link to="/products" className="text-action">View all equipment <ArrowUpRight aria-hidden="true" size={18} /></Link>
         </div>

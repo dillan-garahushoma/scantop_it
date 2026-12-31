@@ -4,8 +4,8 @@ if (window.location.pathname === '/') {
   preload.rel = 'preload';
   preload.as = 'image';
   preload.href = window.matchMedia('(max-width:760px)').matches
-    ? '/assets/signal/hardware-small.webp'
-    : '/assets/signal/hardware.webp';
+    ? '/assets/orbit/laptop-small.webp'
+    : '/assets/orbit/laptop.webp';
   preload.fetchPriority = 'high';
   document.head.appendChild(preload);
 }
