@@ -135,7 +135,7 @@
 }
 
 .service-closing::after {
-  background: linear-gradient(90deg, rgb(0 0 0 / 70%), rgb(0 0 0 / 50%) 43%, transparent 84%);
+  background: linear-gradient(90deg, #090c11ed, #0d0e13b8 40%, transparent 84%);
 }
 
 .service-closing .service-campaign-content {
@@ -784,8 +784,17 @@
     min-height: 380px;
   }
 
+  .service-closing .service-campaign-photo img {
+    object-position: 77% center;
+    height:76%;
+  }
+
+  .service-closing .service-campaign-content {
+    padding-block: 174px 48px;
+  }
+
   .service-closing::after {
-    background: linear-gradient(90deg, rgb(0 0 0 / 76%), rgb(0 0 0 / 39%)), rgb(0 0 0 / 10%);
+    background: linear-gradient(to top,#0a0e12 25%,#0a0e12cc 62%,transparent 90%);
   }
 
   .service-preview-image {

@@ -3,9 +3,9 @@ if (window.location.pathname === '/') {
   const preload = document.createElement('link');
   preload.rel = 'preload';
   preload.as = 'image';
-  preload.href = window.matchMedia('(max-width:600px)').matches
-    ? '/assets/hero/hero-hardware-alt-mobile.webp'
-    : '/assets/hero/hero-hardware-alt.webp';
+  preload.href = window.matchMedia('(max-width:760px)').matches
+    ? '/assets/signal/hardware-small.webp'
+    : '/assets/signal/hardware.webp';
   preload.fetchPriority = 'high';
   document.head.appendChild(preload);
 }

@@ -17,18 +17,25 @@ const titles = {
   login: "Sign In",
   link: "Sign in by email",
   sent: "Check your email",
-  reset: "Set or reset password",
+  reset: "Reset password",
   check: "Check your email",
   code: "Enter your code",
   change: "Change password",
   new: "Choose a password",
   done: "Password saved",
 };
-function Secret({ label, name, newPassword = false }) {
+function Secret({ label, name, newPassword = false, onReset }) {
   const [visible, show] = useState(false);
   return (
     <div className="sa-field">
-      <label htmlFor={name}>{label}</label>
+      <div className="sa-label">
+        <label htmlFor={name}>{label}</label>
+        {onReset && (
+          <button type="button" className="sa-reset" onClick={onReset}>
+            Forgot password?
+          </button>
+        )}
+      </div>
       <div className="sa-secret">
         <input
           id={name}
@@ -160,165 +167,180 @@ export default function SignIn({
     (checking || step === "link" || step === "reset" || step === "change");
   return (
     <main className="sa-shell">
-      <header>
-        <a href="/" aria-label="Scantop home">
-          <img
-            src="/assets/brand/scantop-logo.png"
-            alt="Scantop IT Solutions"
+      <div className="sa-layout">
+        <picture className="sa-art" aria-hidden="true">
+          <source
+            media="(max-width: 760px)"
+            srcSet="/assets/signal/fibre-small.webp"
           />
-        </a>
-      </header>
-      <section className="sa-pane" aria-labelledby="sign-title">
-        {step === "done" && (
-          <span className="sa-icon">
-            <Check />
-          </span>
-        )}
-        {checking && (
-          <span className="sa-icon">
-            <Mail />
-          </span>
-        )}
-        <h1 id="sign-title" ref={heading} tabIndex={-1}>
-          {titles[step]}
-        </h1>
-        {login && <p>Access your Scantop workspace.</p>}
-        {step === "link" && <p>Use a one-time link to open your workspace.</p>}
-        {step === "reset" && (
-          <p>Enter your account email to verify it and choose a password.</p>
-        )}
-        {step === "change" && (
-          <p>
-            We’ll send a verification email to your signed-in address before you
-            choose a new password.
-          </p>
-        )}
-        {step === "new" && (
-          <p>
-            Use at least 12 characters and a password unique to this account.
-          </p>
-        )}
-        {checking && (
-          <p>
-            If <strong>{address}</strong> is eligible, open the{" "}
-            {step === "check" ? "password reset" : "sign-in"} link in your
-            email. Check your spam folder too.
-          </p>
-        )}
-        {step === "code" && (
-          <p>
-            Enter the recovery code sent to <strong>{address}</strong>.
-          </p>
-        )}
-        {step === "done" && <p>Sign in with your new password to continue.</p>}
-        {step === "done" ? (
-          <button className="sa-main" onClick={exit}>
-            Back to sign in
-          </button>
-        ) : (
-          <form onSubmit={submit} key={step}>
-            <fieldset disabled={busy}>
-              {entry && (
-                <div className="sa-field">
-                  <label htmlFor="sa-email">Email address</label>
-                  <input
-                    id="sa-email"
-                    type="email"
-                    autoComplete="username"
-                    name="email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    required
-                    placeholder="you@company.com"
-                    maxLength={254}
-                  />
-                </div>
-              )}
-              {login && <Secret name="password" label="Password" />}
-              {step === "new" && (
-                <>
-                  <Secret name="password" label="New password" newPassword />
-                  <Secret name="confirm" label="Confirm password" newPassword />
-                </>
-              )}
-              {step === "code" && (
-                <div className="sa-field">
-                  <label htmlFor="sa-code">Email code</label>
-                  <input
-                    id="sa-code"
-                    inputMode="numeric"
-                    pattern="[0-9]{6,10}"
-                    name="code"
-                    autoComplete="one-time-code"
-                    required
-                  />
-                </div>
-              )}
-              {error && <p role="alert">{error}</p>}
-              {login && (
-                <button
-                  type="button"
-                  className="sa-reset"
-                  onClick={() => go("reset")}
-                >
-                  Forgot password?
-                </button>
-              )}
-              {step === "check" && (
-                <button
-                  type="button"
-                  className="sa-quiet"
-                  onClick={() => go("code")}
-                >
-                  <KeyRound />I received a code
-                </button>
-              )}
-              <button
-                disabled={cooldown}
-                className={checking ? "sa-quiet" : "sa-main"}
-                type="submit"
-              >
-                {busy ? (
-                  <>
-                    <LoaderCircle className="motion-safe:animate-spin" />
-                    Please wait…
-                  </>
-                ) : cooldown ? (
-                  "Resend in " + remaining + "s"
-                ) : (
-                  button
+          <img
+            src="/assets/signal/fibre.webp"
+            width="920"
+            height="1150"
+            alt=""
+          />
+        </picture>
+        <section className="sa-pane" aria-labelledby="sign-title">
+          <a className="sa-logo" href="/" aria-label="Scantop home">
+            <img
+              src="/assets/brand/scantop-logo.png"
+              alt="Scantop IT Solutions"
+            />
+          </a>
+          {step === "done" && (
+            <span className="sa-icon">
+              <Check />
+            </span>
+          )}
+          {checking && (
+            <span className="sa-icon">
+              <Mail />
+            </span>
+          )}
+          <h1 id="sign-title" ref={heading} tabIndex={-1}>
+            {titles[step]}
+          </h1>
+          {step === "link" && (
+            <p>Use a one-time link to open your workspace.</p>
+          )}
+          {step === "reset" && (
+            <p>Enter your account email to verify it and choose a password.</p>
+          )}
+          {step === "change" && (
+            <p>
+              We’ll send a verification email to your signed-in address before
+              you choose a new password.
+            </p>
+          )}
+          {step === "new" && (
+            <p>
+              Use at least 12 characters and a password unique to this account.
+            </p>
+          )}
+          {checking && (
+            <p>
+              If <strong>{address}</strong> is eligible, open the{" "}
+              {step === "check" ? "password reset" : "sign-in"} link in your
+              email. Check your spam folder too.
+            </p>
+          )}
+          {step === "code" && (
+            <p>
+              Enter the recovery code sent to <strong>{address}</strong>.
+            </p>
+          )}
+          {step === "done" && (
+            <p>Sign in with your new password to continue.</p>
+          )}
+          {step === "done" ? (
+            <button className="sa-main" onClick={exit}>
+              Back to sign in
+            </button>
+          ) : (
+            <form onSubmit={submit} key={step}>
+              <fieldset disabled={busy}>
+                {entry && (
+                  <div className="sa-field">
+                    <label htmlFor="sa-email">Email address</label>
+                    <input
+                      id="sa-email"
+                      type="email"
+                      autoComplete="username"
+                      name="email"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      required
+                      placeholder="you@company.com"
+                      maxLength={254}
+                    />
+                  </div>
                 )}
-              </button>
-              {login ? (
-                <>
-                  <div className="sa-or">or</div>
+                {login && (
+                  <Secret
+                    name="password"
+                    label="Password"
+                    onReset={() => go("reset")}
+                  />
+                )}
+                {step === "new" && (
+                  <>
+                    <Secret name="password" label="New password" newPassword />
+                    <Secret
+                      name="confirm"
+                      label="Confirm password"
+                      newPassword
+                    />
+                  </>
+                )}
+                {step === "code" && (
+                  <div className="sa-field">
+                    <label htmlFor="sa-code">Email code</label>
+                    <input
+                      id="sa-code"
+                      inputMode="numeric"
+                      pattern="[0-9]{6,10}"
+                      name="code"
+                      autoComplete="one-time-code"
+                      required
+                    />
+                  </div>
+                )}
+                {error && <p role="alert">{error}</p>}
+                {step === "check" && (
                   <button
-                    className="sa-quiet"
                     type="button"
-                    onClick={() => go("link")}
+                    className="sa-quiet"
+                    onClick={() => go("code")}
                   >
-                    <Mail />
-                    Sign in by email
+                    <KeyRound />I received a code
                   </button>
-                </>
-              ) : (
+                )}
                 <button
-                  type="button"
-                  className="sa-back"
-                  onClick={() => (step === "code" ? go("check") : exit())}
+                  disabled={cooldown}
+                  className={checking ? "sa-quiet" : "sa-main"}
+                  type="submit"
                 >
-                  <ArrowLeft />
-                  {step === "code"
-                    ? "Back"
-                    : session
-                      ? "Back to workspace"
-                      : "Back to sign in"}
+                  {busy ? (
+                    <>
+                      <LoaderCircle className="motion-safe:animate-spin" />
+                      Please wait…
+                    </>
+                  ) : cooldown ? (
+                    "Resend in " + remaining + "s"
+                  ) : (
+                    button
+                  )}
                 </button>
-              )}
-            </fieldset>
-          </form>
-        )}
-      </section>
+                {login ? (
+                  <>
+                    <button
+                      className="sa-quiet sa-email-link"
+                      type="button"
+                      onClick={() => go("link")}
+                    >
+                      <Mail />
+                      Sign in by email
+                    </button>
+                  </>
+                ) : (
+                  <button
+                    type="button"
+                    className="sa-back"
+                    onClick={() => (step === "code" ? go("check") : exit())}
+                  >
+                    <ArrowLeft />
+                    {step === "code"
+                      ? "Back"
+                      : session
+                        ? "Back to workspace"
+                        : "Back to sign in"}
+                  </button>
+                )}
+              </fieldset>
+            </form>
+          )}
+        </section>
+      </div>
       <footer>
         <a href="/">Back to Scantop</a>
         <a href="/privacy">Privacy notice</a>

@@ -20,10 +20,19 @@ export function CampaignPhoto({ asset, priority = false }) {
   );
 }
 
+export function NetworkPhoto() {
+  return (
+    <picture className="service-campaign-photo">
+      <source media="(max-width: 760px)" srcSet="/assets/signal/network-small.webp" />
+      <img src="/assets/signal/network.webp" width="1672" height="941" loading="lazy" alt="" />
+    </picture>
+  );
+}
+
 export function ServiceClosingCampaign({ headline, description, action, enquiry }) {
   return (
     <section className="service-campaign service-closing" aria-labelledby="service-closing-title">
-      <CampaignPhoto asset="services-closing-campaign" />
+      <NetworkPhoto />
       <div className="shell service-campaign-content">
         <h2 id="service-closing-title">{headline}</h2>
         <p>{description}</p>
