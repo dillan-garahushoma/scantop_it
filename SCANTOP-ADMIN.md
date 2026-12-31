@@ -1,6 +1,10 @@
 # Scantop staff workspace
 
-The storefront is at [/products](https://scantop-it.pages.dev/products). Bookmark [/admin](https://scantop-it.pages.dev/admin) on a trusted device. The staff workspace is separate from customer navigation.
+The storefront is at [/products](https://scantop-it.pages.dev/products). Bookmark [/admin](https://scantop-it.pages.dev/admin) on a trusted device. The site footer also links to **Sign In**. A first-time user can sign in by email, then choose **Change password** using the key icon. Returning users can use **Forgot password?** from the sign-in screen. Supabase verifies the recovery link or code before the new password is submitted. The site asks for at least 12 characters. Set the same minimum in Supabase Auth for server enforcement.
+
+To enable recovery codes, verify a dedicated sending subdomain with the mail provider. In Supabase Auth, configure custom SMTP with tracking disabled, then copy [the recovery template](supabase/templates/recovery.html) into Emails → Reset password. The default template sends links only. A user can choose **I received a code** after requesting a reset. Test a fresh code, an expired code and the fallback link in separate requests. Keep the SMTP credential out of the repository, browser bundle and logs.
+
+In **Products → Preview checkout**, switch between USD and ZiG and payment options using sample data. This isolated preview never places orders. Checkout adapts the supplied 21st.dev checkout-block by preetsuthar17 and credit-card-form by rahil1202. The animated card shows the payment choice and order total. Paynow hosts the payment form and receives payment credentials.
 
 ## Before handing over
 

@@ -135,7 +135,7 @@ export default function SiteFooter() {
       <div className="border-t border-white/15">
         <div className="shell flex flex-col gap-2 py-5 text-[12.5px] text-white/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Scantop IT Solutions — Harare, Zimbabwe</p>
-          <p>Prices, availability and lead times confirmed on quotation</p>
+          <Link to="/admin" className="hover:text-white hover:underline">Sign In</Link>
         </div>
       </div>
     </footer>
