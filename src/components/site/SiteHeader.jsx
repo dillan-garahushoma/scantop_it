@@ -22,6 +22,17 @@ export default function SiteHeader() {
   const navigate = useNavigate();
   const pathname = useLocation({ select: (location) => location.pathname });
 
+  const isHome = pathname === "/";
+  const [overHero, setOverHero] = useState(true);
+
+  useEffect(() => {
+    if (!isHome) return;
+    const update = () => setOverHero(window.scrollY < 30);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [isHome]);
+
   useEffect(() => { setMenu(null); setMobileOpen(false); }, [pathname]);
 
   useEffect(() => {
@@ -52,6 +63,8 @@ export default function SiteHeader() {
     <Dialog.Root open={mobileOpen} onOpenChange={setMobileOpen}>
     <div ref={headerRef}
       className="site-header sticky top-0 z-50"
+      data-home={isHome || undefined}
+      data-overlay={isHome && overHero && !menu || undefined}
       onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setMenu(null); }}
     >
       <header className="shell header-inner v2-header-inner flex items-center justify-between gap-6">
@@ -76,7 +89,7 @@ export default function SiteHeader() {
             <Link
               key={item.to}
               to={item.to}
-              onMouseEnter={() => setMenu(null)}
+              onMouseEnter={() => { if (menu !== "search") setMenu(null); }}
               className="nav-link px-3 py-3 text-[14px] font-semibold text-ink-soft transition-colors hover:text-ink"
               activeProps={{ className: "text-ink" }}
             >
@@ -86,11 +99,37 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <form className="header-catalogue-search" role="search" onSubmit={e => { e.preventDefault(); const q = new FormData(e.currentTarget).get('q').trim(); setMenu(null); navigate({to:'/products',search:{q:q||undefined}}); }}>
-            <label htmlFor="header-query" className="sr-only">Search equipment</label>
-            <input id="header-query" name="q" type="search" placeholder="Find equipment" maxLength={160}/>
-            <button type="submit" aria-label="Search catalogue"><Search size={18} aria-hidden="true"/></button>
-          </form>
+          {isHome && (
+            <button
+              type="button"
+              className="home-search-trigger"
+              data-nav-trigger
+              aria-label="Search equipment"
+              aria-expanded={menu === "search"}
+              aria-controls={menu === "search" ? "catalogue-search" : undefined}
+              onClick={() => setMenu(menu === "search" ? null : "search")}
+            >
+              {menu === "search" ? <X size={20} /> : <Search size={20} />}
+            </button>
+          )}
+          {(!isHome || menu === "search") && (
+            <form
+              className="header-catalogue-search" id="catalogue-search" role="search"
+              onSubmit={event => {
+                event.preventDefault();
+                const q = new FormData(event.currentTarget).get("q").trim();
+                setMenu(null);
+                navigate({ to: "/products", search: { q: q || undefined } });
+              }}
+            >
+              <label htmlFor="header-query" className="sr-only">Search equipment</label>
+              <input id="header-query" name="q" type="search" autoFocus={isHome}
+                placeholder="Find equipment" maxLength={160} />
+              <button type="submit" aria-label="Search catalogue">
+                <Search size={18} aria-hidden="true" />
+              </button>
+            </form>
+          )}
           <button
             type="button"
             onClick={() => setOpen(true)}
@@ -119,7 +158,7 @@ export default function SiteHeader() {
         </div>
       </header>
 
-      {menu && (
+      {(menu === "products" || menu === "services") && (
         <div id={`${menu}-menu`} aria-label={`${menu === "products" ? "Products" : "Services"} navigation`} className="header-dropdown absolute inset-x-0 top-full hidden border-b border-line bg-surface shadow-[0_20px_40px_-24px_rgba(24,34,48,0.25)] lg:block">
           <div className="shell py-8">{menu === "products" ? <ProductsMenu onNavigate={() => setMenu(null)} /> : <ServicesMenu onNavigate={() => setMenu(null)} />}</div>
         </div>
