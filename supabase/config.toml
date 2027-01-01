@@ -1,3 +1,0 @@
-project_id = "scantop-it"
-[functions.store]
-verify_jwt = false
