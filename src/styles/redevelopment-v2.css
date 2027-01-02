@@ -1040,50 +1040,24 @@ select,input[type=number],table {
 }
 
 .approved-closing {
-  position:relative;
-  isolation:isolate;
-  padding:clamp(70px,8vw,138px) var(--v2-gutter);
-  background:#16191d;
-  color:#fff;
+  padding: 80px var(--v2-gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  background: #e8e5df
 }
-.approved-closing h2 { color:inherit }
-.approved-closing .service-campaign-photo,
-.approved-closing::before {
-  position:absolute;
-  inset:0;
-  z-index:-2;
-}
-.approved-closing img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-.approved-closing::before {
-  content:"";
-  z-index:-1;
-  background:linear-gradient(90deg,#090c11ed,#0d0e13b8 37%,transparent 78%);
-}
+
 .approved-closing p {
-  margin-top:20px;
-  font-size:17px;
-  line-height:1.6;
-  max-width:39ch;
-  color:#f1f1f3;
+  margin-top: 20px;
+  font-size: 17px;
+  max-width: 45ch;
+  color: #50565c
 }
-.approved-closing .v2-pill:not(.v2-primary) {
-  color:white;
-  border-color:#ffffffb3;
-  background:#10121660;
-}
-.approved-closing .v2-pill:not(.v2-primary):hover {background:white;color:#202225}
-@media(max-width:760px) {
-  .approved-closing {padding:184px var(--v2-gutter) 46px}
-  .approved-closing img {object-position:77% center; height:76%}
-  .approved-closing::before {background:linear-gradient(to top,#0a0e12 25%,#0a0e12b8 56%,transparent 86%)}
-  .approved-closing .v2-pill {padding-inline:16px;font-size:14px}
-}
-@media(max-width:450px) {
-  .approved-closing .v2-actions {flex-direction:column;align-items:stretch}
+
+.approved-closing .v2-actions {
+  max-width: 450px;
+  justify-content: flex-end
 }
 
 @media(max-width:1200px) {
@@ -1116,6 +1090,15 @@ select,input[type=number],table {
     width: 146px
   }
 
+  .approved-closing {
+    align-items: start
+  }
+
+  .approved-closing .v2-actions {
+    flex-direction: column;
+    align-items: start
+  }
+
   .approved-process-copy {
     gap: 22px
   }
@@ -1143,6 +1126,17 @@ select,input[type=number],table {
   .approved-process-copy {
     grid-template-columns: 1fr 1fr;
     gap: 30px
+  }
+
+  .approved-closing {
+    display: block;
+    padding-block: 60px
+  }
+
+  .approved-closing .v2-actions {
+    margin-top: 28px;
+    flex-direction: row;
+    justify-content: start
   }
 
   .approved-process-desktop {
@@ -1198,6 +1192,11 @@ select,input[type=number],table {
   .approved-process-copy li+li {
     padding-top: 22px;
     border-top: 1px solid #ced3d5
+  }
+
+  .approved-closing .v2-actions {
+    flex-direction: column;
+    align-items: stretch
   }
 }
 
